@@ -1,0 +1,301 @@
+mdr_report_key,product_code,event_type,date_received,brand_name,engA_harm,engB_harm,consensus_harm,engA_mech,engB_mech,clean_patient_problems
+10033243,GDW,Malfunction,20200507,EEA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10032915,GDW,Malfunction,20200507,WHITE RELOAD FOR ECHELON 45,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10043180,GDW,Malfunction,20200511,"ILS 29MM, CURVED",0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10048506,GDW,Malfunction,20200512,"ILS 25MM, CURVED",0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10033082,GDW,Malfunction,20200507,PROXIMATE*75MM LINEAR CUTTER,0,0,0,Blade_Tip_Mechanical_Fracture,Stapler_Misfire_Malformation,
+10108956,GDW,Malfunction,20200602,FLEX 60 ARTICULATING,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10169281,GDW,Malfunction,20200618,"GST BLUE RELOAD, 60MM, 6 ROW",0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10039056,GDW,Malfunction,20200508,ENDO GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10158686,GDW,Malfunction,20200616,"ILS 33MM, CURVED",0,0,0,Other_Mechanical_Use,Stapler_Misfire_Malformation,
+3582182,GDW,Malfunction,20140117,PROXIMATE** RELOADABLE LINEAR STAPLER,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10128076,GDW,Malfunction,20200608,BLUE RELOAD FOR ECHELON 60,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10017066,GDW,Malfunction,20200501,75 MM NTLC SELECTABLE RELOAD,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10028616,GDW,Malfunction,20200506,ENDO GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10088605,GDW,Malfunction,20200526,ENDO GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10066091,GDW,Malfunction,20200518,GREEN RELOAD FOR ECHELON 45,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10052754,GDW,Malfunction,20200513,GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+3554790,GDW,Malfunction,20140106,ECHELON*FLEX60 LONG,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Bleeding
+10019899,GDW,Malfunction,20200503,ENDO GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10123079,GDW,Malfunction,20200605,SIGNIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+3571120,GDW,Malfunction,20140113,ECHELON*FLEX45 ARTICULATING,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10033444,GDW,Malfunction,20200507,SIGNIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10168253,GDW,Malfunction,20200618,ENDO GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10075568,GDW,Malfunction,20200520,ENDO GIA ULTRA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10026048,GDW,Malfunction,20200505,GIA,0,0,0,Other_Mechanical_Use,Stapler_Misfire_Malformation,
+10291672,GDW,Injury,20200717,ENDO GIA,1,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+10023843,GDW,Injury,20200505,EEA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage
+10287939,GDW,Injury,20200717,UNKNOWN ENDO GIA SULU,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Arthritis; Blood Loss; Failure to Anastomose; Pneumonia; Pulmonary Embolism; Unspecified Infection
+10141457,GDW,Injury,20200610,EEA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage
+10292754,GDW,Injury,20200717,UNKNOWN TACKER,1,1,1,Blade_Tip_Mechanical_Fracture,Stapler_Misfire_Malformation,"Device Embedded In Tissue or Plaque; Radiation Exposure, Unintended"
+10224388,GDW,Injury,20200702,TA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage; Unspecified Tissue Injury
+3575208,GDW,Injury,20140114,ETS FLEX ARTICNG LNR CUTR,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,"Bleeding; Surgical procedure, additional"
+10203333,GDW,Injury,20200626,EEA ORVIL,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage
+10156460,GDW,Injury,20200616,SUREFORM,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Blood Loss; Hemorrhage/Blood Loss/Bleeding
+10288577,GDW,Injury,20200717,ENDOSCOPIC LNR CUTR (EXACT CODE UNKNOWN),1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Pain
+3553957,GDW,Injury,20140106,45MM ARTICNG LNR CUTR/6 ROW BL,1,1,1,Other_Mechanical_Use,Stapler_Misfire_Malformation,"Granuloma; Surgical procedure, additional"
+3677547,GDW,Injury,20140313,PROXIMATE** RELOADABLE LINEAR STAPLER - 30 MM,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,"Hospitalization required; Surgical procedure, additional"
+3717932,GDW,Injury,20140307,ENDO GIA UNIVERSAL 12MM SINGLE USE INST,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage
+3683483,GDW,Injury,20140304,ENDO GIA MEDIUM/THICK RADIAL RELOAD,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Device Embedded In Tissue or Plaque
+17756917,GAG,Malfunction,20230915,GIA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Hemorrhage/Blood Loss/Bleeding
+12614246,GAG,Malfunction,20211012,INSORB 30 STAPLER,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+22556020,GAG,Malfunction,20250721,EEA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Laceration(s)
+3826872,GAG,Malfunction,20140228,DEROYAL SURGIMATE 35W 24/ CASE,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+11128431,GAG,Malfunction,20210106,INSORB 30 STAPLER,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+18431545,GAG,Malfunction,20240102,GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+18196390,GAG,Malfunction,20231122,EEA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+13718124,GAG,Malfunction,20220310,MANIPLER AZ - 35W SKINSTAPLER,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+13044205,GAG,Malfunction,20211220,JUSTRIGHT 5MM STAPLER,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Bronchial Hemorrhage
+20695772,GAG,Malfunction,20241115,GIA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+3786073,GAG,Malfunction,20140424,ENDO GIA UNIVERSAL STRAIGHT,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+18528377,GAG,Malfunction,20240117,EEA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+11782130,GAG,Malfunction,20210506,MANIPLER AZ - 35W SKINSTAPLER,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+21838485,GAG,Malfunction,20250415,GIA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Breakdown
+19706237,GAG,Malfunction,20240709,EEA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Tissue Breakdown
+4088332,GAG,Malfunction,20140801,VISISTAT 35W 6/BOX,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+21518518,GAG,Malfunction,20250304,EEA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+17715237,GAG,Malfunction,20230908,GIA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Breakdown
+4140208,GAG,Malfunction,20141003,ENDO GIA ADAPTER XL,1,0,0,Blade_Tip_Mechanical_Fracture,Stapler_Misfire_Malformation,
+20651518,GAG,Malfunction,20241111,EEA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Tissue Breakdown
+3937794,GAG,Malfunction,20140416,DEROYAL,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+18576072,GAG,Malfunction,20240124,GIA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Breakdown
+18863944,GAG,Malfunction,20240308,EEA,0,0,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,
+20494752,GAG,Malfunction,20241021,GIA,0,0,0,Blade_Tip_Mechanical_Fracture,Stapler_Misfire_Malformation,
+3716108,GAG,Injury,20140320,EEA 28MM SINGLE-USE STAPLER,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Damage
+20306280,GAG,Injury,20240925,JUSTRIGHT¿ STAPLER 5 MM,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Adhesion(s)
+19179704,GAG,Death,20240425,GIA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Tissue Breakdown
+13053361,GAG,Injury,20211221,JUSTRIGHT 5MM STAPLER,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Bronchial Hemorrhage
+24079516,GAG,Injury,20260115,ETHICON 4000 STAPLER STRAIGHT 60 LONG,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Hemorrhage/Blood Loss/Bleeding
+23858103,GAG,Injury,20251219,EEA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Laceration(s); Tissue Breakdown
+19153633,GAG,Injury,20240422,EEA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Hemorrhage/Blood Loss/Bleeding; Laceration(s); Tissue Breakdown
+17906498,GAG,Injury,20231006,"ECHELON 3000, 60MM STAPLER",1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Hemorrhage/Blood Loss/Bleeding; Unspecified Tissue Injury
+11558240,GAG,Injury,20210323,JUSTRIGHT 5MM STAPLER,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Perforation
+22587625,GAG,Injury,20250724,EEA,0,1,0,Blade_Tip_Mechanical_Fracture,Stapler_Misfire_Malformation,Failure to Anastomose; Laceration(s)
+18466096,GAG,Death,20240108,GIA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Abdominal Distention; Abscess; Adhesion(s); Ambulation or Postural Difficulties; Anemia; Anxiety; Ascites; Bacterial Infection; Blister; Dehydration; Depression; Discomfort; Distress; Electrolyte Imbalance; Emotional Changes; Erythema; Failure to Anastomose; Foreign Body Reaction; Hematoma; Hemorrhage/Blood Loss/Bleeding; Hernia; Impaired Healing; Inflammation; Muscle Weakness/Atrophy; Necrosis; Pain; Pleural Effusion; Pneumoperitoneum; Purulent Discharge; Rash; Shock; Ulcer; Unspecified Infection; Unspecified Tissue Injury
+18013563,GAG,Injury,20231026,JUSTRIGHT¿ STAPLER 5 MM,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Hematoma; Hemorrhage/Blood Loss/Bleeding
+24072017,GAG,Injury,20260114,EEA,0,1,0,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Tissue Breakdown
+23811936,GAG,Injury,20251215,EEA,1,1,1,Stapler_Misfire_Malformation,Stapler_Misfire_Malformation,Failure to Anastomose; Tissue Breakdown
+12540579,LFL,Malfunction,20210928,HARMONIC HD 1000I SHEARS 36CM SHAFT,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3553560,LFL,Malfunction,20140106,ULTRACISION HARMONIC ACE,0,1,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,"Foreign body, removal of"
+11914345,LFL,Malfunction,20210601,SONICISION,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10028395,LFL,Malfunction,20200506,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3583930,LFL,Malfunction,20140121,ULTRACISION HARMONIC ACE,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10107000,LFL,Malfunction,20200601,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+12374164,LFL,Malfunction,20210826,HARMONIC HD 1000I SHEARS 36CM SHAFT,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3583402,LFL,Malfunction,20140121,ULTRACISION HARMONIC ACE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10192492,LFL,Malfunction,20200624,TX2 TISSUE REMOVAL SYSTEM - MICROTIP,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3572959,LFL,Malfunction,20140113,ULTRACISION HARMONIC ACE,0,1,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,"Foreign body, removal of"
+10190814,LFL,Malfunction,20200624,HARMONIC ACE PLUS 7 ADV HEMOSTASIS 36,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+11170248,LFL,Malfunction,20210114,HARMONIC ACE 5MM SHEAR,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+11637721,LFL,Malfunction,20210408,HARMONIC LAP 5MM SHEAR 23CM,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10007892,LFL,Malfunction,20200428,HARMONIC LAP 5MM SHEAR 23CM,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+11365172,LFL,Malfunction,20210223,HARMONIC HD 1000I SHEARS 36CM SHAFT,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10081087,LFL,Malfunction,20200521,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10746797,LFL,Malfunction,20201028,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3577153,LFL,Malfunction,20140115,ULTRACISION HARMONIC ACE,0,0,0,Clip_Failure_Migration,Other_Mechanical_Use,
+10182139,LFL,Malfunction,20200622,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10484013,LFL,Malfunction,20200902,HARMONIC LAP 5MM SHEAR 36CM,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+11037460,LFL,Malfunction,20201218,HARMONIC HD 1000I SHEARS 36CM SHAFT,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+12540103,LFL,Malfunction,20210928,HARMONIC HD 1000I SHEARS 36CM SHAFT,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3570972,LFL,Malfunction,20140113,ULTRACISION HARMONIC ACE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10009621,LFL,Malfunction,20200429,HARMONIC ACE PLUS 7 ADV HEMOSTASIS 36,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+13157006,LFL,Injury,20220104,HARMONIC ACE 5MM SHEAR,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Sepsis; Unspecified Infection
+11720218,LFL,Injury,20210423,NEXUS BONESCALPEL MICRO HOOK MIS SHAVER & TUBESET,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+15651160,LFL,Injury,20221021,HARMONIC ACE 5MM SHEAR,1,0,0,Stapler_Misfire_Malformation,Other_Mechanical_Use,
+3953471,LFL,Injury,20140723,UNKNOWN_INSTRUMENTS_PRODUCT,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Ischemia
+4239788,LFL,Injury,20141110,HARMONIC ACE ADAPTIVE TISSUE TECHNOLOGY,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5339577,LFL,Injury,20151231,TX1 TISSUE REMOVAL SYSTEM,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Rupture
+4579859,LFL,Injury,20150309,UNKNOWN_INSTRUMENTS_PRODUCT,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+4360522,LFL,Injury,20141218,TXI TISSUE REMOVAL SYSTEM - MICROTIP,0,1,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,Foreign Body In Patient
+12729685,LFL,Injury,20211101,HARMONIC ACE PLUS 7 ADV HEMOSTASIS 45,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding
+4553153,LFL,Injury,20150227,ULTRASONIC DISSECTOR,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+12105132,LFL,Injury,20210701,ULTRACISION HARMONIC ACE (EXACT CODE UNKNOWN),1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Paralysis; Speech Disorder
+3698529,LFL,Injury,20140325,HARMONIC ACE ADAPTIVE TISSUE TECHNOLOGY,1,1,1,Stapler_Misfire_Malformation,Other_Mechanical_Use,Bleeding; Laparotomy
+15311917,LFL,Injury,20220829,HARMONIC ACE PLUS 7 ADV HEMOSTASIS 36,0,1,0,Stapler_Misfire_Malformation,Other_Mechanical_Use,Pain; Post Operative Wound Infection; Unspecified Infection
+13236804,LFL,Injury,20220111,HARMONIC SHEARS,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Burn(s)
+12836326,NLQ,Malfunction,20211118,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+4974955,NLQ,Malfunction,20150805,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+4919487,NLQ,Malfunction,20150716,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+23416603,NLQ,Malfunction,20251029,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5216514,NLQ,Malfunction,20151111,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+24221014,NLQ,Malfunction,20260130,N/A,1,1,1,Thermal_Energy_Burn,Other_Mechanical_Use,Bowel Perforation; Purulent Discharge
+5208472,NLQ,Malfunction,20151106,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+4520792,NLQ,Malfunction,20150217,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5967428,NLQ,Malfunction,20160921,NA,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+51037785,NLQ,Malfunction,20261008,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5211656,NLQ,Malfunction,20151109,NA,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+5791879,NLQ,Malfunction,20160713,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+4627839,NLQ,Malfunction,20150324,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+50975574,NLQ,Malfunction,20261002,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+51039372,NLQ,Malfunction,20261008,MEDLINE,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3590287,NLQ,Malfunction,20140123,HARMONIC ACE CURVED SHEARS,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+12703538,NLQ,Malfunction,20211027,STRYKER,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+51038166,NLQ,Malfunction,20261008,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3625545,NLQ,Malfunction,20140212,HARMONIC ACE CURVED SHEARS,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+5788020,NLQ,Malfunction,20160712,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+51025375,NLQ,Malfunction,20261007,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+50974587,NLQ,Malfunction,20261002,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+23350765,NLQ,Malfunction,20251021,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+25725102,NLQ,Malfunction,20260706,HARMONIC ACE+7 SHEARS W/ ADV. HEMOSTASIS,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3625570,NLQ,Injury,20140212,ULTRASONIC CURVED SHEARS,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,"Burn, Thermal"
+23128288,NLQ,Injury,20250923,NA,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding
+6600062,NLQ,Injury,20170530,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5490743,NLQ,Injury,20160309,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+9087184,NLQ,Injury,20190919,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+7140448,NLQ,Injury,20171221,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+5689277,NLQ,Injury,20160531,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+20095467,NLQ,Injury,20240829,,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding
+7140727,NLQ,Injury,20171221,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+7078795,NLQ,Injury,20171201,ETHICON,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Injury
+7140734,NLQ,Injury,20171221,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+6781141,NLQ,Injury,20170809,NA,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+14680796,NLQ,Injury,20220613,,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Foreign Body In Patient
+3565642,NLQ,Injury,20140109,"HARMONIC ACE SHEARS, 5.5 DIA",0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+12676813,NUJ,Malfunction,20211021,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+12962192,NUJ,Malfunction,20211208,HARMONIC SCALPELS/SHEARS,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3661559,NUJ,Malfunction,20140305,LIGASURE IMPACT,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+19482287,NUJ,Malfunction,20240607,NA,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+15958445,NUJ,Malfunction,20221212,STRYKER,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10514064,NUJ,Malfunction,20200910,LIGASURE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+6613591,NUJ,Malfunction,20170605,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10014265,NUJ,Malfunction,20200430,NA,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+11342974,NUJ,Malfunction,20210218,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+6089408,NUJ,Malfunction,20161109,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+19945152,NUJ,Malfunction,20240808,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+51027311,NUJ,Malfunction,20261007,MEDLINE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+22197451,NUJ,Malfunction,20250612,AUTO SUTURE MINI SHEARS W/UNIPOLAR CAUTERY,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+14418221,NUJ,Malfunction,20220517,N/A,0,1,0,Stapler_Misfire_Malformation,Other_Mechanical_Use,Failure to Anastomose
+21852179,NUJ,Malfunction,20250416,NA,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+6316001,NUJ,Malfunction,20170209,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10551389,NUJ,Malfunction,20200917,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+11900876,NUJ,Malfunction,20210528,LIGASURE BLUNT TIP,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Tissue Breakdown
+6749270,NUJ,Malfunction,20170727,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+12485683,NUJ,Malfunction,20210916,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+8835636,NUJ,Malfunction,20190729,N/A,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+9368893,NUJ,Malfunction,20191125,COVIDIEN,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+6712838,NUJ,Malfunction,20170713,NA,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+23810067,NUJ,Malfunction,20251215,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+16525033,NUJ,Injury,20230310,Medline,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Foreign Body In Patient
+5938226,NUJ,Injury,20160908,NA,1,1,1,Thermal_Energy_Burn,Other_Mechanical_Use,Burn(s)
+6038813,NUJ,Injury,20161019,NA,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+18672665,NUJ,Injury,20240208,NA,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+5683991,NUJ,Injury,20160526,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+6235189,NUJ,Injury,20170109,NA,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Blood Loss
+15497926,NUJ,Injury,20220928,NA,1,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+6766052,NUJ,Injury,20170803,NA,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Blood Loss
+10544229,NUJ,Injury,20200916,NA,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Foreign Body In Patient
+15716815,NUJ,Injury,20221102,,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding
+15178229,NUJ,Injury,20220805,Medline,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Foreign Body In Patient
+5237897,NUJ,Injury,20151119,,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Burn(s)
+6488799,NUJ,Injury,20170412,NA,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding; Tissue Damage
+10215623,KNS,Malfunction,20200630,HYDRATOME RX 44,0,1,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,Hemorrhage/Blood Loss/Bleeding
+3952492,KNS,Malfunction,20140514,FUSION OMNI-TOME,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10489772,KNS,Malfunction,20200903,ROTATING CF RESECTOSCOPE INNER SHEATH,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10423565,KNS,Malfunction,20200818,AUTOTOME RX 44,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3635177,KNS,Malfunction,20140219,AUTOTOME? RX 44,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10215690,KNS,Malfunction,20200630,ACUSNARE POLYPECTOMY SNARE,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10645579,KNS,Malfunction,20201007,AUTOTOME RX 44,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10540493,KNS,Malfunction,20200916,SINGLE USE 3-LUMEN SPHINCTEROTOME V,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10347013,KNS,Malfunction,20200730,GOLD PROBE,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10094694,KNS,Malfunction,20200527,SINGLE USE 3-LUMEN SPHINCTEROTOME V,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3653356,KNS,Malfunction,20140228,INJECTION GOLD PROBE?,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3936370,KNS,Malfunction,20140715,AUTOTOME? RX 44,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10448744,KNS,Malfunction,20200825,UNIVERSAL ACTIVE CORD,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10573074,KNS,Malfunction,20200923,SINGLE USE 3-LUMEN SPHINCTEROTOME V,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+10896699,KNS,Malfunction,20201124,TRUETOME 44,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+3916240,KNS,Malfunction,20140707,GOLD PROBE?,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10972527,KNS,Malfunction,20201208,SINGLE USE 3-LUMEN SPHINCTEROTOME V,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10031281,KNS,Malfunction,20200506,SINGLE USE BALLOON DILATOR V (WITH KNIFE),0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+3904631,KNS,Malfunction,20140522,FUSION OMNI-TOME,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10580672,KNS,Malfunction,20200924,TRUETOME 49,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10827050,KNS,Malfunction,20201112,SINGLE USE BALLOON DILATOR V (WITH KNIFE),0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10140205,KNS,Malfunction,20200610,MICROKNIFE XL,0,0,0,Thermal_Energy_Burn,Other_Mechanical_Use,
+3919722,KNS,Malfunction,20140606,FUSION OMNI-TOME,0,0,0,Other_Mechanical_Use,Other_Mechanical_Use,
+10500249,KNS,Malfunction,20200907,SINGLE USE 3-LUMEN SPHINCTEROTOME V,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10860487,KNS,Injury,20201118,FUSION PRE-LOADED WITH ACROBAT WIRE GUIDE,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Foreign Body In Patient
+12633300,KNS,Death,20211014,COTTON CANNULATOME,1,1,1,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,Bowel Perforation; Sepsis
+20844450,KNS,Injury,20241204,SINGLE USE ELECTROSURGICAL HEMOSTATIC FORCEPS,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Abdominal Pain; Fever; Hemorrhage/Blood Loss/Bleeding; Perforation
+13603579,KNS,Injury,20220225,SINGLE USE 3-LUMEN SPHINCTEROTOME V,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Pancreatitis; Peritonitis; Unspecified Hepatic or Biliary Problem
+12235868,KNS,Injury,20210727,REZUM,0,1,0,Other_Mechanical_Use,Other_Mechanical_Use,Pain; Urinary Retention
+10181965,KNS,Injury,20200622,REZUM,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Patient Problem/Medical Problem
+10352933,KNS,Injury,20200731,SINGLE USE ELECTROSURGICAL KNIFE,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Perforation
+13686447,KNS,Injury,20220308,REZUM,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Dysuria; Pain; Urinary Frequency / Polyuria
+11741767,KNS,Injury,20210428,ORISE PROKNIFE,0,0,0,Blade_Tip_Mechanical_Fracture,Other_Mechanical_Use,
+10284137,KNS,Injury,20200716,REZUM,0,1,0,Thermal_Energy_Burn,Other_Mechanical_Use,Patient Problem/Medical Problem
+10468659,KNS,Injury,20200828,7FR FIXEDPIN HEMOSTATIC PROBE,0,1,0,Stapler_Misfire_Malformation,Other_Mechanical_Use,Patient Problem/Medical Problem
+12503024,KNS,Injury,20210920,SINGLE USE ELECTROSURGICAL KNIFE,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Perforation
+10263889,KNS,Injury,20200713,TRIPLE LUMEN SPHINCTEROTOME,1,1,1,Other_Mechanical_Use,Other_Mechanical_Use,Perforation
+3547016,FZP,Malfunction,20140102,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10353323,FZP,Malfunction,20200731,LIGAMAX-5MM ENDO CLIP APPLIER,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10315061,FZP,Malfunction,20200723,SHAFT COMPL.D:5MM L:310MM,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10038190,FZP,Malfunction,20200508,PREMIUM SURGICLIP,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+3568239,FZP,Malfunction,20140110,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10027354,FZP,Malfunction,20200505,PREMIUM SURGICLIP,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+10188833,FZP,Malfunction,20200624,ENDO CLIP III,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3550349,FZP,Malfunction,20140103,DIRECT DRIVE DISPOSABLE CLIP APPLIER 10MM 3/BOX,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3597483,FZP,Malfunction,20140129,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3566649,FZP,Malfunction,20140109,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3558930,FZP,Malfunction,20140107,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10045821,FZP,Malfunction,20200511,ABSOLOK PLUS PDS CLIP BIG NON NEEDLED,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3575338,FZP,Malfunction,20140114,ROTATING MULTIPLE CLIP APPLIER,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10087774,FZP,Malfunction,20200526,HEMOLOK ML CLIPS 6/CART 84/BOX,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3559445,FZP,Malfunction,20140107,LIGACLIP**,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3546957,FZP,Malfunction,20140102,LIGACLIP**,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+3591449,FZP,Malfunction,20140124,ROTATING MULTIPLE CLIP APPLIER,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+10182016,FZP,Malfunction,20200622,ENDO CLIP,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10427123,FZP,Malfunction,20200819,PAS-PORT PROXIMAL ANASTOMOSIS DEVICE,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+10343247,FZP,Malfunction,20200730,ENDO CLIP II,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3574407,FZP,Malfunction,20140114,ROTATING MULTIPLE CLIP APPLIER,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10135557,FZP,Malfunction,20200609,LIGACLIP*EXTRA TITANIUM CLIPS,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10396176,FZP,Malfunction,20200812,PREMIUM SURGICLIP II,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+10153251,FZP,Malfunction,20200615,HEMOLOK L CLIPS 3/CART 42/BOX,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+3807489,FZP,Injury,20140509,ENDO CLIP II MED/LRG 10MM PISTOL GRIP,1,1,1,Clip_Failure_Migration,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding
+11463382,FZP,Injury,20210310,SURGICAL CLIPS,0,1,0,Clip_Failure_Migration,Clip_Failure_Migration,Device Embedded In Tissue or Plaque; Emotional Changes; Fatigue; Fluid Discharge; Pain; Scar Tissue; Skin Inflammation/ Irritation; Unspecified Infection
+14255053,FZP,Injury,20220429,PREMIUM SURGICLIP II,1,1,1,Clip_Failure_Migration,Clip_Failure_Migration,Unspecified Tissue Injury
+4036862,FZP,Injury,20140819,PREMIUM SURGICLIP* S-9.0 TITANIUM,1,1,1,Clip_Failure_Migration,Clip_Failure_Migration,Bruise/Contusion; Failure to Anastomose; Hemorrhage/Blood Loss/Bleeding; Organ Dehiscence
+10326286,FZP,Injury,20200727,PAS-PORT PROXIMAL ANASTOMOSIS DEVICE,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding
+14210029,FZP,Injury,20220426,CHALLENGER TI-P SM-LIGAT.CLIPS 12 CARTR.,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+4108480,FZP,Injury,20140922,"CA500, EPIX UNIVERSAL CLIP APPLIER 3/BX",0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+3767483,FZP,Injury,20140417,PREMIUM SURGICLIP S-9.0 TITANIUM,1,1,1,Clip_Failure_Migration,Clip_Failure_Migration,Bruise/Contusion; Hemorrhage/Blood Loss/Bleeding; Tissue Damage
+14618531,FZP,Injury,20220607,HORIZON TI MED 6/CART 180/BOX,0,0,0,Clip_Failure_Migration,Clip_Failure_Migration,
+11853070,FZP,Injury,20210519,LAPRA-TY SUTURE CLIP UNKNOWN PRODUCT,1,1,1,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,Abscess; Fistula; Hematuria; Hernia; Incontinence; Perforation; Unspecified Tissue Injury
+15204086,FZP,Injury,20220810,LIGACLIP*ENDO ROTATING MCA,0,1,0,Clip_Failure_Migration,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding
+13955979,FZP,Injury,20220330,HEMOLOK ML CLIPS 6/CART 84/BOX,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+10535723,FZP,Injury,20200915,HEMOLOK L CLIPS 6/CART 84/BOX,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+15320428,OCW,Malfunction,20220830,OVERSTITCHSX¿ ENDOSCOPIC SUTURE SYSTEM,1,1,1,Other_Mechanical_Use,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding; Pain
+4041901,OCW,Malfunction,20140807,PROTACK* 5MM INSTRUMENT,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+12497764,OCW,Malfunction,20210920,OVERSTITCH ENDOSCOPIC SUTURING SYSTEM,1,1,1,Other_Mechanical_Use,Clip_Failure_Migration,Abdominal Pain; Fever; Gastrointestinal Hemorrhage; Vomiting
+14403474,OCW,Malfunction,20220514,ENDO STITCH,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+5646265,OCW,Malfunction,20160511,ENDO STITCH,1,1,1,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding
+4909345,OCW,Malfunction,20150713,ENDO STITCH* SURGIDAC*2/0 48 GRN DLU SU,1,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+13966357,OCW,Malfunction,20220331,ENDO STITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+12731729,OCW,Malfunction,20211101,ENDO STITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+11229811,OCW,Malfunction,20210126,ENDO STITCH,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Hemorrhage/Blood Loss/Bleeding
+6515290,OCW,Malfunction,20170424,ENDO STITCH,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+11100511,OCW,Malfunction,20201230,COVIDIEN ENDOSTITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+5440821,OCW,Malfunction,20160217,ENDOSTITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+6036246,OCW,Malfunction,20161018,ENDO STITCH* 10MM SUTURING DEVICE,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+6341290,OCW,Malfunction,20170217,ENDO STITCH* 10MM SUTURING DEVICE,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+12189097,OCW,Malfunction,20210719,ENDO STITCH,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Foreign Body In Patient
+4955904,OCW,Malfunction,20150724,OVERSTITCH ENDOSCOPIC SUTURING SYSTEM,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+5440822,OCW,Malfunction,20160217,ENDOSTITCH 2-0 POLYSORB SUTURE,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+6551368,OCW,Malfunction,20170508,ENDO STITCH,0,0,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,
+6066723,OCW,Malfunction,20161031,ENDOSTITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+14119251,OCW,Malfunction,20220415,ENDO STITCH,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+13535251,OCW,Malfunction,20220215,ENDO STITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+4289673,OCW,Malfunction,20141113,ENDO STITCH,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+16134841,OCW,Malfunction,20230110,ENDO STITCH,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+6285854,OCW,Malfunction,20170130,ENDO STITCH* 10MM SUTURING DEVICE,0,0,0,Stapler_Misfire_Malformation,Clip_Failure_Migration,
+18956145,OCW,Injury,20240321,UNKNOWN ENDO STITCH SULU,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Pain; Unintended Radiation Exposure; Unspecified Infection; Wound Dehiscence
+20791319,OCW,Injury,20241127,OVERSTITCH 2-0 POLYPROPYLENE SUTURE,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Vomiting
+6862700,OCW,Injury,20170913,ENDO STITCH,1,1,1,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,Foreign Body In Patient
+20799396,OCW,Injury,20241127,OVERSTITCH 2-0 POLYPROPYLENE SUTURE,1,1,1,Other_Mechanical_Use,Clip_Failure_Migration,Abdominal Pain; Ascites; Necrosis; Perforation; Sepsis; Tachycardia; Ulcer; Unspecified Infection
+11968912,OCW,Injury,20210609,UNKNOWN ENDO STITCH SULU,0,1,0,Clip_Failure_Migration,Clip_Failure_Migration,Unintended Radiation Exposure
+22724593,OCW,Injury,20250806,OVERSTITCH NXT ENDOSCOPIC SUTURING SYSTEM,0,0,0,Other_Mechanical_Use,Clip_Failure_Migration,
+16903793,OCW,Injury,20230510,SURGIDAC,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Foreign Body In Patient
+14399688,OCW,Injury,20220513,ENDO STITCH,0,1,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,Foreign Body In Patient
+15113438,OCW,Injury,20220727,ENDO STITCH,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Foreign Body In Patient; Unintended Radiation Exposure
+21159838,OCW,Injury,20250115,OVERSTITCH SUTURE CINCH,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Foreign Body In Patient
+14998788,OCW,Injury,20220713,ENDO STITCH,0,1,0,Other_Mechanical_Use,Clip_Failure_Migration,Foreign Body In Patient; Unintended Radiation Exposure
+7694327,OCW,Injury,20180717,ENDO STITCH,0,1,0,Blade_Tip_Mechanical_Fracture,Clip_Failure_Migration,"Foreign Body In Patient; Radiation Exposure, Unintended"
+8245775,OCW,Death,20190114,UNKNOWN GENERATOR,1,1,1,Thermal_Energy_Burn,Clip_Failure_Migration,Death

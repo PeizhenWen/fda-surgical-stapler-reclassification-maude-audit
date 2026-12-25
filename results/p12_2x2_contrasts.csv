@@ -1,0 +1,17 @@
+name,a,b,c,d
+nlq_vs_lfl_pure_harm,139,972,2953,61590
+nlq_vs_lfl_all_harm,146,1024,3042,62248
+nlq_vs_lfl_thermal_share,225,945,3130,61413
+nlq_vs_lfl_thermal_harm,60,165,789,2341
+nlq_vs_lfl_tipfrac_harm,68,425,549,37358
+nuj_vs_kns_pure_harm,123,763,3543,12720
+nuj_vs_kns_all_harm,133,812,3564,13009
+nuj_vs_kns_thermal_share,261,684,4119,12144
+nuj_vs_kns_thermal_harm,83,178,1847,2272
+nuj_vs_kns_tipfrac_harm,12,52,559,3889
+kns_vs_lfl_thermal_harm,1847,2272,789,2341
+stap_onco_vs_benign_harm,12825,40446,4536,13671
+stap_onco_vs_benign_conv_share,5615,47656,1645,16562
+stap_onco_post_vs_pre_harm,3134,14397,3993,14123
+ctrl_onco_post_vs_pre_harm,203,5066,251,3770
+stap_lit_vs_nonlit_harm,1022,1638,36799,145138

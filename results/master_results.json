@@ -1,0 +1,4876 @@
+{
+  "article": "fda-surgical-stapler-reclassification-maude-audit",
+  "generated_at_utc": "2026-12-14T12:49:21Z",
+  "disjointness_proof": {
+    "codes_8": [
+      "GDW",
+      "GAG",
+      "LFL",
+      "NLQ",
+      "NUJ",
+      "KNS",
+      "FZP",
+      "OCW"
+    ],
+    "overlap_GEI_NAY_OLO": 0,
+    "overlap_A56": 0,
+    "overlap_A57": 0
+  },
+  "ecosystem_totals": {
+    "openfda_maude_universe": 27115485,
+    "mdr_all_time": 336564,
+    "death_all_time": 1702,
+    "injury_all_time": 50561,
+    "mdr_post2003_rec": 314665,
+    "death_post2003_rec": 1531,
+    "injury_post2003_rec": 47563,
+    "mdr_post2003_doe": 291785,
+    "narratives_dedup_total": 9557,
+    "narratives_primary_coded": 9552,
+    "k510_all_time": 992,
+    "k510_post2003": 605,
+    "lineage_total_links": 141040,
+    "cohort_k_linked_all": 623,
+    "cohort_k_linked_post2003": 552,
+    "external_ancestors_resolved": 633,
+    "external_ancestors_queried": 633,
+    "fda_recalls_records": 546,
+    "fda_recall_unique_events": 159,
+    "fda_enf_classified_events": 114,
+    "fda_c1_unique_events": 6,
+    "fda_c1_records": 26,
+    "fda_enf_records": 418,
+    "uk_mhra_strict_entries": 45,
+    "health_canada_strict_entries": 36
+  },
+  "census_per_code": [
+    {
+      "code": "GDW",
+      "device_name": "Staple, Implantable",
+      "device_class": "2",
+      "regulation_number": "878.4750",
+      "summary_malfunction_reporting": "Ineligible",
+      "mdr_all": 173232,
+      "death_all": 1110,
+      "injury_all": 32312,
+      "malf_all": 139219,
+      "harm_all_pct": 19.293202179735847,
+      "mdr_2003_rec": 173121,
+      "death_2003_rec": 1107,
+      "injury_2003_rec": 32273,
+      "harm_2003_rec_pct": 19.281311914787924,
+      "mdr_2003_doe": 163756,
+      "harm_2003_doe_pct": 18.54771733554801,
+      "reproc_flag_Y_n": 2832,
+      "reproc_flag_Y_pct": 1.6348018841784429,
+      "k510_all": 285,
+      "k510_2003": 210,
+      "recalls_n": 225,
+      "recall_events_n": 58,
+      "recalls_per_100_510k": 78.94736842105263,
+      "c1_events_n": 5,
+      "c2_events_n": 37,
+      "c3_events_n": 0
+    },
+    {
+      "code": "GAG",
+      "device_name": "Stapler, Surgical",
+      "device_class": "2",
+      "regulation_number": "878.4740",
+      "summary_malfunction_reporting": "Ineligible",
+      "mdr_all": 27517,
+      "death_all": 280,
+      "injury_all": 6804,
+      "malf_all": 20165,
+      "harm_all_pct": 25.744085474433987,
+      "mdr_2003_rec": 11490,
+      "death_2003_rec": 141,
+      "injury_2003_rec": 4306,
+      "harm_2003_rec_pct": 38.70322019147084,
+      "mdr_2003_doe": 10247,
+      "harm_2003_doe_pct": 38.47955499170489,
+      "reproc_flag_Y_n": 30,
+      "reproc_flag_Y_pct": 0.1090235127375804,
+      "k510_all": 44,
+      "k510_2003": 12,
+      "recalls_n": 11,
+      "recall_events_n": 9,
+      "recalls_per_100_510k": 25.0,
+      "c1_events_n": 0,
+      "c2_events_n": 6,
+      "c3_events_n": 0
+    },
+    {
+      "code": "LFL",
+      "device_name": "Instrument, Ultrasonic Surgical",
+      "device_class": "U",
+      "regulation_number": "",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 69586,
+      "death_all": 81,
+      "injury_all": 3116,
+      "malf_all": 66057,
+      "harm_all_pct": 4.5943149484091625,
+      "mdr_2003_rec": 65290,
+      "death_2003_rec": 75,
+      "injury_2003_rec": 2967,
+      "harm_2003_rec_pct": 4.6592127431459645,
+      "mdr_2003_doe": 59895,
+      "harm_2003_doe_pct": 4.302529426496369,
+      "reproc_flag_Y_n": 747,
+      "reproc_flag_Y_pct": 1.073491794326445,
+      "k510_all": 160,
+      "k510_2003": 94,
+      "recalls_n": 109,
+      "recall_events_n": 32,
+      "recalls_per_100_510k": 68.125,
+      "c1_events_n": 0,
+      "c2_events_n": 22,
+      "c3_events_n": 0
+    },
+    {
+      "code": "NLQ",
+      "device_name": "Single-Use Reprocessed Ultrasonic Surgical Instruments",
+      "device_class": "U",
+      "regulation_number": "",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 1170,
+      "death_all": 3,
+      "injury_all": 143,
+      "malf_all": 1017,
+      "harm_all_pct": 12.478632478632479,
+      "mdr_2003_rec": 1170,
+      "death_2003_rec": 3,
+      "injury_2003_rec": 143,
+      "harm_2003_rec_pct": 12.478632478632479,
+      "mdr_2003_doe": 1113,
+      "harm_2003_doe_pct": 12.309074573225516,
+      "reproc_flag_Y_n": 1111,
+      "reproc_flag_Y_pct": 94.95726495726495,
+      "k510_all": 27,
+      "k510_2003": 26,
+      "recalls_n": 7,
+      "recall_events_n": 7,
+      "recalls_per_100_510k": 25.925925925925927,
+      "c1_events_n": 0,
+      "c2_events_n": 6,
+      "c3_events_n": 0
+    },
+    {
+      "code": "NUJ",
+      "device_name": "Electrosurgical, Cutting & Coagulation Accessories, Laparoscopic & Endoscopic, Reprocessed",
+      "device_class": "2",
+      "regulation_number": "878.4400",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 945,
+      "death_all": 2,
+      "injury_all": 131,
+      "malf_all": 806,
+      "harm_all_pct": 14.074074074074074,
+      "mdr_2003_rec": 945,
+      "death_2003_rec": 2,
+      "injury_2003_rec": 131,
+      "harm_2003_rec_pct": 14.074074074074074,
+      "mdr_2003_doe": 879,
+      "harm_2003_doe_pct": 14.675767918088738,
+      "reproc_flag_Y_n": 886,
+      "reproc_flag_Y_pct": 93.75661375661376,
+      "k510_all": 37,
+      "k510_2003": 35,
+      "recalls_n": 20,
+      "recall_events_n": 5,
+      "recalls_per_100_510k": 54.054054054054056,
+      "c1_events_n": 0,
+      "c2_events_n": 4,
+      "c3_events_n": 0
+    },
+    {
+      "code": "KNS",
+      "device_name": "Unit, Electrosurgical, Endoscopic (With Or Without Accessories)",
+      "device_class": "2",
+      "regulation_number": "876.4300",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 17841,
+      "death_all": 82,
+      "injury_all": 3724,
+      "malf_all": 13843,
+      "harm_all_pct": 21.332884927974888,
+      "mdr_2003_rec": 16573,
+      "death_2003_rec": 77,
+      "injury_2003_rec": 3487,
+      "harm_2003_rec_pct": 21.504857298014844,
+      "mdr_2003_doe": 14306,
+      "harm_2003_doe_pct": 20.970222284356215,
+      "reproc_flag_Y_n": 310,
+      "reproc_flag_Y_pct": 1.7375707639706295,
+      "k510_all": 189,
+      "k510_2003": 85,
+      "recalls_n": 125,
+      "recall_events_n": 25,
+      "recalls_per_100_510k": 66.13756613756614,
+      "c1_events_n": 1,
+      "c2_events_n": 16,
+      "c3_events_n": 0
+    },
+    {
+      "code": "FZP",
+      "device_name": "Clip, Implantable",
+      "device_class": "2",
+      "regulation_number": "878.4300",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 42920,
+      "death_all": 129,
+      "injury_all": 3422,
+      "malf_all": 38907,
+      "harm_all_pct": 8.273532152842497,
+      "mdr_2003_rec": 42723,
+      "death_2003_rec": 111,
+      "injury_2003_rec": 3347,
+      "harm_2003_rec_pct": 8.094000889450648,
+      "mdr_2003_doe": 38470,
+      "harm_2003_doe_pct": 7.598128411749415,
+      "reproc_flag_Y_n": 230,
+      "reproc_flag_Y_pct": 0.5358807082945014,
+      "k510_all": 179,
+      "k510_2003": 100,
+      "recalls_n": 45,
+      "recall_events_n": 25,
+      "recalls_per_100_510k": 25.139664804469273,
+      "c1_events_n": 0,
+      "c2_events_n": 17,
+      "c3_events_n": 0
+    },
+    {
+      "code": "OCW",
+      "device_name": "Endoscopic Tissue Approximation Device",
+      "device_class": "2",
+      "regulation_number": "876.1500",
+      "summary_malfunction_reporting": "Eligible",
+      "mdr_all": 3353,
+      "death_all": 15,
+      "injury_all": 909,
+      "malf_all": 2413,
+      "harm_all_pct": 27.55741127348643,
+      "mdr_2003_rec": 3353,
+      "death_2003_rec": 15,
+      "injury_2003_rec": 909,
+      "harm_2003_rec_pct": 27.55741127348643,
+      "mdr_2003_doe": 3119,
+      "harm_2003_doe_pct": 28.214171208720742,
+      "reproc_flag_Y_n": 10,
+      "reproc_flag_Y_pct": 0.29824038174768863,
+      "k510_all": 71,
+      "k510_2003": 43,
+      "recalls_n": 4,
+      "recall_events_n": 3,
+      "recalls_per_100_510k": 5.633802816901408,
+      "c1_events_n": 0,
+      "c2_events_n": 3,
+      "c3_events_n": 0
+    }
+  ],
+  "recall_root_causes_all": {
+    "Mechanical_Staple_Blade_Clip": 310,
+    "Sterility_Packaging_Contamination": 137,
+    "Thermal_Insulation_Energy": 12,
+    "Administrative_Labeling": 9,
+    "Powered_Electronics_Software": 78
+  },
+  "recall_root_causes_by_code": {
+    "GDW": {
+      "Mechanical_Staple_Blade_Clip": 129,
+      "Sterility_Packaging_Contamination": 21,
+      "Thermal_Insulation_Energy": 5,
+      "Administrative_Labeling": 4,
+      "Powered_Electronics_Software": 66
+    },
+    "GAG": {
+      "Mechanical_Staple_Blade_Clip": 8,
+      "Sterility_Packaging_Contamination": 3
+    },
+    "LFL": {
+      "Thermal_Insulation_Energy": 4,
+      "Mechanical_Staple_Blade_Clip": 51,
+      "Sterility_Packaging_Contamination": 45,
+      "Powered_Electronics_Software": 8,
+      "Administrative_Labeling": 1
+    },
+    "NLQ": {
+      "Mechanical_Staple_Blade_Clip": 5,
+      "Sterility_Packaging_Contamination": 2
+    },
+    "NUJ": {
+      "Mechanical_Staple_Blade_Clip": 18,
+      "Sterility_Packaging_Contamination": 2
+    },
+    "KNS": {
+      "Mechanical_Staple_Blade_Clip": 70,
+      "Administrative_Labeling": 2,
+      "Sterility_Packaging_Contamination": 49,
+      "Thermal_Insulation_Energy": 3,
+      "Powered_Electronics_Software": 1
+    },
+    "FZP": {
+      "Sterility_Packaging_Contamination": 13,
+      "Mechanical_Staple_Blade_Clip": 27,
+      "Powered_Electronics_Software": 3,
+      "Administrative_Labeling": 2
+    },
+    "OCW": {
+      "Sterility_Packaging_Contamination": 2,
+      "Mechanical_Staple_Blade_Clip": 2
+    }
+  },
+  "federal_register_rules": [
+    {
+      "document_number": "2021-21912",
+      "citation": "86 FR 55862",
+      "publication_date": "2021-10-07",
+      "effective_on": null,
+      "type": "Notice",
+      "title": "Agency Information Collection Activities; Comment Request; Miner's Claim for Benefits Under the Black Lung Benefit's Act (CM-911) and Employment History (CM-911A) Division of Coal Mine Workers' Compensation",
+      "abstract": "Currently, the Office of Workers' Compensation Programs is soliciting comments concerning the proposed collection: Miner's Claim for Benefits under the Black Lung Benefit's Act (CM-911) and Employment History (CM-911A). A copy of the proposed information collection request can be obtained by contacting the office listed below in the addresses section of this Notice. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed.",
+      "html_url": "https://www.federalregister.gov/documents/2021/10/07/2021-21912/agency-information-collection-activities-comment-request-miners-claim-for-benefits-under-the-black"
+    },
+    {
+      "document_number": "2019-08260",
+      "citation": "84 FR 17116",
+      "publication_date": "2019-04-24",
+      "effective_on": null,
+      "type": "Proposed Rule",
+      "title": "General and Plastic Surgery Devices; Reclassification of Certain Surgical Staplers",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is proposing to reclassify surgical staplers for internal use (currently regulated under the classification for \"manual surgical instrument for general use\" and assigned the product code GAG) from class I (general controls) into class II (special controls) and subject to premarket review. FDA is identifying the proposed special controls for surgical staplers for internal use that the Agency believes are necessary to provide a reasonable assurance of the safety and effectiveness of the device. FDA is proposing this reclassification on its own initiative based on new information. As part of this reclassification, FDA is also proposing to amend the existing classification for \"manual surgical instrument for general use\" to remove staplers and to create a separate classification regulation for surgical staplers that distinguishes between surgical staplers for internal use and external use.",
+      "html_url": "https://www.federalregister.gov/documents/2019/04/24/2019-08260/general-and-plastic-surgery-devices-reclassification-of-certain-surgical-staplers"
+    },
+    {
+      "document_number": "2024-19414",
+      "citation": "89 FR 70096",
+      "publication_date": "2024-08-29",
+      "effective_on": null,
+      "type": "Rule",
+      "title": "Medical Devices and Device-Led Combination Products; Voluntary Malfunction Summary Reporting for Manufacturers",
+      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is announcing a minor, technical modification to an alternative that permits manufacturer reporting of certain device malfunction medical device reports (MDRs) in summary form on a quarterly basis. We refer to this alternative as the \"Voluntary Malfunction Summary Reporting Program.\"",
+      "html_url": "https://www.federalregister.gov/documents/2024/08/29/2024-19414/medical-devices-and-device-led-combination-products-voluntary-malfunction-summary-reporting-for"
+    },
+    {
+      "document_number": "2021-22041",
+      "citation": null,
+      "publication_date": "2021-10-08",
+      "effective_on": null,
+      "type": "Rule",
+      "title": "General and Plastic Surgery Devices; Reclassification of Certain Surgical Staplers",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is issuing a final order to reclassify surgical staplers for internal use (formerly regulated under the classification for \"manual surgical instrument for general use\" and assigned the product code GAG) from class I (general controls) into class II (special controls) and subject to premarket review. FDA is identifying the special controls for surgical staplers for internal use that the Agency believes are necessary to provide a reasonable assurance of the safety and effectiveness of the device. FDA is issuing this reclassification on its own initiative based on new information. As part of this reclassification, FDA is also amending the existing classification for \"manual surgical instrument for general use\" to remove staplers and to create a separate classification regulation for surgical staplers that distinguishes between surgical staplers for internal use and external use.",
+      "html_url": "https://www.federalregister.gov/documents/2021/10/08/2021-22041/general-and-plastic-surgery-devices-reclassification-of-certain-surgical-staplers"
+    },
+    {
+      "document_number": "2021-22042",
+      "citation": null,
+      "publication_date": "2021-10-08",
+      "effective_on": null,
+      "type": "Notice",
+      "title": "Surgical Staplers and Staples for Internal Use-Labeling Recommendations; Guidance for Industry and Food and Drug Administration Staff; Availability",
+      "abstract": "The Food and Drug Administration (FDA, we, or Agency) is announcing the availability of a final guidance entitled \"Surgical Staplers and Staples for Internal Use--Labeling Recommendations.\" FDA is issuing this guidance to provide labeling recommendations for surgical staplers and staples for internal use. These labeling recommendations are being issued because malfunctions and misuse associated with these devices have resulted in serious adverse events, including deaths.",
+      "html_url": "https://www.federalregister.gov/documents/2021/10/08/2021-22042/surgical-staplers-and-staples-for-internal-use-labeling-recommendations-guidance-for-industry-and"
+    },
+    {
+      "document_number": "2019-08259",
+      "citation": null,
+      "publication_date": "2019-04-24",
+      "effective_on": null,
+      "type": "Notice",
+      "title": "Surgical Staplers and Staples for Internal Use-Labeling Recommendations; Draft Guidance for Industry and Food and Drug Administration Staff; Availability",
+      "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the availability of the draft guidance entitled \"Surgical Staplers and Staples for Internal Use--Labeling Recommendations.\" FDA is issuing this draft guidance to provide labeling recommendations for surgical staplers and staples for internal use. These labeling recommendations are being issued because malfunctions and misuse associated with these devices have resulted in serious adverse events, including deaths. This draft guidance is not final nor is it currently in effect.",
+      "html_url": "https://www.federalregister.gov/documents/2019/04/24/2019-08259/surgical-staplers-and-staples-for-internal-use-labeling-recommendations-draft-guidance-for-industry"
+    },
+    {
+      "document_number": "2019-08261",
+      "citation": null,
+      "publication_date": "2019-04-24",
+      "effective_on": null,
+      "type": "Notice",
+      "title": "General and Plastic Surgery Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting",
+      "abstract": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the General and Plastic Surgery Devices Panel of the Medical Devices Advisory Committee. The general function of the committee is to provide advice and recommendations to the Agency on FDA's regulatory issues. The meeting will be open to the public.",
+      "html_url": "https://www.federalregister.gov/documents/2019/04/24/2019-08261/general-and-plastic-surgery-devices-panel-of-the-medical-devices-advisory-committee-notice-of"
+    },
+    {
+      "document_number": "2016-04578",
+      "citation": null,
+      "publication_date": "2016-03-03",
+      "effective_on": null,
+      "type": "Proposed Rule",
+      "title": "General and Plastic Surgery Devices; Reclassification of Blood Lancets",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is proposing to reclassify the following three types of blood lancets used to puncture skin to obtain a drop of blood for diagnostic purposes from class I (general controls) exempt from premarket notification into class II (special controls) and subject to premarket review: Single use only blood lancets with an integral sharps injury prevention feature, single use only blood lancets without an integral sharps injury prevention feature, and multiple use blood lancets for single patient use only. FDA is identifying proposed special controls for these types of blood lancets that we believe are necessary to provide a reasonable assurance of safety and effectiveness. FDA is also proposing to reclassify multiple use blood lancets for multiple patient use from class I (general controls) exempt from premarket notification into class III (premarket approval). FDA is proposing the reclassification of these four types of blood lancets on its own initiative based on new information.",
+      "html_url": "https://www.federalregister.gov/documents/2016/03/03/2016-04578/general-and-plastic-surgery-devices-reclassification-of-blood-lancets"
+    }
+  ],
+  "did_natural_experiment": {
+    "python": {
+      "primary_doe_stap_vs_lflfzp": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 56263,
+              "harm": 10826,
+              "Malfunction": 45206,
+              "pooled_harm_pct": 19.241775234168102,
+              "mean_qtr_harm_pct": 22.425427534235045,
+              "mean_qtr_harm_n": 360.8666666666667,
+              "mean_qtr_malf": 1506.8666666666666
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 28532,
+              "harm": 5473,
+              "Malfunction": 23053,
+              "pooled_harm_pct": 19.1819711201458,
+              "mean_qtr_harm_pct": 19.076379453257246,
+              "mean_qtr_harm_n": 608.1111111111111,
+              "mean_qtr_malf": 2561.4444444444443
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 36825,
+              "harm": 2011,
+              "Malfunction": 34386,
+              "pooled_harm_pct": 5.460964019008825,
+              "mean_qtr_harm_pct": 5.714205814578851,
+              "mean_qtr_harm_n": 67.03333333333333,
+              "mean_qtr_malf": 1146.2
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 10524,
+              "harm": 609,
+              "Malfunction": 9911,
+              "pooled_harm_pct": 5.7867730900798175,
+              "mean_qtr_harm_pct": 5.838598353653552,
+              "mean_qtr_harm_n": 67.66666666666667,
+              "mean_qtr_malf": 1101.2222222222222
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 27929,
+              "harm": 1069,
+              "Malfunction": 26852,
+              "pooled_harm_pct": 3.827562748397723,
+              "mean_qtr_harm_pct": 3.9146385659324077,
+              "mean_qtr_harm_n": 53.45,
+              "mean_qtr_malf": 1342.6
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 16.71122171965621,
+          "se": 2.4931617546016343,
+          "ci_low": 11.77134128926545,
+          "ci_high": 21.651102150046967,
+          "p": 8.628384275892448e-10
+        },
+        "ols_hac_trans": {
+          "est": -3.4734406200525076,
+          "se": 2.545393260273006,
+          "ci_low": -8.516811083626886,
+          "ci_high": 1.5699298435218698,
+          "p": 0.17511460360718306
+        },
+        "ols_hac_post": {
+          "est": -6.707074360379691,
+          "se": 3.2132123437734514,
+          "ci_low": -13.073642733410392,
+          "ci_high": -0.3405059873489904,
+          "p": 0.03912555114104142
+        },
+        "binom_trans": {
+          "log_or": -0.06525485456855018,
+          "or": 0.9368286778824015,
+          "ci_low": 0.8475757608901802,
+          "ci_high": 1.0354802628866173,
+          "se": 0.05108173253754497,
+          "p": 0.20144000054128097
+        },
+        "binom_post": {
+          "log_or": -0.012549388031283248,
+          "or": 0.987529027174995,
+          "ci_low": 0.9100129097697226,
+          "ci_high": 1.0716480711905156,
+          "se": 0.04170770662267941,
+          "p": 0.7634991771115667
+        },
+        "pretrend_interaction": {
+          "est": -0.5685782164290911,
+          "se": 0.1597439009830655,
+          "ci_low": -0.8885837034659705,
+          "ci_high": -0.2485727293922117,
+          "p": 0.0007663722680781067
+        },
+        "log_malf_trans": {
+          "est": 0.7717190205390994,
+          "se": 0.2616550928050904,
+          "ci_low": 0.2532829944472139,
+          "ci_high": 1.2901550466309848,
+          "p": 0.00387719270692597
+        },
+        "log_malf_post": {
+          "est": 0.6667296171078809,
+          "se": 0.2694753563915242,
+          "ci_low": 0.13279874116125978,
+          "ci_high": 1.2006604930545022,
+          "p": 0.01485415473212704
+        },
+        "log_harm_trans": {
+          "est": 0.5597878570292725,
+          "se": 0.13187387789662708,
+          "ci_low": 0.29849667225198234,
+          "ci_high": 0.8210790418065625,
+          "p": 4.531171866977996e-05
+        },
+        "log_harm_post": {
+          "est": 0.4840870234584503,
+          "se": 0.20711699268335546,
+          "ci_low": 0.07371125178238708,
+          "ci_high": 0.8944627951345134,
+          "p": 0.021202220633023464
+        }
+      },
+      "audit_rec_stap_vs_lflfzp": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 58384,
+              "harm": 11709,
+              "Malfunction": 46417,
+              "pooled_harm_pct": 20.055152096464784,
+              "mean_qtr_harm_pct": 24.277145822316754,
+              "mean_qtr_harm_n": 390.3,
+              "mean_qtr_malf": 1547.2333333333333
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 30143,
+              "harm": 5968,
+              "Malfunction": 24168,
+              "pooled_harm_pct": 19.798958298775837,
+              "mean_qtr_harm_pct": 19.570593897322166,
+              "mean_qtr_harm_n": 663.1111111111111,
+              "mean_qtr_malf": 2685.3333333333335
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 68962,
+              "harm": 10263,
+              "Malfunction": 58667,
+              "pooled_harm_pct": 14.882108987558366,
+              "mean_qtr_harm_pct": 14.908598959219157,
+              "mean_qtr_harm_n": 513.15,
+              "mean_qtr_malf": 2933.35
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 39760,
+              "harm": 2212,
+              "Malfunction": 37085,
+              "pooled_harm_pct": 5.563380281690141,
+              "mean_qtr_harm_pct": 5.888397095062107,
+              "mean_qtr_harm_n": 73.73333333333333,
+              "mean_qtr_malf": 1236.1666666666667
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 11381,
+              "harm": 955,
+              "Malfunction": 10422,
+              "pooled_harm_pct": 8.391178279588788,
+              "mean_qtr_harm_pct": 7.892411075388886,
+              "mean_qtr_harm_n": 106.11111111111111,
+              "mean_qtr_malf": 1158.0
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 29172,
+              "harm": 1319,
+              "Malfunction": 27844,
+              "pooled_harm_pct": 4.521458933223639,
+              "mean_qtr_harm_pct": 4.56543131757088,
+              "mean_qtr_harm_n": 65.95,
+              "mean_qtr_malf": 1392.2
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 18.38874872725466,
+          "se": 2.8762623842293262,
+          "ci_low": 12.68980350707428,
+          "ci_high": 24.087693947435042,
+          "p": 3.858713807019665e-09
+        },
+        "ols_hac_trans": {
+          "est": -6.7105659053213715,
+          "se": 3.17680572545952,
+          "ci_low": -13.004999230951414,
+          "ci_high": -0.4161325796913289,
+          "p": 0.03687754493482438
+        },
+        "ols_hac_post": {
+          "est": -8.045581085606363,
+          "se": 3.528202509701634,
+          "ci_low": -15.036262095357177,
+          "ci_high": -1.0549000758555502,
+          "p": 0.024478688356487668
+        },
+        "binom_trans": {
+          "log_or": -0.45743267184403597,
+          "or": 0.6329064400161096,
+          "ci_low": 0.5805925265082962,
+          "ci_high": 0.689934064812909,
+          "se": 0.04401705492095067,
+          "p": 2.691614617338804e-25
+        },
+        "binom_post": {
+          "log_or": -0.14268280773877046,
+          "or": 0.867029040185609,
+          "ci_low": 0.8037692760133724,
+          "ci_high": 0.9352675935235321,
+          "se": 0.038653170092259846,
+          "p": 0.00022305721433794537
+        },
+        "pretrend_interaction": {
+          "est": -0.6743109802106877,
+          "se": 0.15605815023005604,
+          "ci_low": -0.9869330212596144,
+          "ci_high": -0.3616889391617611,
+          "p": 6.425134542937874e-05
+        },
+        "log_malf_trans": {
+          "est": 0.827763049953432,
+          "se": 0.2640565955382445,
+          "ci_low": 0.30456875403282724,
+          "ci_high": 1.3509573458740367,
+          "p": 0.0021962563266941268
+        },
+        "log_malf_post": {
+          "est": 0.7324329699120209,
+          "se": 0.2730153461215965,
+          "ci_low": 0.19148805808943126,
+          "ci_high": 1.2733778817346106,
+          "p": 0.008407895583271159
+        },
+        "log_harm_trans": {
+          "est": 0.33015718555163287,
+          "se": 0.17208019271549888,
+          "ci_low": -0.01079765818612849,
+          "ci_high": 0.6711120292893942,
+          "p": 0.05757737846027806
+        },
+        "log_harm_post": {
+          "est": 0.4359121052268139,
+          "se": 0.18570552883652136,
+          "ci_low": 0.06796040453121349,
+          "ci_high": 0.8038638059224144,
+          "p": 0.020664736603709894
+        }
+      },
+      "sens_doe_washout2019": {
+        "n_obs": 110,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 28,
+              "total": 47872,
+              "harm": 9145,
+              "Malfunction": 38499,
+              "pooled_harm_pct": 19.10302473262032,
+              "mean_qtr_harm_pct": 22.59043237792488,
+              "mean_qtr_harm_n": 326.60714285714283,
+              "mean_qtr_malf": 1374.9642857142858
+            },
+            "transition": {
+              "n_qtr": 7,
+              "total": 21579,
+              "harm": 4075,
+              "Malfunction": 17500,
+              "pooled_harm_pct": 18.884100282682237,
+              "mean_qtr_harm_pct": 18.78258366957116,
+              "mean_qtr_harm_n": 582.1428571428571,
+              "mean_qtr_malf": 2500.0
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 28,
+              "total": 34070,
+              "harm": 1894,
+              "Malfunction": 31748,
+              "pooled_harm_pct": 5.559142941003816,
+              "mean_qtr_harm_pct": 5.8257656684187635,
+              "mean_qtr_harm_n": 67.64285714285714,
+              "mean_qtr_malf": 1133.857142857143
+            },
+            "transition": {
+              "n_qtr": 7,
+              "total": 7954,
+              "harm": 496,
+              "Malfunction": 7457,
+              "pooled_harm_pct": 6.23585617299472,
+              "mean_qtr_harm_pct": 6.254650772300116,
+              "mean_qtr_harm_n": 70.85714285714286,
+              "mean_qtr_malf": 1065.2857142857142
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 27929,
+              "harm": 1069,
+              "Malfunction": 26852,
+              "pooled_harm_pct": 3.827562748397723,
+              "mean_qtr_harm_pct": 3.9146385659324077,
+              "mean_qtr_harm_n": 53.45,
+              "mean_qtr_malf": 1342.6
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 16.764666709506116,
+          "se": 2.6340893575479636,
+          "ci_low": 11.54116866553708,
+          "ci_high": 21.988164753475154,
+          "p": 5.371936502771426e-09
+        },
+        "ols_hac_trans": {
+          "est": -4.2367338122350695,
+          "se": 2.6166099918980863,
+          "ci_low": -9.42556961818233,
+          "ci_high": 0.9521019937121906,
+          "p": 0.1084395804288304
+        },
+        "ols_hac_post": {
+          "est": -6.76051935022961,
+          "se": 3.3253957808471446,
+          "ci_low": -13.354903973858178,
+          "ci_high": -0.166134726601042,
+          "p": 0.044600358535256464
+        },
+        "binom_trans": {
+          "log_or": -0.13629213444946175,
+          "or": 0.872587682328486,
+          "ci_low": 0.7817314346663865,
+          "ci_high": 0.9740036406190312,
+          "se": 0.05609790658405835,
+          "p": 0.015117976927340817
+        },
+        "binom_post": {
+          "log_or": 0.015261914260303822,
+          "or": 1.0153789720241135,
+          "ci_low": 0.934502281086812,
+          "ci_high": 1.1032551527105046,
+          "se": 0.042348533356852645,
+          "p": 0.7185568046172177
+        },
+        "pretrend_interaction": {
+          "est": -0.6882228470572717,
+          "se": 0.12229845332753392,
+          "ci_low": -0.9336326476909536,
+          "ci_high": -0.44281304642358976,
+          "p": 7.413954559857479e-07
+        },
+        "log_malf_trans": {
+          "est": 0.8424879801990414,
+          "se": 0.2582656276387436,
+          "ci_low": 0.33033754880622623,
+          "ci_high": 1.3546384115918566,
+          "p": 0.0014962846756059898
+        },
+        "log_malf_post": {
+          "est": 0.7279284846412755,
+          "se": 0.261401558697054,
+          "ci_low": 0.20955938427955556,
+          "ci_high": 1.2462975850029954,
+          "p": 0.006366664610365862
+        },
+        "log_harm_trans": {
+          "est": 0.5459043905753375,
+          "se": 0.1208194099366427,
+          "ci_low": 0.30631496675069236,
+          "ci_high": 0.7854938143999826,
+          "p": 1.6529205565242895e-05
+        },
+        "log_harm_post": {
+          "est": 0.5601177921441376,
+          "se": 0.19109499880642375,
+          "ci_low": 0.18116923839924287,
+          "ci_high": 0.9390663458890323,
+          "p": 0.004153309322865699
+        }
+      },
+      "sens_doe_ctrl_lfl": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 56263,
+              "harm": 10826,
+              "Malfunction": 45206,
+              "pooled_harm_pct": 19.241775234168102,
+              "mean_qtr_harm_pct": 22.425427534235045,
+              "mean_qtr_harm_n": 360.8666666666667,
+              "mean_qtr_malf": 1506.8666666666666
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 28532,
+              "harm": 5473,
+              "Malfunction": 23053,
+              "pooled_harm_pct": 19.1819711201458,
+              "mean_qtr_harm_pct": 19.076379453257246,
+              "mean_qtr_harm_n": 608.1111111111111,
+              "mean_qtr_malf": 2561.4444444444443
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 20758,
+              "harm": 979,
+              "Malfunction": 19637,
+              "pooled_harm_pct": 4.716253974371327,
+              "mean_qtr_harm_pct": 4.836677842321546,
+              "mean_qtr_harm_n": 32.63333333333333,
+              "mean_qtr_malf": 654.5666666666667
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 6394,
+              "harm": 321,
+              "Malfunction": 6073,
+              "pooled_harm_pct": 5.020331560838286,
+              "mean_qtr_harm_pct": 4.951104230100358,
+              "mean_qtr_harm_n": 35.666666666666664,
+              "mean_qtr_malf": 674.7777777777778
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 19058,
+              "harm": 630,
+              "Malfunction": 18423,
+              "pooled_harm_pct": 3.3056983943750655,
+              "mean_qtr_harm_pct": 3.340321905001832,
+              "mean_qtr_harm_n": 31.5,
+              "mean_qtr_malf": 921.15
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 17.588749691913513,
+          "se": 2.532823328501895,
+          "ci_low": 12.570284936864805,
+          "ci_high": 22.60721444696222,
+          "p": 2.63128656695422e-10
+        },
+        "ols_hac_trans": {
+          "est": -3.463474468756621,
+          "se": 2.5864203865532382,
+          "ci_low": -8.588134923986303,
+          "ci_high": 1.6611859864730603,
+          "p": 0.18324964908580535
+        },
+        "ols_hac_post": {
+          "est": -7.010285671706423,
+          "se": 3.2215880214572588,
+          "ci_low": -13.393449376429956,
+          "ci_high": -0.6271219669828882,
+          "p": 0.03165328349280678
+        },
+        "binom_trans": {
+          "log_or": -0.0695306663558854,
+          "or": 0.9328315264023526,
+          "ci_low": 0.8156313664350463,
+          "ci_high": 1.066872477518237,
+          "se": 0.0685010798748957,
+          "p": 0.3100914211153508
+        },
+        "binom_post": {
+          "log_or": -0.015014151727882369,
+          "or": 0.9850979986656041,
+          "ci_low": 0.8855473618327302,
+          "ci_high": 1.0958398260784152,
+          "se": 0.05435468647172504,
+          "p": 0.782374854611859
+        },
+        "pretrend_interaction": {
+          "est": -0.6661408230738204,
+          "se": 0.17615877368536298,
+          "ci_low": -1.0190292515026464,
+          "ci_high": -0.31325239464499427,
+          "p": 0.0003807936858333898
+        },
+        "log_malf_trans": {
+          "est": 0.6938906818557407,
+          "se": 0.26408774959410297,
+          "ci_low": 0.17063465816694012,
+          "ci_high": 1.217146705544541,
+          "p": 0.009806848754472478
+        },
+        "log_malf_post": {
+          "est": 0.47702189335641965,
+          "se": 0.2700820861162746,
+          "ci_low": -0.058111139766044206,
+          "ci_high": 1.0121549264788836,
+          "p": 0.08008510136816453
+        },
+        "log_harm_trans": {
+          "est": 0.4308673271156626,
+          "se": 0.22043763788247217,
+          "ci_low": -0.00590159551333963,
+          "ci_high": 0.8676362497446648,
+          "p": 0.0531226134867043
+        },
+        "log_harm_post": {
+          "est": 0.19649408589754713,
+          "se": 0.2460969272503148,
+          "ci_low": -0.2911154294735785,
+          "ci_high": 0.6841036012686728,
+          "p": 0.42630393471143757
+        }
+      },
+      "sens_doe_ctrl_fzp": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 56263,
+              "harm": 10826,
+              "Malfunction": 45206,
+              "pooled_harm_pct": 19.241775234168102,
+              "mean_qtr_harm_pct": 22.425427534235045,
+              "mean_qtr_harm_n": 360.8666666666667,
+              "mean_qtr_malf": 1506.8666666666666
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 28532,
+              "harm": 5473,
+              "Malfunction": 23053,
+              "pooled_harm_pct": 19.1819711201458,
+              "mean_qtr_harm_pct": 19.076379453257246,
+              "mean_qtr_harm_n": 608.1111111111111,
+              "mean_qtr_malf": 2561.4444444444443
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 16068,
+              "harm": 1033,
+              "Malfunction": 14749,
+              "pooled_harm_pct": 6.428927059995021,
+              "mean_qtr_harm_pct": 6.647030353232489,
+              "mean_qtr_harm_n": 34.43333333333333,
+              "mean_qtr_malf": 491.6333333333333
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 4130,
+              "harm": 288,
+              "Malfunction": 3838,
+              "pooled_harm_pct": 6.973365617433414,
+              "mean_qtr_harm_pct": 7.32835006902459,
+              "mean_qtr_harm_n": 32.0,
+              "mean_qtr_malf": 426.44444444444446
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 8871,
+              "harm": 439,
+              "Malfunction": 8429,
+              "pooled_harm_pct": 4.948709277420809,
+              "mean_qtr_harm_pct": 5.228916665792163,
+              "mean_qtr_harm_n": 21.95,
+              "mean_qtr_malf": 421.45
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 15.778397181002568,
+          "se": 2.557324939323482,
+          "ci_low": 10.711385624853927,
+          "ci_high": 20.84540873715121,
+          "p": 1.1163911460657313e-08
+        },
+        "ols_hac_trans": {
+          "est": -4.030367796769904,
+          "se": 2.652877364771054,
+          "ci_low": -9.286704235539428,
+          "ci_high": 1.2259686419996205,
+          "p": 0.13151905929530164
+        },
+        "ols_hac_post": {
+          "est": -7.088527921585807,
+          "se": 3.414306957829788,
+          "ci_low": -13.853539495022734,
+          "ci_high": -0.3235163481488792,
+          "p": 0.04017110028357143
+        },
+        "binom_trans": {
+          "log_or": -0.09097889698298145,
+          "or": 0.913036978530859,
+          "ci_low": 0.793696457016828,
+          "ci_high": 1.0503215893114228,
+          "se": 0.07146698458894127,
+          "p": 0.20301096347941494
+        },
+        "binom_post": {
+          "log_or": -0.10770022174028854,
+          "or": 0.8978967260067443,
+          "ci_low": 0.7973438944110358,
+          "ci_high": 1.0111302490992922,
+          "se": 0.06059642113692138,
+          "p": 0.07551291695567137
+        },
+        "pretrend_interaction": {
+          "est": -0.44897755838484443,
+          "se": 0.14695784101450815,
+          "ci_low": -0.743369489459079,
+          "ci_high": -0.15458562731060987,
+          "p": 0.0034415987616743535
+        },
+        "log_malf_trans": {
+          "est": 0.8877888911596472,
+          "se": 0.2824081663198169,
+          "ci_low": 0.3282333101344964,
+          "ci_high": 1.4473444721847981,
+          "p": 0.002136231004247824
+        },
+        "log_malf_post": {
+          "est": 0.9755725703660513,
+          "se": 0.27733666869358603,
+          "ci_low": 0.42606551179651386,
+          "ci_high": 1.5250796289355888,
+          "p": 0.0006300611698051983
+        },
+        "log_harm_trans": {
+          "est": 0.6033574043177228,
+          "se": 0.1742050422385195,
+          "ci_low": 0.25819244362428406,
+          "ci_high": 0.9485223650111615,
+          "p": 0.0007563079368593101
+        },
+        "log_harm_post": {
+          "est": 0.7154447554844398,
+          "se": 0.2687496497946713,
+          "ci_low": 0.18295177413466235,
+          "ci_high": 1.247937736834217,
+          "p": 0.008907570338713547
+        }
+      },
+      "sens_doe_ctrl_kns": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 56263,
+              "harm": 10826,
+              "Malfunction": 45206,
+              "pooled_harm_pct": 19.241775234168102,
+              "mean_qtr_harm_pct": 22.425427534235045,
+              "mean_qtr_harm_n": 360.8666666666667,
+              "mean_qtr_malf": 1506.8666666666666
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 28532,
+              "harm": 5473,
+              "Malfunction": 23053,
+              "pooled_harm_pct": 19.1819711201458,
+              "mean_qtr_harm_pct": 19.076379453257246,
+              "mean_qtr_harm_n": 608.1111111111111,
+              "mean_qtr_malf": 2561.4444444444443
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 3403,
+              "harm": 504,
+              "Malfunction": 2890,
+              "pooled_harm_pct": 14.810461357625625,
+              "mean_qtr_harm_pct": 14.259155202471245,
+              "mean_qtr_harm_n": 16.8,
+              "mean_qtr_malf": 96.33333333333333
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 1799,
+              "harm": 482,
+              "Malfunction": 1317,
+              "pooled_harm_pct": 26.79266259032796,
+              "mean_qtr_harm_pct": 27.005800127286207,
+              "mean_qtr_harm_n": 53.55555555555556,
+              "mean_qtr_malf": 146.33333333333334
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 5607,
+              "harm": 1644,
+              "Malfunction": 3961,
+              "pooled_harm_pct": 29.320492241840558,
+              "mean_qtr_harm_pct": 29.955870776331846,
+              "mean_qtr_harm_n": 82.2,
+              "mean_qtr_malf": 198.05
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 8.166272331763818,
+          "se": 3.139158579629124,
+          "ci_low": 1.9464319997910815,
+          "ci_high": 14.386112663736554,
+          "p": 0.0105375107984781
+        },
+        "ols_hac_trans": {
+          "est": -16.095693005792757,
+          "se": 3.461578058702671,
+          "ci_low": -22.95436620615541,
+          "ci_high": -9.237019805430105,
+          "p": 9.145851672166007e-06
+        },
+        "ols_hac_post": {
+          "est": -24.20335718288672,
+          "se": 4.57848230933439,
+          "ci_low": -33.2750329853198,
+          "ci_high": -15.131681380453642,
+          "p": 6.231668642704055e-07
+        },
+        "binom_trans": {
+          "log_or": -0.7482304070301532,
+          "or": 0.473203189306704,
+          "ci_low": 0.4091659475438332,
+          "ci_high": 0.5472626930813886,
+          "se": 0.07418574412413724,
+          "p": 6.377441375738395e-24
+        },
+        "binom_post": {
+          "log_or": -1.254752296419247,
+          "or": 0.28514647127927567,
+          "ci_low": 0.2542210543962301,
+          "ci_high": 0.31983389525359673,
+          "se": 0.0585708169036199,
+          "p": 8.18720062560711e-102
+        },
+        "pretrend_interaction": {
+          "est": -1.2397958565218405,
+          "se": 0.17197684785165065,
+          "ci_low": -1.5843068808373721,
+          "ci_high": -0.8952848322063088,
+          "p": 1.561776902176257e-09
+        },
+        "log_malf_trans": {
+          "est": 0.315625269203733,
+          "se": 0.2754402682556682,
+          "ci_low": -0.2301243149884744,
+          "ci_high": 0.8613748533959404,
+          "p": 0.25428159224968855
+        },
+        "log_malf_post": {
+          "est": 0.12054424986194306,
+          "se": 0.28475688486676726,
+          "ci_low": -0.44366501589311397,
+          "ci_high": 0.6847535156170002,
+          "p": 0.6728711181344356
+        },
+        "log_harm_trans": {
+          "est": -0.7329535682391901,
+          "se": 0.23351419018718272,
+          "ci_low": -1.1956320030399537,
+          "ci_high": -0.2702751334384266,
+          "p": 0.002168896658959405
+        },
+        "log_harm_post": {
+          "est": -1.4852835162530582,
+          "se": 0.27168737812292904,
+          "ci_low": -2.0235972297120863,
+          "ci_high": -0.9469698027940303,
+          "p": 2.810415871683172e-07
+        }
+      },
+      "sens_doe_gdw_only": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 55397,
+              "harm": 10470,
+              "Malfunction": 44707,
+              "pooled_harm_pct": 18.899940429987183,
+              "mean_qtr_harm_pct": 22.03004866610008,
+              "mean_qtr_harm_n": 349.0,
+              "mean_qtr_malf": 1490.2333333333333
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 28414,
+              "harm": 5440,
+              "Malfunction": 22968,
+              "pooled_harm_pct": 19.14549165904132,
+              "mean_qtr_harm_pct": 19.04245991961738,
+              "mean_qtr_harm_n": 604.4444444444445,
+              "mean_qtr_malf": 2552.0
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 62254,
+              "harm": 8727,
+              "Malfunction": 53499,
+              "pooled_harm_pct": 14.018376329231856,
+              "mean_qtr_harm_pct": 13.835195528617579,
+              "mean_qtr_harm_n": 436.35,
+              "mean_qtr_malf": 2674.95
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 36825,
+              "harm": 2011,
+              "Malfunction": 34386,
+              "pooled_harm_pct": 5.460964019008825,
+              "mean_qtr_harm_pct": 5.714205814578851,
+              "mean_qtr_harm_n": 67.03333333333333,
+              "mean_qtr_malf": 1146.2
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 10524,
+              "harm": 609,
+              "Malfunction": 9911,
+              "pooled_harm_pct": 5.7867730900798175,
+              "mean_qtr_harm_pct": 5.838598353653552,
+              "mean_qtr_harm_n": 67.66666666666667,
+              "mean_qtr_malf": 1101.2222222222222
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 27929,
+              "harm": 1069,
+              "Malfunction": 26852,
+              "pooled_harm_pct": 3.827562748397723,
+              "mean_qtr_harm_pct": 3.9146385659324077,
+              "mean_qtr_harm_n": 53.45,
+              "mean_qtr_malf": 1342.6
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 16.315842851521232,
+          "se": 2.4423110168275213,
+          "ci_low": 11.476716639719637,
+          "ci_high": 21.154969063322827,
+          "p": 9.622000800793394e-10
+        },
+        "ols_hac_trans": {
+          "est": -3.1119812855574027,
+          "se": 2.4928023277567646,
+          "ci_low": -8.051149557728241,
+          "ci_high": 1.8271869866134356,
+          "p": 0.21449283177786468
+        },
+        "ols_hac_post": {
+          "est": -6.395285888836053,
+          "se": 3.18589353739724,
+          "ci_low": -12.707725548898011,
+          "ci_high": -0.08284622877409564,
+          "p": 0.04711767248339866
+        },
+        "binom_trans": {
+          "log_or": -0.045460876112930815,
+          "or": 0.955556986944284,
+          "ci_low": 0.8644425566771403,
+          "ci_high": 1.0562751084443283,
+          "se": 0.05112731981014494,
+          "p": 0.3739117530362974
+        },
+        "binom_post": {
+          "log_or": 0.015287459236973028,
+          "or": 1.0154049101875577,
+          "ci_low": 0.9354772559418109,
+          "ci_high": 1.102161624009741,
+          "se": 0.04182954336492989,
+          "p": 0.714760310959139
+        },
+        "pretrend_interaction": {
+          "est": -0.5541555938934442,
+          "se": 0.16238681509595163,
+          "ci_low": -0.8794554740976748,
+          "ci_high": -0.2288557136892136,
+          "p": 0.0012018083347027492
+        },
+        "log_malf_trans": {
+          "est": 0.7853023877697831,
+          "se": 0.2649993177683937,
+          "ci_low": 0.2602402085931429,
+          "ci_high": 1.3103645669464234,
+          "p": 0.0037170653031093235
+        },
+        "log_malf_post": {
+          "est": 0.6248496053109824,
+          "se": 0.27585242445273755,
+          "ci_low": 0.0782833864465925,
+          "ci_high": 1.1714158241753725,
+          "p": 0.025426185858492132
+        },
+        "log_harm_trans": {
+          "est": 0.5942361375803129,
+          "se": 0.1374320793839035,
+          "ci_low": 0.3219320890349626,
+          "ci_high": 0.8665401861256632,
+          "p": 3.340111519526905e-05
+        },
+        "log_harm_post": {
+          "est": 0.45586054364299083,
+          "se": 0.22504260197182172,
+          "ci_low": 0.009967474959026834,
+          "ci_high": 0.9017536123269548,
+          "p": 0.045176556258931584
+        }
+      },
+      "sens_doe_gag_only": {
+        "n_obs": 118,
+        "era_means": {
+          "treat": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 878,
+              "harm": 360,
+              "Malfunction": 507,
+              "pooled_harm_pct": 41.00227790432802,
+              "mean_qtr_harm_pct": 43.32648427417572,
+              "mean_qtr_harm_n": 12.0,
+              "mean_qtr_malf": 16.9
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 119,
+              "harm": 34,
+              "Malfunction": 85,
+              "pooled_harm_pct": 28.571428571428573,
+              "mean_qtr_harm_pct": 32.68309663046505,
+              "mean_qtr_harm_n": 3.7777777777777777,
+              "mean_qtr_malf": 9.444444444444445
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 3610,
+              "harm": 461,
+              "Malfunction": 3144,
+              "pooled_harm_pct": 12.770083102493075,
+              "mean_qtr_harm_pct": 21.81096858428854,
+              "mean_qtr_harm_n": 23.05,
+              "mean_qtr_malf": 157.2
+            }
+          },
+          "ctrl": {
+            "pre_asr": {
+              "n_qtr": 30,
+              "total": 36825,
+              "harm": 2011,
+              "Malfunction": 34386,
+              "pooled_harm_pct": 5.460964019008825,
+              "mean_qtr_harm_pct": 5.714205814578851,
+              "mean_qtr_harm_n": 67.03333333333333,
+              "mean_qtr_malf": 1146.2
+            },
+            "transition": {
+              "n_qtr": 9,
+              "total": 10524,
+              "harm": 609,
+              "Malfunction": 9911,
+              "pooled_harm_pct": 5.7867730900798175,
+              "mean_qtr_harm_pct": 5.838598353653552,
+              "mean_qtr_harm_n": 67.66666666666667,
+              "mean_qtr_malf": 1101.2222222222222
+            },
+            "post_c2": {
+              "n_qtr": 20,
+              "total": 27929,
+              "harm": 1069,
+              "Malfunction": 26852,
+              "pooled_harm_pct": 3.827562748397723,
+              "mean_qtr_harm_pct": 3.9146385659324077,
+              "mean_qtr_harm_n": 53.45,
+              "mean_qtr_malf": 1342.6
+            }
+          }
+        },
+        "ols_hac_treat_base": {
+          "est": 37.61227845959688,
+          "se": 3.4325864946776394,
+          "ci_low": 30.811048327061393,
+          "ci_high": 44.41350859213237,
+          "p": 1.9863040975457565e-19
+        },
+        "ols_hac_trans": {
+          "est": -10.767780182785362,
+          "se": 6.200325675200434,
+          "ci_low": -23.052930718421575,
+          "ci_high": 1.5173703528508504,
+          "p": 0.08519893192768534
+        },
+        "ols_hac_post": {
+          "est": -19.71594844124072,
+          "se": 6.345941534227695,
+          "ci_low": -32.289618135746444,
+          "ci_high": -7.142278746734993,
+          "p": 0.0023963100335843033
+        },
+        "binom_trans": {
+          "log_or": -0.6138212417608311,
+          "or": 0.5412785559691381,
+          "ci_low": 0.3520710110430338,
+          "ci_high": 0.8321686988203185,
+          "se": 0.2194393602303333,
+          "p": 0.005154364121770806
+        },
+        "binom_post": {
+          "log_or": -1.18504390218306,
+          "or": 0.305732756868613,
+          "ci_low": 0.25466802665101373,
+          "ci_high": 0.36703672562152145,
+          "se": 0.09324006941951705,
+          "p": 5.230188331338283e-37
+        },
+        "pretrend_interaction": {
+          "est": 0.16705322497360997,
+          "se": 0.27755806017292606,
+          "ci_low": -0.38896238300922326,
+          "ci_high": 0.7230688329564432,
+          "p": 0.5496913178536267
+        },
+        "log_malf_trans": {
+          "est": -0.5033887612063587,
+          "se": 0.3365588512761596,
+          "ci_low": -1.170236983157984,
+          "ci_high": 0.16345946074526674,
+          "p": 0.13754615073241008
+        },
+        "log_malf_post": {
+          "est": 1.350231106042854,
+          "se": 0.8270868722511924,
+          "ci_low": -0.2885355110551988,
+          "ci_high": 2.9889977231409066,
+          "p": 0.10537963173890139
+        },
+        "log_harm_trans": {
+          "est": -1.1035801347234273,
+          "se": 0.24045503198193724,
+          "ci_low": -1.580010957827542,
+          "ci_high": -0.6271493116193125,
+          "p": 1.167100573725977e-05
+        },
+        "log_harm_post": {
+          "est": 0.6494528013695262,
+          "se": 0.5085413963377552,
+          "ci_low": -0.358156788010632,
+          "ci_high": 1.6570623907496844,
+          "p": 0.20421194219739844
+        }
+      },
+      "post_asr_clean_2021Q4": {
+        "n_obs": 58,
+        "era_means": {
+          "treat": {
+            "pre_policy": {
+              "n_qtr": 9,
+              "total": 28532,
+              "harm": 5473,
+              "Malfunction": 23053,
+              "pooled_harm_pct": 19.1819711201458,
+              "mean_qtr_harm_pct": 19.076379453257246,
+              "mean_qtr_harm_n": 608.1111111111111,
+              "mean_qtr_malf": 2561.4444444444443
+            },
+            "post_policy": {
+              "n_qtr": 20,
+              "total": 65864,
+              "harm": 9188,
+              "Malfunction": 56643,
+              "pooled_harm_pct": 13.949957488157414,
+              "mean_qtr_harm_pct": 13.918785925208908,
+              "mean_qtr_harm_n": 459.4,
+              "mean_qtr_malf": 2832.15
+            }
+          },
+          "ctrl": {
+            "pre_policy": {
+              "n_qtr": 9,
+              "total": 10524,
+              "harm": 609,
+              "Malfunction": 9911,
+              "pooled_harm_pct": 5.7867730900798175,
+              "mean_qtr_harm_pct": 5.838598353653552,
+              "mean_qtr_harm_n": 67.66666666666667,
+              "mean_qtr_malf": 1101.2222222222222
+            },
+            "post_policy": {
+              "n_qtr": 20,
+              "total": 27929,
+              "harm": 1069,
+              "Malfunction": 26852,
+              "pooled_harm_pct": 3.827562748397723,
+              "mean_qtr_harm_pct": 3.9146385659324077,
+              "mean_qtr_harm_n": 53.45,
+              "mean_qtr_malf": 1342.6
+            }
+          }
+        },
+        "ols_hac_post": {
+          "est": -3.2336337403271966,
+          "se": 2.1727735533314965,
+          "ci_low": -7.589782435324283,
+          "ci_high": 1.1225149546698892,
+          "p": 0.14250149851783192
+        },
+        "binom_post": {
+          "log_or": 0.052705466537268014,
+          "or": 1.0541191260361469,
+          "ci_low": 0.9456710496705042,
+          "ci_high": 1.1750038581199762,
+          "se": 0.055390798244809344,
+          "p": 0.34134034074912056
+        },
+        "pretrend_interaction": {
+          "est": -0.24987471808231254,
+          "se": 0.17524326894502523,
+          "ci_low": -0.6257341484626485,
+          "ci_high": 0.12598471229802344,
+          "p": 0.17582061704090762
+        },
+        "log_harm_post": {
+          "est": -0.07570083357082247,
+          "se": 0.1814843671321405,
+          "ci_low": -0.4395550823639683,
+          "ci_high": 0.28815341522232335,
+          "p": 0.6782440050927939
+        }
+      },
+      "post_asr_clean_180d_2022Q3": {
+        "n_obs": 58,
+        "era_means": {
+          "treat": {
+            "pre_policy": {
+              "n_qtr": 12,
+              "total": 38070,
+              "harm": 7550,
+              "Malfunction": 30511,
+              "pooled_harm_pct": 19.831888626214866,
+              "mean_qtr_harm_pct": 19.73635508053862,
+              "mean_qtr_harm_n": 629.1666666666666,
+              "mean_qtr_malf": 2542.5833333333335
+            },
+            "post_policy": {
+              "n_qtr": 17,
+              "total": 56326,
+              "harm": 7111,
+              "Malfunction": 49185,
+              "pooled_harm_pct": 12.62472037780066,
+              "mean_qtr_harm_pct": 12.542757212766467,
+              "mean_qtr_harm_n": 418.29411764705884,
+              "mean_qtr_malf": 2893.235294117647
+            }
+          },
+          "ctrl": {
+            "pre_policy": {
+              "n_qtr": 12,
+              "total": 14230,
+              "harm": 822,
+              "Malfunction": 13404,
+              "pooled_harm_pct": 5.776528460997892,
+              "mean_qtr_harm_pct": 5.8564358381194905,
+              "mean_qtr_harm_n": 68.5,
+              "mean_qtr_malf": 1117.0
+            },
+            "post_policy": {
+              "n_qtr": 17,
+              "total": 24223,
+              "harm": 856,
+              "Malfunction": 23359,
+              "pooled_harm_pct": 3.533831482475333,
+              "mean_qtr_harm_pct": 3.562525084946837,
+              "mean_qtr_harm_n": 50.35294117647059,
+              "mean_qtr_malf": 1374.0588235294117
+            }
+          }
+        },
+        "ols_hac_post": {
+          "est": -4.8996871145995,
+          "se": 1.2936810337553037,
+          "ci_low": -7.493361424697223,
+          "ci_high": -2.3060128045017767,
+          "p": 0.0003844793497809673
+        },
+        "binom_post": {
+          "log_or": -0.022777685244883494,
+          "or": 0.9774797677948688,
+          "ci_low": 0.8807212749207114,
+          "ci_high": 1.0848684182567616,
+          "se": 0.05318183234031072,
+          "p": 0.6684339994069454
+        },
+        "pretrend_interaction": {
+          "est": 0.11344668390417173,
+          "se": 0.14669621959452628,
+          "ci_low": -0.19255626802209252,
+          "ci_high": 0.419449635830436,
+          "p": 0.4483632537146539
+        },
+        "log_harm_post": {
+          "est": -0.1412767514708028,
+          "se": 0.12933107898606463,
+          "ci_low": -0.40056995304897736,
+          "ci_high": 0.1180164501073718,
+          "p": 0.2795222938794135
+        }
+      },
+      "post_asr_clean_2023Q1_impl": {
+        "n_obs": 58,
+        "era_means": {
+          "treat": {
+            "pre_policy": {
+              "n_qtr": 14,
+              "total": 44440,
+              "harm": 8889,
+              "Malfunction": 35539,
+              "pooled_harm_pct": 20.002250225022504,
+              "mean_qtr_harm_pct": 19.918805928338525,
+              "mean_qtr_harm_n": 634.9285714285714,
+              "mean_qtr_malf": 2538.5
+            },
+            "post_policy": {
+              "n_qtr": 15,
+              "total": 49956,
+              "harm": 5772,
+              "Malfunction": 44157,
+              "pooled_harm_pct": 11.554167667547441,
+              "mean_qtr_harm_pct": 11.413323372450268,
+              "mean_qtr_harm_n": 384.8,
+              "mean_qtr_malf": 2943.8
+            }
+          },
+          "ctrl": {
+            "pre_policy": {
+              "n_qtr": 14,
+              "total": 16646,
+              "harm": 938,
+              "Malfunction": 15703,
+              "pooled_harm_pct": 5.634987384356602,
+              "mean_qtr_harm_pct": 5.707653628102582,
+              "mean_qtr_harm_n": 67.0,
+              "mean_qtr_malf": 1121.642857142857
+            },
+            "post_policy": {
+              "n_qtr": 15,
+              "total": 21807,
+              "harm": 740,
+              "Malfunction": 21060,
+              "pooled_harm_pct": 3.393405787132572,
+              "mean_qtr_harm_pct": 3.395533713872931,
+              "mean_qtr_harm_n": 49.333333333333336,
+              "mean_qtr_malf": 1404.0
+            }
+          }
+        },
+        "ols_hac_post": {
+          "est": -6.193362641658599,
+          "se": 0.8057386338255673,
+          "ci_low": -7.80877134030842,
+          "ci_high": -4.577953943008778,
+          "p": 3.167700739035314e-10
+        },
+        "binom_post": {
+          "log_or": -0.11855290246373826,
+          "or": 0.8882048261902764,
+          "ci_low": 0.7997430124524815,
+          "ci_high": 0.9864516488220945,
+          "se": 0.0535264973937259,
+          "p": 0.026770695872343854
+        },
+        "pretrend_interaction": {
+          "est": 0.19374829208380526,
+          "se": 0.1136539516810672,
+          "ci_low": -0.04082193531408995,
+          "ci_high": 0.42831851948170047,
+          "p": 0.10115999916937213
+        },
+        "log_harm_post": {
+          "est": -0.21811932677368995,
+          "se": 0.10296225130987531,
+          "ci_low": -0.4245462118900726,
+          "ci_high": -0.011692441657307318,
+          "p": 0.03875518638641963
+        }
+      }
+    },
+    "r": {
+      "primary_doe_stap_vs_lflfzp": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -3.4734406201,
+          "se": 2.5453932603,
+          "p": 0.17511460361
+        },
+        "ols_hac_post": {
+          "est": -6.7070743604,
+          "se": 3.2132123438,
+          "p": 0.039125551141
+        },
+        "ols_hac_treat_base": {
+          "est": 16.7112217197,
+          "se": 2.4931617546,
+          "p": 8.6283842759e-10
+        },
+        "binom_trans": {
+          "log_or": -0.065254854568,
+          "or": 0.93682867788,
+          "ci_low": 0.8475757669,
+          "ci_high": 1.0354802555,
+          "se": 0.051081728922,
+          "p": 0.20143996864
+        },
+        "binom_post": {
+          "log_or": -0.012549388031,
+          "or": 0.98752902718,
+          "ci_low": 0.91001292061,
+          "ci_high": 1.0716480584,
+          "se": 0.041707700544,
+          "p": 0.76349914367
+        },
+        "pretrend_interaction": {
+          "est": -0.56857821643,
+          "se": 0.15974390098,
+          "p": 0.00076637226808
+        },
+        "log_malf_trans": {
+          "est": 0.77171902054,
+          "se": 0.26165509281,
+          "p": 0.0038771927069
+        },
+        "log_malf_post": {
+          "est": 0.66672961711,
+          "se": 0.26947535639,
+          "p": 0.014854154732
+        },
+        "log_harm_trans": {
+          "est": 0.55978785703,
+          "se": 0.1318738779,
+          "p": 4.531171867e-05
+        },
+        "log_harm_post": {
+          "est": 0.48408702346,
+          "se": 0.20711699268,
+          "p": 0.021202220633
+        }
+      },
+      "audit_rec_stap_vs_lflfzp": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -6.7105659053,
+          "se": 3.1768057255,
+          "p": 0.036877544935
+        },
+        "ols_hac_post": {
+          "est": -8.0455810856,
+          "se": 3.5282025097,
+          "p": 0.024478688356
+        },
+        "ols_hac_treat_base": {
+          "est": 18.3887487273,
+          "se": 2.8762623842,
+          "p": 3.858713807e-09
+        },
+        "binom_trans": {
+          "log_or": -0.45743267185,
+          "or": 0.63290644001,
+          "ci_low": 0.58059258248,
+          "ci_high": 0.68993399829,
+          "se": 0.044017005729,
+          "p": 2.6912868128e-25
+        },
+        "binom_post": {
+          "log_or": -0.14268280774,
+          "or": 0.86702904018,
+          "ci_low": 0.80376931518,
+          "ci_high": 0.93526754795,
+          "se": 0.038653145232,
+          "p": 0.00022305513191
+        },
+        "pretrend_interaction": {
+          "est": -0.67431098021,
+          "se": 0.15605815023,
+          "p": 6.4251345429e-05
+        },
+        "log_malf_trans": {
+          "est": 0.82776304995,
+          "se": 0.26405659554,
+          "p": 0.0021962563267
+        },
+        "log_malf_post": {
+          "est": 0.73243296991,
+          "se": 0.27301534612,
+          "p": 0.0084078955833
+        },
+        "log_harm_trans": {
+          "est": 0.33015718555,
+          "se": 0.17208019272,
+          "p": 0.05757737846
+        },
+        "log_harm_post": {
+          "est": 0.43591210523,
+          "se": 0.18570552884,
+          "p": 0.020664736604
+        }
+      },
+      "sens_doe_washout2019": {
+        "n_obs": 110,
+        "ols_hac_trans": {
+          "est": -4.2367338122,
+          "se": 2.6166099919,
+          "p": 0.10843958043
+        },
+        "ols_hac_post": {
+          "est": -6.7605193502,
+          "se": 3.3253957808,
+          "p": 0.044600358535
+        },
+        "ols_hac_treat_base": {
+          "est": 16.7646667095,
+          "se": 2.6340893575,
+          "p": 5.3719365028e-09
+        },
+        "binom_trans": {
+          "log_or": -0.13629213445,
+          "or": 0.87258768233,
+          "ci_low": 0.78173144001,
+          "ci_high": 0.97400363397,
+          "se": 0.056097903099,
+          "p": 0.015117970633
+        },
+        "binom_post": {
+          "log_or": 0.01526191426,
+          "or": 1.015378972,
+          "ci_low": 0.93450229289,
+          "ci_high": 1.1032551388,
+          "se": 0.042348526911,
+          "p": 0.7185567636
+        },
+        "pretrend_interaction": {
+          "est": -0.68822284706,
+          "se": 0.12229845333,
+          "p": 7.4139545599e-07
+        },
+        "log_malf_trans": {
+          "est": 0.8424879802,
+          "se": 0.25826562764,
+          "p": 0.0014962846756
+        },
+        "log_malf_post": {
+          "est": 0.72792848464,
+          "se": 0.2614015587,
+          "p": 0.0063666646104
+        },
+        "log_harm_trans": {
+          "est": 0.54590439058,
+          "se": 0.12081940994,
+          "p": 1.6529205565e-05
+        },
+        "log_harm_post": {
+          "est": 0.56011779214,
+          "se": 0.19109499881,
+          "p": 0.0041533093229
+        }
+      },
+      "sens_doe_ctrl_lfl": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -3.4634744688,
+          "se": 2.5864203866,
+          "p": 0.18324964909
+        },
+        "ols_hac_post": {
+          "est": -7.0102856717,
+          "se": 3.2215880215,
+          "p": 0.031653283493
+        },
+        "ols_hac_treat_base": {
+          "est": 17.5887496919,
+          "se": 2.5328233285,
+          "p": 2.631286567e-10
+        },
+        "binom_trans": {
+          "log_or": -0.069530666145,
+          "or": 0.9328315266,
+          "ci_low": 0.81563162474,
+          "ci_high": 1.0668721401,
+          "se": 0.068500918404,
+          "p": 0.31009028209
+        },
+        "binom_post": {
+          "log_or": -0.015014151513,
+          "or": 0.98509799888,
+          "ci_low": 0.88554764271,
+          "ci_high": 1.095839479,
+          "se": 0.054354524753,
+          "p": 0.78237422646
+        },
+        "pretrend_interaction": {
+          "est": -0.66614082307,
+          "se": 0.17615877369,
+          "p": 0.00038079368583
+        },
+        "log_malf_trans": {
+          "est": 0.69389068186,
+          "se": 0.26408774959,
+          "p": 0.0098068487545
+        },
+        "log_malf_post": {
+          "est": 0.47702189336,
+          "se": 0.27008208612,
+          "p": 0.080085101368
+        },
+        "log_harm_trans": {
+          "est": 0.43086732712,
+          "se": 0.22043763788,
+          "p": 0.053122613487
+        },
+        "log_harm_post": {
+          "est": 0.1964940859,
+          "se": 0.24609692725,
+          "p": 0.42630393471
+        }
+      },
+      "sens_doe_ctrl_fzp": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -4.0303677968,
+          "se": 2.6528773648,
+          "p": 0.1315190593
+        },
+        "ols_hac_post": {
+          "est": -7.0885279216,
+          "se": 3.4143069578,
+          "p": 0.040171100284
+        },
+        "ols_hac_treat_base": {
+          "est": 15.778397181,
+          "se": 2.5573249393,
+          "p": 1.1163911461e-08
+        },
+        "binom_trans": {
+          "log_or": -0.090978896979,
+          "or": 0.91303697853,
+          "ci_low": 0.79369649575,
+          "ci_high": 1.0503215381,
+          "se": 0.071466959694,
+          "p": 0.20301080614
+        },
+        "binom_post": {
+          "log_or": -0.10770022195,
+          "or": 0.89789672582,
+          "ci_low": 0.7973445317,
+          "ci_high": 1.0111294405,
+          "se": 0.060596013241,
+          "p": 0.075510949146
+        },
+        "pretrend_interaction": {
+          "est": -0.44897755838,
+          "se": 0.14695784101,
+          "p": 0.0034415987617
+        },
+        "log_malf_trans": {
+          "est": 0.88778889116,
+          "se": 0.28240816632,
+          "p": 0.0021362310042
+        },
+        "log_malf_post": {
+          "est": 0.97557257037,
+          "se": 0.27733666869,
+          "p": 0.00063006116981
+        },
+        "log_harm_trans": {
+          "est": 0.60335740432,
+          "se": 0.17420504224,
+          "p": 0.00075630793686
+        },
+        "log_harm_post": {
+          "est": 0.71544475548,
+          "se": 0.26874964979,
+          "p": 0.0089075703387
+        }
+      },
+      "sens_doe_ctrl_kns": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -16.0956930058,
+          "se": 3.4615780587,
+          "p": 9.1458516722e-06
+        },
+        "ols_hac_post": {
+          "est": -24.2033571829,
+          "se": 4.5784823093,
+          "p": 6.2316686427e-07
+        },
+        "ols_hac_treat_base": {
+          "est": 8.1662723318,
+          "se": 3.1391585796,
+          "p": 0.010537510798
+        },
+        "binom_trans": {
+          "log_or": -0.74823040702,
+          "or": 0.47320318931,
+          "ci_low": 0.40916598927,
+          "ci_high": 0.54726263728,
+          "se": 0.074185692095,
+          "p": 6.3769820192e-24
+        },
+        "binom_post": {
+          "log_or": -1.2547522964,
+          "or": 0.28514647128,
+          "ci_low": 0.25422108735,
+          "ci_high": 0.3198338538,
+          "se": 0.058570750773,
+          "p": 8.1829501599e-102
+        },
+        "pretrend_interaction": {
+          "est": -1.2397958565,
+          "se": 0.17197684785,
+          "p": 1.5617769022e-09
+        },
+        "log_malf_trans": {
+          "est": 0.3156252692,
+          "se": 0.27544026826,
+          "p": 0.25428159225
+        },
+        "log_malf_post": {
+          "est": 0.12054424986,
+          "se": 0.28475688487,
+          "p": 0.67287111813
+        },
+        "log_harm_trans": {
+          "est": -0.73295356824,
+          "se": 0.23351419019,
+          "p": 0.002168896659
+        },
+        "log_harm_post": {
+          "est": -1.4852835163,
+          "se": 0.27168737812,
+          "p": 2.8104158717e-07
+        }
+      },
+      "sens_doe_gdw_only": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -3.1119812856,
+          "se": 2.4928023278,
+          "p": 0.21449283178
+        },
+        "ols_hac_post": {
+          "est": -6.3952858888,
+          "se": 3.1858935374,
+          "p": 0.047117672483
+        },
+        "ols_hac_treat_base": {
+          "est": 16.3158428515,
+          "se": 2.4423110168,
+          "p": 9.6220008008e-10
+        },
+        "binom_trans": {
+          "log_or": -0.045460876113,
+          "or": 0.95555698694,
+          "ci_low": 0.8644425628,
+          "ci_high": 1.056275101,
+          "se": 0.051127316195,
+          "p": 0.37391171926
+        },
+        "binom_post": {
+          "log_or": 0.015287459237,
+          "or": 1.0154049102,
+          "ci_low": 0.93547726724,
+          "ci_high": 1.1021616107,
+          "se": 0.041829537201,
+          "p": 0.71476027076
+        },
+        "pretrend_interaction": {
+          "est": -0.55415559389,
+          "se": 0.1623868151,
+          "p": 0.0012018083347
+        },
+        "log_malf_trans": {
+          "est": 0.78530238777,
+          "se": 0.26499931777,
+          "p": 0.0037170653031
+        },
+        "log_malf_post": {
+          "est": 0.62484960531,
+          "se": 0.27585242445,
+          "p": 0.025426185858
+        },
+        "log_harm_trans": {
+          "est": 0.59423613758,
+          "se": 0.13743207938,
+          "p": 3.3401115195e-05
+        },
+        "log_harm_post": {
+          "est": 0.45586054364,
+          "se": 0.22504260197,
+          "p": 0.045176556259
+        }
+      },
+      "sens_doe_gag_only": {
+        "n_obs": 118,
+        "ols_hac_trans": {
+          "est": -10.7677801828,
+          "se": 6.2003256752,
+          "p": 0.085198931928
+        },
+        "ols_hac_post": {
+          "est": -19.7159484412,
+          "se": 6.3459415342,
+          "p": 0.0023963100336
+        },
+        "ols_hac_treat_base": {
+          "est": 37.6122784596,
+          "se": 3.4325864947,
+          "p": 1.9863040975e-19
+        },
+        "binom_trans": {
+          "log_or": -0.61382124176,
+          "or": 0.54127855597,
+          "ci_low": 0.35207111899,
+          "ci_high": 0.83216844369,
+          "se": 0.21943920381,
+          "p": 0.0051543323099
+        },
+        "binom_post": {
+          "log_or": -1.1850439022,
+          "or": 0.30573275687,
+          "ci_low": 0.25466802811,
+          "ci_high": 0.36703672352,
+          "se": 0.093240066503,
+          "p": 5.2301617476e-37
+        },
+        "pretrend_interaction": {
+          "est": 0.16705322497,
+          "se": 0.27755806017,
+          "p": 0.54969131785
+        },
+        "log_malf_trans": {
+          "est": -0.50338876121,
+          "se": 0.33655885128,
+          "p": 0.13754615073
+        },
+        "log_malf_post": {
+          "est": 1.350231106,
+          "se": 0.82708687225,
+          "p": 0.10537963174
+        },
+        "log_harm_trans": {
+          "est": -1.1035801347,
+          "se": 0.24045503198,
+          "p": 1.1671005737e-05
+        },
+        "log_harm_post": {
+          "est": 0.64945280137,
+          "se": 0.50854139634,
+          "p": 0.2042119422
+        }
+      },
+      "post_asr_clean_2021Q4": {
+        "n_obs": 58,
+        "ols_hac_post": {
+          "est": -3.2336337403,
+          "se": 2.1727735533,
+          "p": 0.14250149852
+        },
+        "binom_post": {
+          "log_or": 0.052705466537,
+          "or": 1.054119126,
+          "ci_low": 0.94567105266,
+          "ci_high": 1.1750038544,
+          "se": 0.05539079663,
+          "p": 0.34134032668
+        },
+        "pretrend_interaction": {
+          "est": -0.24987471808,
+          "se": 0.17524326895,
+          "p": 0.17582061704
+        },
+        "log_harm_post": {
+          "est": -0.075700833571,
+          "se": 0.18148436713,
+          "p": 0.67824400509
+        }
+      },
+      "post_asr_clean_180d_2022Q3": {
+        "n_obs": 58,
+        "ols_hac_post": {
+          "est": -4.8996871146,
+          "se": 1.2936810338,
+          "p": 0.00038447934978
+        },
+        "binom_post": {
+          "log_or": -0.022777685244,
+          "or": 0.9774797678,
+          "ci_low": 0.88072125116,
+          "ci_high": 1.0848684475,
+          "se": 0.053181846104,
+          "p": 0.66843408011
+        },
+        "pretrend_interaction": {
+          "est": 0.1134466839,
+          "se": 0.14669621959,
+          "p": 0.44836325371
+        },
+        "log_harm_post": {
+          "est": -0.14127675147,
+          "se": 0.12933107899,
+          "p": 0.27952229388
+        }
+      },
+      "post_asr_clean_2023Q1_impl": {
+        "n_obs": 58,
+        "ols_hac_post": {
+          "est": -6.1933626417,
+          "se": 0.80573863383,
+          "p": 3.167700739e-10
+        },
+        "binom_post": {
+          "log_or": -0.11855290246,
+          "or": 0.88820482619,
+          "ci_low": 0.79974297168,
+          "ci_high": 0.98645169912,
+          "se": 0.053526523405,
+          "p": 0.026770769777
+        },
+        "pretrend_interaction": {
+          "est": 0.19374829208,
+          "se": 0.11365395168,
+          "p": 0.10115999917
+        },
+        "log_harm_post": {
+          "est": -0.21811932677,
+          "se": 0.10296225131,
+          "p": 0.038755186386
+        }
+      }
+    },
+    "gag_cross_code_migration": {
+      "by_year_doe": {
+        "2012": {
+          "total": 72,
+          "Malfunction": 33,
+          "harm": 36
+        },
+        "2013": {
+          "total": 126,
+          "Malfunction": 62,
+          "harm": 59
+        },
+        "2014": {
+          "total": 274,
+          "Malfunction": 178,
+          "harm": 94
+        },
+        "2015": {
+          "total": 121,
+          "Malfunction": 86,
+          "harm": 35
+        },
+        "2016": {
+          "total": 83,
+          "Malfunction": 25,
+          "harm": 58
+        },
+        "2017": {
+          "total": 91,
+          "Malfunction": 61,
+          "harm": 30
+        },
+        "2018": {
+          "total": 67,
+          "Malfunction": 41,
+          "harm": 26
+        },
+        "2019": {
+          "total": 63,
+          "Malfunction": 31,
+          "harm": 31
+        },
+        "2020": {
+          "total": 51,
+          "Malfunction": 43,
+          "harm": 8
+        },
+        "2021": {
+          "total": 55,
+          "Malfunction": 35,
+          "harm": 19
+        },
+        "2022": {
+          "total": 47,
+          "Malfunction": 28,
+          "harm": 16
+        },
+        "2023": {
+          "total": 201,
+          "Malfunction": 163,
+          "harm": 38
+        },
+        "2024": {
+          "total": 1052,
+          "Malfunction": 930,
+          "harm": 122
+        },
+        "2025": {
+          "total": 1034,
+          "Malfunction": 886,
+          "harm": 148
+        },
+        "2026": {
+          "total": 1270,
+          "Malfunction": 1134,
+          "harm": 135
+        }
+      },
+      "pre2021_mean_malf_per_yr": 39.333333333333336,
+      "post2024_2025_mean_malf_per_yr": 908.0,
+      "fold_surge": 23.08474576271186
+    },
+    "oncology_explicit_did": {
+      "stap_pre_pct": 22.041289467873703,
+      "stap_post_pct": 17.87690377046375,
+      "ctrl_pre_pct": 6.2422283014175575,
+      "ctrl_post_pct": 3.852723476940596,
+      "did_or": 1.279252149016165,
+      "ci_low": 1.0507117900962115,
+      "ci_high": 1.557502329551881,
+      "p": 0.014180909392865492
+    }
+  },
+  "forensic_strata": {
+    "STAP_all_2003_2026": {
+      "total": 184597,
+      "Death": 1245,
+      "Injury": 36576,
+      "Malfunction": 146085,
+      "harm": 37821,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231]"
+    },
+    "STAP_misfire_hem_leak": {
+      "total": 108673,
+      "Death": 976,
+      "Injury": 26071,
+      "Malfunction": 81336,
+      "harm": 27047,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(misfir* OR malform* OR \"did not fire\" OR \"failed to fire\" OR \"staple line\" OR \"bleeding\" OR hemorrhage OR haemorrhage OR \"anastomotic leak\" OR leak OR dehiscence OR \"failed to form\" OR \"locked\" OR \"jammed\" OR \"cut without\" OR lacerat*)"
+    },
+    "STAP_conv_transf_reop": {
+      "total": 16844,
+      "Death": 546,
+      "Injury": 10706,
+      "Malfunction": 5553,
+      "harm": 11252,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(\"converted to open\" OR \"conversion to open\" OR laparotomy OR thoracotomy OR transfusion OR \"blood loss\" OR reoperation OR \"return to operating room\" OR \"re-operation\")"
+    },
+    "STAP_oncology_explicit": {
+      "total": 53271,
+      "Death": 646,
+      "Injury": 12179,
+      "Malfunction": 40371,
+      "harm": 12825,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "STAP_benign_bariatric": {
+      "total": 18207,
+      "Death": 108,
+      "Injury": 4428,
+      "Malfunction": 13522,
+      "harm": 4536,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\") AND NOT mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*)"
+    },
+    "STAP_onco_misfire_hem": {
+      "total": 32515,
+      "Death": 541,
+      "Injury": 8972,
+      "Malfunction": 22955,
+      "harm": 9513,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\") AND mdr_text.text:(misfir* OR malform* OR \"did not fire\" OR \"failed to fire\" OR \"staple line\" OR \"bleeding\" OR hemorrhage OR haemorrhage OR \"anastomotic leak\" OR leak OR dehiscence OR \"failed to form\" OR \"locked\" OR \"jammed\" OR \"cut without\" OR lacerat*)"
+    },
+    "STAP_onco_conv_transf": {
+      "total": 5615,
+      "Death": 316,
+      "Injury": 3839,
+      "Malfunction": 1447,
+      "harm": 4155,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\") AND mdr_text.text:(\"converted to open\" OR \"conversion to open\" OR laparotomy OR thoracotomy OR transfusion OR \"blood loss\" OR reoperation OR \"return to operating room\" OR \"re-operation\")"
+    },
+    "STAP_benign_conv_transf": {
+      "total": 1645,
+      "Death": 41,
+      "Injury": 1246,
+      "Malfunction": 350,
+      "harm": 1287,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\") AND NOT mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND mdr_text.text:(\"converted to open\" OR \"conversion to open\" OR laparotomy OR thoracotomy OR transfusion OR \"blood loss\" OR reoperation OR \"return to operating room\" OR \"re-operation\")"
+    },
+    "STAP_doe_pre_asr_2012_2019Q2": {
+      "total": 56263,
+      "Death": 385,
+      "Injury": 10441,
+      "Malfunction": 45206,
+      "harm": 10826,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_of_event:[20120101 TO 20190630]"
+    },
+    "STAP_doe_trans_2019Q3_2021Q3": {
+      "total": 28532,
+      "Death": 161,
+      "Injury": 5312,
+      "Malfunction": 23053,
+      "harm": 5473,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_of_event:[20190701 TO 20210930]"
+    },
+    "STAP_doe_post_c2_2021Q4_2026Q3": {
+      "total": 65864,
+      "Death": 328,
+      "Injury": 8860,
+      "Malfunction": 56643,
+      "harm": 9188,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_of_event:[20211001 TO 20260930]"
+    },
+    "STAP_doe_onco_pre_2012_2019Q2": {
+      "total": 18116,
+      "Death": 204,
+      "Injury": 3789,
+      "Malfunction": 14084,
+      "harm": 3993,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_of_event:[20120101 TO 20190630] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "STAP_doe_onco_post_2021Q4_2026Q3": {
+      "total": 17531,
+      "Death": 162,
+      "Injury": 2972,
+      "Malfunction": 14395,
+      "harm": 3134,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_of_event:[20211001 TO 20260930] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "CTRL_doe_pre_asr_2012_2019Q2": {
+      "total": 36825,
+      "Death": 50,
+      "Injury": 1961,
+      "Malfunction": 34386,
+      "harm": 2011,
+      "query": "device.device_report_product_code:(LFL OR FZP) AND date_of_event:[20120101 TO 20190630]"
+    },
+    "CTRL_doe_trans_2019Q3_2021Q3": {
+      "total": 10524,
+      "Death": 18,
+      "Injury": 591,
+      "Malfunction": 9911,
+      "harm": 609,
+      "query": "device.device_report_product_code:(LFL OR FZP) AND date_of_event:[20190701 TO 20210930]"
+    },
+    "CTRL_doe_post_c2_2021Q4_2026Q3": {
+      "total": 27929,
+      "Death": 22,
+      "Injury": 1047,
+      "Malfunction": 26852,
+      "harm": 1069,
+      "query": "device.device_report_product_code:(LFL OR FZP) AND date_of_event:[20211001 TO 20260930]"
+    },
+    "CTRL_doe_onco_pre_2012_2019Q2": {
+      "total": 4021,
+      "Death": 16,
+      "Injury": 235,
+      "Malfunction": 3746,
+      "harm": 251,
+      "query": "device.device_report_product_code:(LFL OR FZP) AND date_of_event:[20120101 TO 20190630] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "CTRL_doe_onco_post_2021Q4_2026Q3": {
+      "total": 5269,
+      "Death": 7,
+      "Injury": 196,
+      "Malfunction": 5066,
+      "harm": 203,
+      "query": "device.device_report_product_code:(LFL OR FZP) AND date_of_event:[20211001 TO 20260930] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "STAP_litigation_003_check": {
+      "total": 2660,
+      "Death": 34,
+      "Injury": 988,
+      "Malfunction": 1626,
+      "harm": 1022,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND (reporter_occupation_code:003 OR mdr_text.text:(attorney OR lawsuit OR litigation OR plaintiff))"
+    },
+    "STAP_nonlit_check": {
+      "total": 181937,
+      "Death": 1211,
+      "Injury": 35588,
+      "Malfunction": 144459,
+      "harm": 36799,
+      "query": "device.device_report_product_code:(GDW OR GAG) AND date_received:[20030101 TO 20261231] AND NOT reporter_occupation_code:003 AND NOT mdr_text.text:(attorney OR lawsuit OR litigation OR plaintiff)"
+    },
+    "LFL_oem_all": {
+      "total": 65290,
+      "Death": 75,
+      "Injury": 2967,
+      "Malfunction": 61963,
+      "harm": 3042,
+      "query": "device.device_report_product_code:LFL AND date_received:[20030101 TO 20261231]"
+    },
+    "LFL_oem_pure_notY": {
+      "total": 64543,
+      "Death": 75,
+      "Injury": 2878,
+      "Malfunction": 61320,
+      "harm": 2953,
+      "query": "device.device_report_product_code:LFL AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y"
+    },
+    "LFL_oem_thermal": {
+      "total": 3130,
+      "Death": 24,
+      "Injury": 765,
+      "Malfunction": 2316,
+      "harm": 789,
+      "query": "device.device_report_product_code:LFL AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(thermal OR burn OR burned OR charring OR charred OR coagul* OR \"bowel injury\" OR \"bowel perforation\" OR perforation OR \"visceral injury\" OR \"organ injury\" OR arcing OR \"stray energy\" OR overheat* OR \"hot tip\" OR necrosis)"
+    },
+    "LFL_oem_tip_frac": {
+      "total": 37907,
+      "Death": 3,
+      "Injury": 546,
+      "Malfunction": 37256,
+      "harm": 549,
+      "query": "device.device_report_product_code:LFL AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(fractur* OR \"blade broke\" OR \"tip broke\" OR \"broken blade\" OR \"broken tip\" OR \"jaw broke\" OR detach* OR \"fell into\" OR \"retained\" OR \"foreign body\" OR fragment OR \"broke off\" OR \"snapped\")"
+    },
+    "LFL_oem_onco": {
+      "total": 10486,
+      "Death": 35,
+      "Injury": 606,
+      "Malfunction": 9813,
+      "harm": 641,
+      "query": "device.device_report_product_code:LFL AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "NLQ_reproc_all": {
+      "total": 1170,
+      "Death": 3,
+      "Injury": 143,
+      "Malfunction": 1017,
+      "harm": 146,
+      "query": "device.device_report_product_code:NLQ AND date_received:[20030101 TO 20261231]"
+    },
+    "NLQ_reproc_pure_Y": {
+      "total": 1111,
+      "Death": 3,
+      "Injury": 136,
+      "Malfunction": 965,
+      "harm": 139,
+      "query": "device.device_report_product_code:NLQ AND date_received:[20030101 TO 20261231] AND reprocessed_and_reused_flag:Y"
+    },
+    "NLQ_reproc_thermal": {
+      "total": 225,
+      "Death": 1,
+      "Injury": 59,
+      "Malfunction": 163,
+      "harm": 60,
+      "query": "device.device_report_product_code:NLQ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(thermal OR burn OR burned OR charring OR charred OR coagul* OR \"bowel injury\" OR \"bowel perforation\" OR perforation OR \"visceral injury\" OR \"organ injury\" OR arcing OR \"stray energy\" OR overheat* OR \"hot tip\" OR necrosis)"
+    },
+    "NLQ_reproc_tip_frac": {
+      "total": 493,
+      "Death": 0,
+      "Injury": 68,
+      "Malfunction": 425,
+      "harm": 68,
+      "query": "device.device_report_product_code:NLQ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(fractur* OR \"blade broke\" OR \"tip broke\" OR \"broken blade\" OR \"broken tip\" OR \"jaw broke\" OR detach* OR \"fell into\" OR \"retained\" OR \"foreign body\" OR fragment OR \"broke off\" OR \"snapped\")"
+    },
+    "NLQ_reproc_onco": {
+      "total": 14,
+      "Death": 0,
+      "Injury": 3,
+      "Malfunction": 11,
+      "harm": 3,
+      "query": "device.device_report_product_code:NLQ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "KNS_oem_all": {
+      "total": 16573,
+      "Death": 77,
+      "Injury": 3487,
+      "Malfunction": 12878,
+      "harm": 3564,
+      "query": "device.device_report_product_code:KNS AND date_received:[20030101 TO 20261231]"
+    },
+    "KNS_oem_pure_notY": {
+      "total": 16263,
+      "Death": 77,
+      "Injury": 3466,
+      "Malfunction": 12589,
+      "harm": 3543,
+      "query": "device.device_report_product_code:KNS AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y"
+    },
+    "KNS_oem_thermal": {
+      "total": 4119,
+      "Death": 33,
+      "Injury": 1814,
+      "Malfunction": 2244,
+      "harm": 1847,
+      "query": "device.device_report_product_code:KNS AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(thermal OR burn OR burned OR charring OR charred OR coagul* OR \"bowel injury\" OR \"bowel perforation\" OR perforation OR \"visceral injury\" OR \"organ injury\" OR arcing OR \"stray energy\" OR overheat* OR \"hot tip\" OR necrosis)"
+    },
+    "KNS_oem_tip_frac": {
+      "total": 4448,
+      "Death": 5,
+      "Injury": 554,
+      "Malfunction": 3874,
+      "harm": 559,
+      "query": "device.device_report_product_code:KNS AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(fractur* OR \"blade broke\" OR \"tip broke\" OR \"broken blade\" OR \"broken tip\" OR \"jaw broke\" OR detach* OR \"fell into\" OR \"retained\" OR \"foreign body\" OR fragment OR \"broke off\" OR \"snapped\")"
+    },
+    "KNS_oem_onco": {
+      "total": 504,
+      "Death": 19,
+      "Injury": 400,
+      "Malfunction": 82,
+      "harm": 419,
+      "query": "device.device_report_product_code:KNS AND date_received:[20030101 TO 20261231] AND NOT reprocessed_and_reused_flag:Y AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "NUJ_reproc_all": {
+      "total": 945,
+      "Death": 2,
+      "Injury": 131,
+      "Malfunction": 806,
+      "harm": 133,
+      "query": "device.device_report_product_code:NUJ AND date_received:[20030101 TO 20261231]"
+    },
+    "NUJ_reproc_pure_Y": {
+      "total": 886,
+      "Death": 2,
+      "Injury": 121,
+      "Malfunction": 759,
+      "harm": 123,
+      "query": "device.device_report_product_code:NUJ AND date_received:[20030101 TO 20261231] AND reprocessed_and_reused_flag:Y"
+    },
+    "NUJ_reproc_thermal": {
+      "total": 261,
+      "Death": 1,
+      "Injury": 82,
+      "Malfunction": 176,
+      "harm": 83,
+      "query": "device.device_report_product_code:NUJ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(thermal OR burn OR burned OR charring OR charred OR coagul* OR \"bowel injury\" OR \"bowel perforation\" OR perforation OR \"visceral injury\" OR \"organ injury\" OR arcing OR \"stray energy\" OR overheat* OR \"hot tip\" OR necrosis)"
+    },
+    "NUJ_reproc_tip_frac": {
+      "total": 64,
+      "Death": 0,
+      "Injury": 12,
+      "Malfunction": 52,
+      "harm": 12,
+      "query": "device.device_report_product_code:NUJ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(fractur* OR \"blade broke\" OR \"tip broke\" OR \"broken blade\" OR \"broken tip\" OR \"jaw broke\" OR detach* OR \"fell into\" OR \"retained\" OR \"foreign body\" OR fragment OR \"broke off\" OR \"snapped\")"
+    },
+    "NUJ_reproc_onco": {
+      "total": 24,
+      "Death": 0,
+      "Injury": 7,
+      "Malfunction": 17,
+      "harm": 7,
+      "query": "device.device_report_product_code:NUJ AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "FZP_onco": {
+      "total": 3716,
+      "Death": 30,
+      "Injury": 414,
+      "Malfunction": 3249,
+      "harm": 444,
+      "query": "device.device_report_product_code:FZP AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    },
+    "FZP_hem_misfire": {
+      "total": 19165,
+      "Death": 57,
+      "Injury": 1774,
+      "Malfunction": 17204,
+      "harm": 1831,
+      "query": "device.device_report_product_code:FZP AND date_received:[20030101 TO 20261231] AND mdr_text.text:(misfir* OR malform* OR \"did not fire\" OR \"failed to fire\" OR \"staple line\" OR \"bleeding\" OR hemorrhage OR haemorrhage OR \"anastomotic leak\" OR leak OR dehiscence OR \"failed to form\" OR \"locked\" OR \"jammed\" OR \"cut without\" OR lacerat*)"
+    },
+    "OCW_onco": {
+      "total": 109,
+      "Death": 4,
+      "Injury": 35,
+      "Malfunction": 70,
+      "harm": 39,
+      "query": "device.device_report_product_code:OCW AND date_received:[20030101 TO 20261231] AND mdr_text.text:(lobectomy OR segmentectomy OR pneumonectomy OR \"lung cancer\" OR \"lung resection\" OR colectomy OR \"low anterior\" OR rectosigmoid OR \"colon cancer\" OR \"rectal cancer\" OR gastrectomy OR \"gastric cancer\" OR esophagectomy OR pancreatectomy OR whipple OR hepatectomy OR \"liver resection\" OR nephrectomy OR prostatectomy OR cystectomy OR \"cancer\" OR carcinoma OR malignant OR malignancy OR tumor OR tumour OR neoplasm OR oncolog*) AND NOT mdr_text.text:(\"sleeve gastrectomy\" OR bariatric OR \"gastric bypass\" OR \"roux-en-y\" OR cholecystectomy OR gallbladder OR appendectomy OR hernia OR fibroid OR leiomyoma OR \"benign\")"
+    }
+  },
+  "contrasts_2x2": {
+    "nlq_vs_lfl_pure_harm": {
+      "a": 139,
+      "b": 972,
+      "c": 2953,
+      "d": 61590,
+      "rate_exp_pct": 12.511251125112512,
+      "rate_ref_pct": 4.575244410702942,
+      "fisher_or": 2.9826019156078982,
+      "fisher_p": 1.7866212838360324e-25,
+      "logit_or": 2.982601915607908,
+      "ci_low": 2.48747102049466,
+      "ci_high": 3.5762885732911633,
+      "logit_p": 3.946254524422609e-32
+    },
+    "nlq_vs_lfl_all_harm": {
+      "a": 146,
+      "b": 1024,
+      "c": 3042,
+      "d": 62248,
+      "rate_exp_pct": 12.478632478632479,
+      "rate_ref_pct": 4.6592127431459645,
+      "fisher_or": 2.9175552679158447,
+      "fisher_p": 8.647623172710381e-26,
+      "logit_or": 2.9175552679158403,
+      "ci_low": 2.4438585052898754,
+      "ci_high": 3.4830693851213024,
+      "logit_p": 2.2675374682506795e-32
+    },
+    "nlq_vs_lfl_thermal_share": {
+      "a": 225,
+      "b": 945,
+      "c": 3130,
+      "d": 61413,
+      "rate_exp_pct": 19.23076923076923,
+      "rate_ref_pct": 4.84948019150024,
+      "fisher_or": 4.671611136467367,
+      "fisher_p": 1.6490617480912987e-67,
+      "logit_or": 4.671611136467363,
+      "ci_low": 4.021847260787589,
+      "ci_high": 5.426349932068818,
+      "logit_p": 1.648937543017664e-90
+    },
+    "nlq_vs_lfl_thermal_harm": {
+      "a": 60,
+      "b": 165,
+      "c": 789,
+      "d": 2341,
+      "rate_exp_pct": 26.666666666666668,
+      "rate_ref_pct": 25.207667731629392,
+      "fisher_or": 1.0789261435649269,
+      "fisher_p": 0.6340857179693875,
+      "logit_or": 1.0789261435649238,
+      "ci_low": 0.7942692953741999,
+      "ci_high": 1.4656006848652645,
+      "logit_p": 0.6268918638588497
+    },
+    "nlq_vs_lfl_tipfrac_harm": {
+      "a": 68,
+      "b": 425,
+      "c": 549,
+      "d": 37358,
+      "rate_exp_pct": 13.793103448275861,
+      "rate_ref_pct": 1.4482813200728097,
+      "fisher_or": 10.887577413479052,
+      "fisher_p": 2.2020049596628054e-42,
+      "logit_or": 10.887577413477004,
+      "ci_low": 8.31546062473943,
+      "ci_high": 14.255294719547678,
+      "logit_p": 1.5418237569559518e-67
+    },
+    "nuj_vs_kns_pure_harm": {
+      "a": 123,
+      "b": 763,
+      "c": 3543,
+      "d": 12720,
+      "rate_exp_pct": 13.882618510158014,
+      "rate_ref_pct": 21.78564840435344,
+      "fisher_or": 0.5787573673597802,
+      "fisher_p": 5.648587825921338e-09,
+      "logit_or": 0.57875736735978,
+      "ci_low": 0.4766763689717762,
+      "ci_high": 0.7026991730170207,
+      "logit_p": 3.31742921870806e-08
+    },
+    "nuj_vs_kns_all_harm": {
+      "a": 133,
+      "b": 812,
+      "c": 3564,
+      "d": 13009,
+      "rate_exp_pct": 14.074074074074074,
+      "rate_ref_pct": 21.504857298014844,
+      "fisher_or": 0.597863210650567,
+      "fisher_p": 1.7491412732471625e-08,
+      "logit_or": 0.5978632106505664,
+      "ci_low": 0.49586812608810893,
+      "ci_high": 0.7208376579257916,
+      "logit_p": 7.045608955414998e-08
+    },
+    "nuj_vs_kns_thermal_share": {
+      "a": 261,
+      "b": 684,
+      "c": 4119,
+      "d": 12144,
+      "rate_exp_pct": 27.61904761904762,
+      "rate_ref_pct": 25.327430363401586,
+      "fisher_or": 1.1250047916586805,
+      "fisher_p": 0.11547940254415623,
+      "logit_or": 1.125004791658678,
+      "ci_low": 0.9712920156147126,
+      "ci_high": 1.3030435347025768,
+      "logit_p": 0.1160894235406255
+    },
+    "nuj_vs_kns_thermal_harm": {
+      "a": 83,
+      "b": 178,
+      "c": 1847,
+      "d": 2272,
+      "rate_exp_pct": 31.800766283524904,
+      "rate_ref_pct": 44.84098082058752,
+      "fisher_or": 0.5735872930899181,
+      "fisher_p": 3.606877139334859e-05,
+      "logit_or": 0.5735872930899181,
+      "ci_low": 0.4388944815310334,
+      "ci_high": 0.7496161301607899,
+      "logit_p": 4.6925416411020915e-05
+    },
+    "nuj_vs_kns_tipfrac_harm": {
+      "a": 12,
+      "b": 52,
+      "c": 559,
+      "d": 3889,
+      "rate_exp_pct": 18.75,
+      "rate_ref_pct": 12.567446043165468,
+      "fisher_or": 1.6054768129902297,
+      "fisher_p": 0.18100541297661105,
+      "logit_or": 1.6054768129902366,
+      "ci_low": 0.8517079020095382,
+      "ci_high": 3.026337774919953,
+      "logit_p": 0.14326824369693772
+    },
+    "kns_vs_lfl_thermal_harm": {
+      "a": 1847,
+      "b": 2272,
+      "c": 789,
+      "d": 2341,
+      "rate_exp_pct": 44.84098082058752,
+      "rate_ref_pct": 25.207667731629392,
+      "fisher_or": 2.4120315205555256,
+      "fisher_p": 1.0957912511139856e-67,
+      "logit_or": 2.4120315205555185,
+      "ci_low": 2.179456404557349,
+      "ci_high": 2.669425295219425,
+      "logit_p": 5.840530920554544e-65
+    },
+    "stap_onco_vs_benign_harm": {
+      "a": 12825,
+      "b": 40446,
+      "c": 4536,
+      "d": 13671,
+      "rate_exp_pct": 24.0750126710593,
+      "rate_ref_pct": 24.913494809688583,
+      "fisher_or": 0.9556723779854621,
+      "fisher_p": 0.023077609412360672,
+      "logit_or": 0.9556723779854712,
+      "ci_low": 0.9191016470667575,
+      "ci_high": 0.9936982454107913,
+      "logit_p": 0.022753068630420575
+    },
+    "stap_onco_vs_benign_conv_share": {
+      "a": 5615,
+      "b": 47656,
+      "c": 1645,
+      "d": 16562,
+      "rate_exp_pct": 10.54044414409341,
+      "rate_ref_pct": 9.034986543637062,
+      "fisher_or": 1.1862577193289496,
+      "fisher_p": 4.72474320746221e-09,
+      "logit_or": 1.1862577193277664,
+      "ci_low": 1.1197211647838905,
+      "ci_high": 1.256748037745905,
+      "logit_p": 6.6476200604633135e-09
+    },
+    "stap_onco_post_vs_pre_harm": {
+      "a": 3134,
+      "b": 14397,
+      "c": 3993,
+      "d": 14123,
+      "rate_exp_pct": 17.87690377046375,
+      "rate_ref_pct": 22.041289467873703,
+      "fisher_or": 0.7699360176064173,
+      "fisher_p": 8.007149017261585e-23,
+      "logit_or": 0.7699360176064173,
+      "ci_low": 0.7307632373257057,
+      "ci_high": 0.8112086664034168,
+      "logit_p": 9.853937775828968e-23
+    },
+    "ctrl_onco_post_vs_pre_harm": {
+      "a": 203,
+      "b": 5066,
+      "c": 251,
+      "d": 3770,
+      "rate_exp_pct": 3.852723476940596,
+      "rate_ref_pct": 6.2422283014175575,
+      "fisher_or": 0.6018641580539272,
+      "fisher_p": 1.7929970665478163e-07,
+      "logit_or": 0.6018641580540287,
+      "ci_low": 0.49783947955190333,
+      "ci_high": 0.727625026998926,
+      "logit_p": 1.5682839894459451e-07
+    },
+    "stap_lit_vs_nonlit_harm": {
+      "a": 1022,
+      "b": 1638,
+      "c": 36799,
+      "d": 145138,
+      "rate_exp_pct": 38.421052631578945,
+      "rate_ref_pct": 20.226232157285214,
+      "fisher_or": 2.460832849647763,
+      "fisher_p": 5.2167536415793065e-101,
+      "logit_or": 2.460832849647771,
+      "ci_low": 2.2739932234676594,
+      "ci_high": 2.6630239050014013,
+      "logit_p": 1.1508286382801186e-110
+    }
+  },
+  "survival_510k": {
+    "cohort_n": 605,
+    "events_any": 108,
+    "events_highrisk": 100,
+    "events_admin": 8,
+    "events_c1": 9,
+    "direct_prior_exposed_n": 150,
+    "anc_prior_exposed_n": 376,
+    "python_cox": {
+      "direct_adj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.10106673418677663,
+        "hr": 1.1063504706988911,
+        "ci_low": 0.6923790939595016,
+        "ci_high": 1.7678340878490657,
+        "se": 0.2391311205756283,
+        "p": 0.6725568472648802
+      },
+      "anc_adj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.46878833495961036,
+        "hr": 1.598056710215862,
+        "ci_low": 0.798831846571448,
+        "ci_high": 3.196899647938024,
+        "se": 0.353778513609361,
+        "p": 0.18514133587543247
+      },
+      "direct_linked": {
+        "n": 552,
+        "events": 96,
+        "coef": 0.13473260901570921,
+        "hr": 1.1442307864463535,
+        "ci_low": 0.6997277484462399,
+        "ci_high": 1.8711050055666492,
+        "se": 0.250921222674474,
+        "p": 0.5913008898464699
+      },
+      "anc_linked": {
+        "n": 552,
+        "events": 96,
+        "coef": 0.6109427772254287,
+        "hr": 1.8421673337607751,
+        "ci_low": 0.8604576426395173,
+        "ci_high": 3.9439250898687175,
+        "se": 0.38839166020299465,
+        "p": 0.1157172110871047
+      },
+      "linkage_bias": {
+        "n": 605,
+        "events": 108,
+        "coef": -0.2915696318665767,
+        "hr": 0.7470899905212185,
+        "ci_low": 0.3872697825537663,
+        "ci_high": 1.4412264500897507,
+        "se": 0.3352429379298126,
+        "p": 0.3844499440687704
+      },
+      "reproc_vs_oem": {
+        "n": 240,
+        "events": 41,
+        "n_reproc": 61,
+        "ev_reproc": 11,
+        "n_oem": 179,
+        "ev_oem": 30,
+        "coef": -0.13241713561357782,
+        "hr": 0.8759755182726829,
+        "ci_low": 0.37136143173538344,
+        "ci_high": 2.066270331378582,
+        "se": 0.4378459768827336,
+        "p": 0.7623253729601382
+      }
+    },
+    "r_survival": {
+      "cox_direct_adj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.101066742,
+        "hr": 1.1063504793,
+        "ci_low": 0.69236706534,
+        "ci_high": 1.7678648284,
+        "se": 0.23913998852,
+        "p": 0.67256826
+      },
+      "cox_direct_unadj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.087761857475,
+        "hr": 1.0917281042,
+        "ci_low": 0.75822416574,
+        "ci_high": 1.5719233273,
+        "se": 0.18599222447,
+        "p": 0.63702838479
+      },
+      "cox_anc_adj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.46878834862,
+        "hr": 1.598056732,
+        "ci_low": 0.79874742708,
+        "ci_high": 3.1972376151,
+        "se": 0.35383244211,
+        "p": 0.18520830897
+      },
+      "cox_anc_unadj": {
+        "n": 605,
+        "events": 108,
+        "coef": 0.2736894499,
+        "hr": 1.3148064256,
+        "ci_low": 0.80968077501,
+        "ci_high": 2.1350586429,
+        "se": 0.24735386346,
+        "p": 0.26852345573
+      },
+      "cox_direct_linked": {
+        "n": 552,
+        "events": 96,
+        "coef": 0.13473261031,
+        "hr": 1.1442307879,
+        "ci_low": 0.69969456556,
+        "ci_high": 1.8711937472,
+        "se": 0.25094541954,
+        "p": 0.59133665095
+      },
+      "cox_anc_linked": {
+        "n": 552,
+        "events": 96,
+        "coef": 0.61094278157,
+        "hr": 1.8421673418,
+        "ci_low": 0.86032201183,
+        "ci_high": 3.9445468887,
+        "se": 0.38847209185,
+        "p": 0.11579263963
+      },
+      "cox_linkage_bias": {
+        "n": 605,
+        "events": 108,
+        "coef": -0.2915696318,
+        "hr": 0.74708999057,
+        "ci_low": 0.38728460067,
+        "ci_high": 1.4411713067,
+        "se": 0.33522341603,
+        "p": 0.38442225912
+      },
+      "cox_direct_c1": {
+        "n": 605,
+        "events": 9,
+        "coef": -0.0684205156,
+        "hr": 0.93386768507,
+        "ci_low": 0.35613827672,
+        "ci_high": 2.4487928151,
+        "se": 0.49185377782,
+        "p": 0.88936525601
+      },
+      "cox_anc_c1": {
+        "n": 605,
+        "events": 9,
+        "coef": -0.50047961868,
+        "hr": 0.60623982603,
+        "ci_low": 0.15769542661,
+        "ci_high": 2.3306111951,
+        "se": 0.6870586286,
+        "p": 0.46634550401
+      },
+      "cox_reproc_510k": {
+        "n": 240,
+        "events": 41,
+        "coef": -0.13241705994,
+        "hr": 0.87597558456,
+        "ci_low": 0.37149238541,
+        "ci_high": 2.0655422692,
+        "se": 0.43766612995,
+        "p": 0.76223078209
+      },
+      "fg_anc_highrisk": {
+        "shr": 1.6286143451,
+        "ci_low": 0.95703392313,
+        "ci_high": 2.7714636033,
+        "se": 0.27125294303,
+        "p": 0.072,
+        "gray_p": 0.14826807974,
+        "cif5_unexp": 0.087912616951,
+        "cif5_exp": 0.12305973627,
+        "cif10_unexp": 0.1400998028,
+        "cif10_exp": 0.19256526213
+      },
+      "fg_anc_admin": {
+        "shr": 1.2125667022,
+        "ci_low": 0.29322798873,
+        "ci_high": 5.0142485155,
+        "se": 0.72427055784,
+        "p": 0.79,
+        "gray_p": 0.82901912453,
+        "cif5_unexp": 0.0046110813856,
+        "cif5_exp": 0.0056649290955,
+        "cif10_unexp": 0.0046110813856,
+        "cif10_exp": 0.014198267718
+      },
+      "fg_dir_highrisk": {
+        "shr": 1.1671567245,
+        "ci_low": 0.71111132541,
+        "ci_high": 1.9156702625,
+        "se": 0.25280919991,
+        "p": 0.54,
+        "gray_p": 0.55641012462,
+        "cif5_unexp": 0.10193062806,
+        "cif5_exp": 0.13215201844,
+        "cif10_unexp": 0.16400206327,
+        "cif10_exp": 0.19343913963
+      },
+      "fg_dir_admin": {
+        "shr": 0.52570655315,
+        "ci_low": 0.087224007484,
+        "ci_high": 3.1684783581,
+        "se": 0.9164778431,
+        "p": 0.48,
+        "gray_p": 0.48116912294,
+        "cif5_unexp": 0.0047770789547,
+        "cif5_exp": 0.0067120181406,
+        "cif10_unexp": 0.010860030417,
+        "cif10_exp": 0.0067120181406
+      },
+      "ag_direct": {
+        "n": 767,
+        "events": 162,
+        "coef": 0.25323056095,
+        "hr": 1.2881802467,
+        "ci_low": 0.80209012162,
+        "ci_high": 2.068855236,
+        "se": 0.2417212107,
+        "p": 0.29481641495
+      },
+      "ag_anc": {
+        "n": 767,
+        "events": 162,
+        "coef": 0.32930175971,
+        "hr": 1.3899972375,
+        "ci_low": 0.83423269189,
+        "ci_high": 2.3160112748,
+        "se": 0.26048676007,
+        "p": 0.20616596853
+      },
+      "tv_direct_highrisk": {
+        "n": 680,
+        "events": 100,
+        "coef": -0.15684965696,
+        "hr": 0.85483256728,
+        "ci_low": 0.54641759624,
+        "ci_high": 1.3373264754,
+        "se": 0.22833180296,
+        "p": 0.49212217228
+      },
+      "tv_direct_admin": {
+        "n": 680,
+        "events": 8,
+        "coef": -0.34226147986,
+        "hr": 0.71016248724,
+        "ci_low": 0.26546088916,
+        "ci_high": 1.899830743,
+        "se": 0.50206344973,
+        "p": 0.49542258791
+      }
+    },
+    "permutation_placebo_1000": {
+      "ancestor": {
+        "obs_z": 2.216035746117059,
+        "null_mean_z": -0.03915225264298591,
+        "null_sd_z": 1.0371655199390786,
+        "p_perm_two_sided": 0.028971028971028972,
+        "n_perm": 1000
+      },
+      "direct": {
+        "obs_z": 0.717989201593489,
+        "null_mean_z": 0.029416405075159635,
+        "null_sd_z": 0.9783881349022132,
+        "p_perm_two_sided": 0.48151848151848153,
+        "n_perm": 1000
+      }
+    }
+  },
+  "audit_300_grras": {
+    "n_total": 300,
+    "n_malfunction": 192,
+    "n_injury_death": 108,
+    "harm_agreement": {
+      "n": 300,
+      "po": 0.7866666666666666,
+      "pe": 0.5865555555555556,
+      "kappa": 0.48400967481859697,
+      "ci_low": 0.37188452995012444,
+      "ci_high": 0.5961348196870695,
+      "ac1": 0.646069901194514
+    },
+    "mech_agreement": {
+      "n": 300,
+      "po": 0.62,
+      "pe": 0.2880888888888889,
+      "kappa": 0.46622549631664373,
+      "ci_low": 0.3890716972187138,
+      "ci_high": 0.5433792954145736,
+      "ac1": 0.540227567188784
+    },
+    "malf_to_harm_consensus_n": 8,
+    "malf_to_harm_consensus_pct": 4.166666666666667,
+    "malf_to_harm_ci_low": 1.815771612240995,
+    "malf_to_harm_ci_high": 8.044657265574983,
+    "by_code_malf_audit": {
+      "GDW": {
+        "n": 24,
+        "consensus_harm": 1
+      },
+      "GAG": {
+        "n": 24,
+        "consensus_harm": 2
+      },
+      "LFL": {
+        "n": 24,
+        "consensus_harm": 0
+      },
+      "NLQ": {
+        "n": 24,
+        "consensus_harm": 1
+      },
+      "NUJ": {
+        "n": 24,
+        "consensus_harm": 1
+      },
+      "KNS": {
+        "n": 24,
+        "consensus_harm": 0
+      },
+      "FZP": {
+        "n": 24,
+        "consensus_harm": 0
+      },
+      "OCW": {
+        "n": 24,
+        "consensus_harm": 3
+      }
+    },
+    "consensus_cases_verbatim": [
+      {
+        "mdr_report_key": "3554790",
+        "product_code": "GDW",
+        "date_received": "20140106",
+        "brand_name": "ECHELON*FLEX60 LONG",
+        "clean_patient_problems": "Bleeding",
+        "mechanism_A": "Stapler_Misfire_Malformation",
+        "mechanism_B": "Stapler_Misfire_Malformation",
+        "excerpt": "IT WAS REPORTED THAT DURING A SLEEVE GASTRECTOMY PROCEDURE, 4TH FIRING ON STOMACH BODY, THE STAPLE B SHAPE FORMATION WAS NOT COMPLETE AND CAUSED LEAKAGE AND BLEEDING. IT WAS UNKNOWN HOW MUCH BLOOD WAS LOST (ML). THE PATIENT DID NOT REQUIRE A TRANSFUSION. BUTTRESSING MATERIAL WAS NOT UTILIZED."
+      },
+      {
+        "mdr_report_key": "17756917",
+        "product_code": "GAG",
+        "date_received": "20230915",
+        "brand_name": "GIA",
+        "clean_patient_problems": "Hemorrhage/Blood Loss/Bleeding",
+        "mechanism_A": "Stapler_Misfire_Malformation",
+        "mechanism_B": "Stapler_Misfire_Malformation",
+        "excerpt": "ACCORDING TO THE REPORTER, DURING A COLECTOMY, OPEN PROCEDURE, THE WHITE FLAG INTERLOCK ALREADY ENGAGED, THE SURGEON WERE HAVING DIFFICULTY PUTTING THE UNIT TOGETHER WHEN ATTACHING THE TOP PORTION OF THE STAPLER TO THE HINGE OF THE LOWER PART. THE USER MUSCLED IT TOGETHER AND STAPLED, BUT THE SURGEON REPORTED THAT THE "
+      },
+      {
+        "mdr_report_key": "17715237",
+        "product_code": "GAG",
+        "date_received": "20230908",
+        "brand_name": "GIA",
+        "clean_patient_problems": "Tissue Breakdown",
+        "mechanism_A": "Stapler_Misfire_Malformation",
+        "mechanism_B": "Stapler_Misfire_Malformation",
+        "excerpt": "ACCORDING TO THE REPORTER, INTRAOPERATIVELY, OPEN PROCEDURE, AFTER SUCCESSFUL DIVISION OF THE BOWEL SHOULD RESULT IN AN INTACT ROW OF STAPLE, AFTER VISUAL INSPECTION OF THE SUTURE REVEALED INSUFFICIENT ROWS OF STAPLES. THE SAME EVENT SHOWED THEMSELVES WHEN USING BOTH OF THE DEVICE, IT HAD TO BE OVERSEW BY HAND BY THE S"
+      },
+      {
+        "mdr_report_key": "24221014",
+        "product_code": "NLQ",
+        "date_received": "20260130",
+        "brand_name": "N/A",
+        "clean_patient_problems": "Bowel Perforation; Purulent Discharge",
+        "mechanism_A": "Thermal_Energy_Burn",
+        "mechanism_B": "Other_Mechanical_Use",
+        "excerpt": "PATIENT UNDERGOING A LAPAROSCOPIC OVARIAN CYSTECTOMY. AFTER REMOVAL OF THE CYST, THE SURGEON INSPECTED THE PELVIS AND ABDOMEN AND NOTED A SMALL BOWEL DEFECT WITH OOZING <0.5MC IN SIZE. GENERAL SURGERY CALLED INTO CASE AND PERFORMED A SEROSA CLOSURE WITH 4 SUTURES, NO FURTHER COMPLICATIONS. PATIENT RECOVERED AND DISCHAR"
+      },
+      {
+        "mdr_report_key": "11900876",
+        "product_code": "NUJ",
+        "date_received": "20210528",
+        "brand_name": "LIGASURE BLUNT TIP",
+        "clean_patient_problems": "Tissue Breakdown",
+        "mechanism_A": "Other_Mechanical_Use",
+        "mechanism_B": "Other_Mechanical_Use",
+        "excerpt": "WHILE THE SURGEON WAS USING THE LIGASURE, THE INSTRUMENT STUCK TO THE TISSUE AND TORE THE TISSUE. WHILE THE SURGEON WAS USING THE LIGASURE, THE INSTRUMENT STUCK TO THE TISSUE AND TORE THE TISSUE."
+      },
+      {
+        "mdr_report_key": "15320428",
+        "product_code": "OCW",
+        "date_received": "20220830",
+        "brand_name": "OVERSTITCHSX¿ ENDOSCOPIC SUTURE SYSTEM",
+        "clean_patient_problems": "Hemorrhage/Blood Loss/Bleeding; Pain",
+        "mechanism_A": "Other_Mechanical_Use",
+        "mechanism_B": "Clip_Failure_Migration",
+        "excerpt": "THE EVENT WAS FROM AN LITERATURE REVIEW AND THE PATIENT HAD PAIN AND BLEEDING. REPAIRED THE BLEEDING WITH OVERSTITCHSX . NO FUTURE COMPLICATIONS AND PATIENT DOING WELL."
+      },
+      {
+        "mdr_report_key": "12497764",
+        "product_code": "OCW",
+        "date_received": "20210920",
+        "brand_name": "OVERSTITCH ENDOSCOPIC SUTURING SYSTEM",
+        "clean_patient_problems": "Abdominal Pain; Fever; Gastrointestinal Hemorrhage; Vomiting",
+        "mechanism_A": "Other_Mechanical_Use",
+        "mechanism_B": "Clip_Failure_Migration",
+        "excerpt": "REVIEW OF LITERATURE REVIEW WHERE IT STATES 7 PATIENTS FOR BLEEDING, 3 PATIENTS FOR DRAINAGE, AND 5 PATIENTS FOR FEVER. ALSO REPORT FOR VOMITING, PAIN AND NAUSEA."
+      },
+      {
+        "mdr_report_key": "5646265",
+        "product_code": "OCW",
+        "date_received": "20160511",
+        "brand_name": "ENDO STITCH",
+        "clean_patient_problems": "Hemorrhage/Blood Loss/Bleeding",
+        "mechanism_A": "Blade_Tip_Mechanical_Fracture",
+        "mechanism_B": "Clip_Failure_Migration",
+        "excerpt": "NURSING: DURING TOTAL LAPAROSCOPIC HYSTERECTOMY, THE SURGEON WAS USING THE ENDO STITCH SUTURING DEVICE WITH THE V-LOC 180 ABSORBABLE RELOAD AND THE SUTURE NEEDLE BROKE. ALL PIECES WERE FOUND, ONE PIECE WAS STUCK IN THE ENDO STITCH DEVICE ITSELF. SURGEON: THERE WAS SLIGHT BLEEDING AT THE RIGHT EDGE, AND THE V-LOC SUTURE"
+      }
+    ]
+  },
+  "trinational": {
+    "fda_internal_lag_all_events": {
+      "n": 159,
+      "median": 51.0,
+      "iqr_low": 35.5,
+      "iqr_high": 78.0,
+      "min": 14.0,
+      "max": 1275.0,
+      "n_earlier": 0,
+      "pct_earlier": 0.0,
+      "wilcoxon_p": 7.687892659571584e-28
+    },
+    "n_pairs_total": 18,
+    "n_pairs_hc": 8,
+    "n_pairs_uk": 10,
+    "n_reproc_pairs": 1,
+    "pooled_vs_post": {
+      "n": 18,
+      "median": -33.0,
+      "iqr_low": -47.75,
+      "iqr_high": -25.25,
+      "min": -120.0,
+      "max": -2.0,
+      "n_earlier": 18,
+      "pct_earlier": 100.0,
+      "wilcoxon_p": 0.0002122461646570837
+    },
+    "pooled_vs_init": {
+      "n": 18,
+      "median": 15.0,
+      "iqr_low": 10.0,
+      "iqr_high": 19.75,
+      "min": -63.0,
+      "max": 70.0,
+      "n_earlier": 3,
+      "pct_earlier": 16.666666666666668,
+      "wilcoxon_p": 0.007370627795598477
+    },
+    "hc_vs_post": {
+      "n": 8,
+      "median": -33.0,
+      "iqr_low": -47.25,
+      "iqr_high": -24.0,
+      "min": -69.0,
+      "max": -13.0,
+      "n_earlier": 8,
+      "pct_earlier": 100.0,
+      "wilcoxon_p": 0.01426618670144692
+    },
+    "hc_vs_init": {
+      "n": 8,
+      "median": 16.5,
+      "iqr_low": 8.0,
+      "iqr_high": 25.75,
+      "min": -11.0,
+      "max": 70.0,
+      "n_earlier": 1,
+      "pct_earlier": 12.5,
+      "wilcoxon_p": 0.04231527490571397
+    },
+    "uk_vs_post": {
+      "n": 10,
+      "median": -33.0,
+      "iqr_low": -47.0,
+      "iqr_high": -26.25,
+      "min": -120.0,
+      "max": -2.0,
+      "n_earlier": 10,
+      "pct_earlier": 100.0,
+      "wilcoxon_p": 0.005889270041817477
+    },
+    "uk_vs_init": {
+      "n": 10,
+      "median": 14.0,
+      "iqr_low": 10.25,
+      "iqr_high": 18.25,
+      "min": -63.0,
+      "max": 21.0,
+      "n_earlier": 2,
+      "pct_earlier": 20.0,
+      "wilcoxon_p": 0.10269401160864534
+    },
+    "pairs": [
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-66730",
+        "intl_pub_date": "2018-05-11",
+        "fda_event_id": "80423",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-05-22",
+        "fda_post_date": "2018-07-19",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": -11,
+        "lag_vs_fda_post_days": -69,
+        "fda_internal_lag_days": 58,
+        "intl_title": "Covidien Endo GIA Articulating Loading Units (2018-04-26)",
+        "fda_desc": "Endo GIA 45 mm Articulating Medium/Thick Reload with Tri-Staple Technology, Item Code EGIA45AMT Endo GIA 45 mm Articulating Medium/Thick Reload with Tri-Staple Technology, Item Code EGIA45AMT Device may be missing a sled"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-71479",
+        "intl_pub_date": "2019-11-01",
+        "fda_event_id": "84032",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2019-10-04",
+        "fda_post_date": "2019-11-27",
+        "oem": "TELEFLEX_WECK",
+        "is_reproc": false,
+        "subproduct": "CLIP_HEMOLOK",
+        "lag_vs_fda_init_days": 28,
+        "lag_vs_fda_post_days": -26,
+        "fda_internal_lag_days": 54,
+        "intl_title": "Hem-o-lok Automatic Ligating Clip Applier (With Clips) - Endoscopic &amp; Weck Auto Endo5 Automatic Hem-o-lok Clip Applier (2019-10-07)",
+        "fda_desc": "WECK AutoEndo5, Automatic Hem-O-Lok Clip Applier, REF AE05ML Automatic Endoscopic Surgical Ligating Clip Appliers are delivery devices for Hem-o-lok ML non-absorbable polymer ligating clips WECK Hem-O-Lok AutoEndo5, 5mm "
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-64233",
+        "intl_pub_date": "2022-06-07",
+        "fda_event_id": "90362",
+        "fda_code": "GAG",
+        "fda_class": "Class II",
+        "fda_init_date": "2022-05-13",
+        "fda_post_date": "2022-07-13",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": 25,
+        "lag_vs_fda_post_days": -36,
+        "fda_internal_lag_days": 61,
+        "intl_title": "Eea Autosuture Circular Stapler With Dst Series",
+        "fda_desc": "EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2535, and EEAXL2535. EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-74341",
+        "intl_pub_date": "2023-09-29",
+        "fda_event_id": "93071",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2023-09-12",
+        "fda_post_date": "2023-10-12",
+        "oem": "OLYMPUS",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_OLYMPUS",
+        "lag_vs_fda_init_days": 17,
+        "lag_vs_fda_post_days": -13,
+        "fda_internal_lag_days": 30,
+        "intl_title": "Thunderbeat Front-Actuated Grip Type S",
+        "fda_desc": "THUNDERBEAT, 5MM, 35CM, Front-actuated Grip Type S. Model: TB-0535FCS Indicated for open, laparoscopic (including single-site surgery) general surgery and gynecological surgery (including urologic, thoracic, plastic and "
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-74817",
+        "intl_pub_date": "2023-12-27",
+        "fda_event_id": "93735",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2023-12-11",
+        "fda_post_date": "2024-01-26",
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "STAPLER_ETHICON",
+        "lag_vs_fda_init_days": 16,
+        "lag_vs_fda_post_days": -30,
+        "fda_internal_lag_days": 46,
+        "intl_title": "Endopath Echelon Endoscopic Linear Cutter Reload With Gripping Surface Technology",
+        "fda_desc": "ENDOPATH ECHELON 45mm RELOADS WITH GRIPPING SURFACE TECHNOLOGY (GST), ECHELON Endopath Stapler, Endoscopic Linear Cutter Reload (+Gripping Surface technology), 45MM WHITE VASCULAR/THIN, Product No. GST45W ENDOPATH ECHELO"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-77376",
+        "intl_pub_date": "2025-05-02",
+        "fda_event_id": "96750",
+        "fda_code": "GDW",
+        "fda_class": "Class I",
+        "fda_init_date": "2025-04-22",
+        "fda_post_date": "2025-05-20",
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "STAPLER_ETHICON",
+        "lag_vs_fda_init_days": 10,
+        "lag_vs_fda_post_days": -18,
+        "fda_internal_lag_days": 28,
+        "intl_title": "Endopath Echelon Vascular Reloads",
+        "fda_desc": "Endopath Echelon Vascular White Reload for Advanced Placement Tip (35mm, 4 row); Product code VASECR35 Endopath Echelon Vascular White Reload for Advanced Placement Tip (35mm, 4 row); Product code VASECR35 Firm has recei"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-78150",
+        "intl_pub_date": "2025-09-26",
+        "fda_event_id": "97694",
+        "fda_code": "NLQ",
+        "fda_class": "Class II",
+        "fda_init_date": "2025-09-24",
+        "fda_post_date": "2025-11-12",
+        "oem": "REPROC_STRYKER_SUST",
+        "is_reproc": true,
+        "subproduct": "ULTRASONIC_HARMONIC",
+        "lag_vs_fda_init_days": 2,
+        "lag_vs_fda_post_days": -47,
+        "fda_internal_lag_days": 49,
+        "intl_title": "Stryker Harmonic Focus Shears + Adaptive Tissue Technology (Reprocessed)",
+        "fda_desc": "HARMONIC FOCUS Shears + Adaptive Tissue Technology, 9 cm Length REF: HAR9F, Reprocessed Device for Single Use, STERILEEO, RX ONLY HARMONIC FOCUS Shears + Adaptive Tissue Technology, 9 cm Length REF: HAR9F, Reprocessed De"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-76796",
+        "intl_pub_date": "2025-12-31",
+        "fda_event_id": "98188",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2025-10-22",
+        "fda_post_date": "2026-02-17",
+        "oem": "OLYMPUS",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_OLYMPUS",
+        "lag_vs_fda_init_days": 70,
+        "lag_vs_fda_post_days": -48,
+        "fda_internal_lag_days": 118,
+        "intl_title": "Thunderbeat Hand Instruments",
+        "fda_desc": "Olympus Thunderbeat 5 mm, 45 cm, Front-Actuated Grip Type S Olympus Thunderbeat 5 mm, 45 cm, Front-Actuated Grip Type S Firm is initiating a removal due to continued reports of adverse events."
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-269f2400ae",
+        "intl_pub_date": "2015-10-09",
+        "fda_event_id": "72285",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2015-09-23",
+        "fda_post_date": "2015-11-16",
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_HARMONIC",
+        "lag_vs_fda_init_days": 16,
+        "lag_vs_fda_post_days": -38,
+        "fda_internal_lag_days": 54,
+        "intl_title": "Ethicon Endo-Surgery: Harmonic ACE+7, 5 mm diameter shears, 23 cm length with advanced hemostasis",
+        "fda_desc": "HARMONIC ACE+ 7 Laparoscopic Shears with Advanced Hemostasis (23cm, 36cm, 45cm length), Ethicon Endo-Surgery. Indicated for soft tissue incisions when bleeding control and minimal thermal injury are desired. HARMONIC ACE"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-fcbb315ab8",
+        "intl_pub_date": "2015-12-21",
+        "fda_event_id": "72749",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2015-12-02",
+        "fda_post_date": "2016-02-18",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": 19,
+        "lag_vs_fda_post_days": -59,
+        "fda_internal_lag_days": 78,
+        "intl_title": "Covidien LLC: Endo GIA Ultra universal stapler 12mm",
+        "fda_desc": "Covidien Endo GIA Ultra Universal 12 mm Short Stapler Handle Ref: EGIAUSHORT Product Usage: The Endo GIA Ultra Universal Short, Endo GIA Ultra Universal and Endo GIA Ultra Universal XL staplers have applications in abdom"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-f1bb186d8f",
+        "intl_pub_date": "2016-02-23",
+        "fda_event_id": "73181",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2016-02-02",
+        "fda_post_date": "2016-02-25",
+        "oem": "TELEFLEX_WECK",
+        "is_reproc": false,
+        "subproduct": "CLIP_HEMOLOK",
+        "lag_vs_fda_init_days": 21,
+        "lag_vs_fda_post_days": -2,
+        "fda_internal_lag_days": 23,
+        "intl_title": "Teleflex: Hem-o-lok Auto Endo5 Medium Large Ligating Clip Applier",
+        "fda_desc": "Auto Endo5 Hem-o-lok Automatic Clip Applier, Medium Large Polymer Clips, Rx Only, Sterile, REF 543965 Product Usage: The Weck Auto Endo5 hem-o-lok ML automatic endoscopic ligating clip appliers are indicated for use as d"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-38ce5506a9",
+        "intl_pub_date": "2016-04-11",
+        "fda_event_id": "73737",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2016-04-01",
+        "fda_post_date": "2016-05-06",
+        "oem": "APPLIED_MEDICAL",
+        "is_reproc": false,
+        "subproduct": "CLIP_OTHER",
+        "lag_vs_fda_init_days": 10,
+        "lag_vs_fda_post_days": -25,
+        "fda_internal_lag_days": 35,
+        "intl_title": "Applied Medical Resources: CA090, Direct Drive® Clip Applier 3/BX",
+        "fda_desc": "Direct Drive Clip Applier CA090, indicated for ligation of tubular structures or vessels in laparoscopic and general surgical procedures. Distributed individually and in kits. Direct Drive Clip Applier CA090, indicated f"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-55bfb2d855",
+        "intl_pub_date": "2020-09-01",
+        "fda_event_id": "86214",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2020-08-12",
+        "fda_post_date": "2020-10-07",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": 20,
+        "lag_vs_fda_post_days": -36,
+        "fda_internal_lag_days": 56,
+        "intl_title": "Covidien (Medtronic): Endo Gia™ Auto Suture™ Universal Articulating Loading Unit",
+        "fda_desc": "Endo GIA Auto Suture Gray Universal Articulating Loading Unit 30 mm - 2.0 mm, Item Code 030450 - Product Usage: The Endo GIA universal staplers have applications in abdominal, gynecologic, pediatric and thoracic surgery "
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-0f7af4602b",
+        "intl_pub_date": "2020-12-07",
+        "fda_event_id": "86886",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2020-11-23",
+        "fda_post_date": "2021-01-06",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": 14,
+        "lag_vs_fda_post_days": -30,
+        "fda_internal_lag_days": 44,
+        "intl_title": "Medtronic: TA™ Auto SutureTM Vascular Stapler with DST SeriesTM Technology 30mm -V3",
+        "fda_desc": "Covidien TA Auto Suture Vascular Stapler with DST Series Technology 30mm-V 3. Intended for abdominal, gynecological, pediatric and thoracic surgical procedures for resection or transection of tissue. Item Number: TA30V3S"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-0f0db26800",
+        "intl_pub_date": "2021-03-22",
+        "fda_event_id": "87618",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2021-03-23",
+        "fda_post_date": "2021-04-21",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": -1,
+        "lag_vs_fda_post_days": -30,
+        "fda_internal_lag_days": 29,
+        "intl_title": "Medtronic: Signia Small Diameter Curved Tip Intelligent Reload",
+        "fda_desc": "Covidien Tri-Staple 2.0 Reinforced Intelligent Reload 60 mm Medium/Thick-For use with Signia stapling system. Staple line reinforcement has applications in abdominal, gynecologic, pediatric and thoracic surgery for resec"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-f9b4530916",
+        "intl_pub_date": "2022-05-24",
+        "fda_event_id": "90362",
+        "fda_code": "GAG",
+        "fda_class": "Class II",
+        "fda_init_date": "2022-05-13",
+        "fda_post_date": "2022-07-13",
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "STAPLER_MEDTRONIC",
+        "lag_vs_fda_init_days": 11,
+        "lag_vs_fda_post_days": -50,
+        "fda_internal_lag_days": 61,
+        "intl_title": "Medtronic: EEA Auto Suture Circular Stapler with DST Series Technology 25mm",
+        "fda_desc": "EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2535, and EEAXL2535. EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-cf8f7ea7fa",
+        "intl_pub_date": "2024-09-23",
+        "fda_event_id": "95950",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2024-11-25",
+        "fda_post_date": "2025-01-21",
+        "oem": "OLYMPUS",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_OLYMPUS",
+        "lag_vs_fda_init_days": -63,
+        "lag_vs_fda_post_days": -120,
+        "fda_internal_lag_days": 57,
+        "intl_title": "Olympus: Thunderbeat Type – S",
+        "fda_desc": "Brand Name: Olympus Thunderbeat Front-Actuated Grip Type S Hand Instrument Product Name: THUNDERBEAT 5 mm, 35 cm, Front-actuated Grip Type S Model Number: TB-0535FCS Catalog Number/Product Code: R5000687 Software Version"
+      },
+      {
+        "agency": "UK_MHRA",
+        "intl_id": "MHRA-d1e9129037",
+        "intl_pub_date": "2025-05-06",
+        "fda_event_id": "96750",
+        "fda_code": "GDW",
+        "fda_class": "Class I",
+        "fda_init_date": "2025-04-22",
+        "fda_post_date": "2025-05-20",
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "STAPLER_ETHICON",
+        "lag_vs_fda_init_days": 14,
+        "lag_vs_fda_post_days": -14,
+        "fda_internal_lag_days": 28,
+        "intl_title": "ETHICON ENDO-SURGERY LLC: ENDOPATH ECHELON™ Vascular White Reload for Advanced Placement Tip (35 mm, 4 Row)",
+        "fda_desc": "Endopath Echelon Vascular White Reload for Advanced Placement Tip (35mm, 4 row); Product code VASECR35 Endopath Echelon Vascular White Reload for Advanced Placement Tip (35mm, 4 row); Product code VASECR35 Firm has recei"
+      }
+    ]
+  },
+  "dual_engine_parity": {
+    "n_checks": 26,
+    "n_pass": 26,
+    "max_abs_diff": 6.628731707980506e-08,
+    "checks": [
+      {
+        "metric": "DiD_Primary_DOE_PostC2_OLS_est",
+        "py": -6.707074360379691,
+        "r": -6.7070743604,
+        "abs_diff": 2.0309087744863064e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Primary_DOE_PostC2_HAC_SE",
+        "py": 3.2132123437734514,
+        "r": 3.2132123438,
+        "abs_diff": 2.6548541143256443e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Primary_DOE_Trans_OLS_est",
+        "py": -3.4734406200525076,
+        "r": -3.4734406201,
+        "abs_diff": 4.7492232368995246e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Primary_DOE_PostC2_Binom_OR",
+        "py": 0.987529027174995,
+        "r": 0.98752902718,
+        "abs_diff": 5.004996417312668e-12,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Primary_DOE_PreTrend_slope",
+        "py": -0.5685782164290911,
+        "r": -0.56857821643,
+        "abs_diff": 9.088285679581531e-13,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Primary_DOE_LogMalf_Post",
+        "py": 0.6667296171078809,
+        "r": 0.66672961711,
+        "abs_diff": 2.1190826871020363e-12,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Audit_REC_PostC2_Binom_OR",
+        "py": 0.867029040185609,
+        "r": 0.86702904018,
+        "abs_diff": 5.608957742708753e-12,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Washout2019_PostC2_Binom_OR",
+        "py": 1.0153789720241135,
+        "r": 1.015378972,
+        "abs_diff": 2.411360000564855e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_2021Q4_HAC_est",
+        "py": -3.2336337403271966,
+        "r": -3.2336337403,
+        "abs_diff": 2.7196467300427685e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_180d_2022Q3_LogHarm",
+        "py": -0.1412767514708028,
+        "r": -0.14127675147,
+        "abs_diff": 8.028022691064507e-13,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_2023Q1_HAC_est",
+        "py": -6.193362641658599,
+        "r": -6.1933626417,
+        "abs_diff": 4.140154885590164e-11,
+        "pass": true
+      },
+      {
+        "metric": "OR_nlq_vs_lfl_pure_harm",
+        "py": 2.982601915607908,
+        "r": 2.9826019156,
+        "abs_diff": 7.907896559800065e-12,
+        "pass": true
+      },
+      {
+        "metric": "OR_nlq_vs_lfl_thermal_share",
+        "py": 4.671611136467363,
+        "r": 4.6716111365,
+        "abs_diff": 3.26370042103008e-11,
+        "pass": true
+      },
+      {
+        "metric": "OR_nlq_vs_lfl_tipfrac_harm",
+        "py": 10.887577413477004,
+        "r": 10.8875774135,
+        "abs_diff": 2.2996715642875643e-11,
+        "pass": true
+      },
+      {
+        "metric": "OR_nuj_vs_kns_pure_harm",
+        "py": 0.57875736735978,
+        "r": 0.57875736736,
+        "abs_diff": 2.2004620348070603e-13,
+        "pass": true
+      },
+      {
+        "metric": "OR_kns_vs_lfl_thermal_harm",
+        "py": 2.4120315205555185,
+        "r": 2.4120315206,
+        "abs_diff": 4.448130752621182e-11,
+        "pass": true
+      },
+      {
+        "metric": "OR_stap_onco_vs_benign_harm",
+        "py": 0.9556723779854712,
+        "r": 0.95567237799,
+        "abs_diff": 4.5288217620509386e-12,
+        "pass": true
+      },
+      {
+        "metric": "Cox_510k_Direct_aHR",
+        "py": 1.1063504706988911,
+        "r": 1.1063504793,
+        "abs_diff": 8.601108936190371e-09,
+        "pass": true
+      },
+      {
+        "metric": "Cox_510k_Ancestor_aHR",
+        "py": 1.598056710215862,
+        "r": 1.598056732,
+        "abs_diff": 2.1784138048985824e-08,
+        "pass": true
+      },
+      {
+        "metric": "Cox_510k_Ancestor_Linked_aHR",
+        "py": 1.8421673337607751,
+        "r": 1.8421673418,
+        "abs_diff": 8.039224841382975e-09,
+        "pass": true
+      },
+      {
+        "metric": "Cox_510k_LinkageBias_aHR",
+        "py": 0.7470899905212185,
+        "r": 0.74708999057,
+        "abs_diff": 4.878153436749244e-11,
+        "pass": true
+      },
+      {
+        "metric": "Cox_510k_Reproc_vs_OEM_aHR",
+        "py": 0.8759755182726829,
+        "r": 0.87597558456,
+        "abs_diff": 6.628731707980506e-08,
+        "pass": true
+      },
+      {
+        "metric": "GRRAS_Harm_Kappa",
+        "py": 0.48400967481859697,
+        "r": 0.48400967482,
+        "abs_diff": 1.4030443473700416e-12,
+        "pass": true
+      },
+      {
+        "metric": "GRRAS_Harm_AC1",
+        "py": 0.646069901194514,
+        "r": 0.64606990119,
+        "abs_diff": 4.514055795823424e-12,
+        "pass": true
+      },
+      {
+        "metric": "GRRAS_Mech_Kappa",
+        "py": 0.46622549631664373,
+        "r": 0.46622549632,
+        "abs_diff": 3.3562597145930795e-12,
+        "pass": true
+      },
+      {
+        "metric": "TriNat_Pooled_LagPost_Median",
+        "py": -33.0,
+        "r": -33.0,
+        "abs_diff": 0.0,
+        "pass": true
+      }
+    ]
+  },
+  "multiverse_24": [
+    {
+      "id": "M01",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Full-Series DOE Newey-West HAC OLS DiD (2012Q1-2026Q3, Post-Class II)",
+      "metric": "DiD Δpp",
+      "est": -6.707074360379691,
+      "ci_low": -13.073642733410392,
+      "ci_high": -0.3405059873489904,
+      "p": 0.03912555114104142,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M02",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Full-Series DOE Binom-Logit DiD (2012Q1-2026Q3, Post-Class II)",
+      "metric": "DiD OR",
+      "est": 0.987529027174995,
+      "ci_low": 0.9100129097697226,
+      "ci_high": 1.0716480711905156,
+      "p": 0.7634991771115667,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M03",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Reporting-Clock Audit: Date-Received Binom-Logit DiD (2012Q1-2026Q3)",
+      "metric": "DiD OR",
+      "est": 0.867029040185609,
+      "ci_low": 0.8037692760133724,
+      "ci_high": 0.9352675935235321,
+      "p": 0.00022305721433794537,
+      "alignment": "Clock Audit (Signal)"
+    },
+    {
+      "id": "M04",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Clean-Baseline Pre-Trend Check (2019Q3-2022Q2, DOE)",
+      "metric": "Slope Δpp/qtr",
+      "est": 0.11344668390417173,
+      "ci_low": -0.19255626802209252,
+      "ci_high": 0.419449635830436,
+      "p": 0.4483632537146539,
+      "alignment": "Parallel-Trends Held (Null)"
+    },
+    {
+      "id": "M05",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Immediate Oct 2021 Rule)",
+      "metric": "DiD Δpp",
+      "est": -3.2336337403271966,
+      "ci_low": -7.589782435324283,
+      "ci_high": 1.1225149546698892,
+      "p": 0.14250149851783192,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M06",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Post-180d Special Controls, 2022Q3+)",
+      "metric": "DiD Δpp",
+      "est": -4.8996871145995,
+      "ci_low": -7.493361424697223,
+      "ci_high": -2.3060128045017767,
+      "p": 0.0003844793497809673,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M07",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Full Implementation HAC OLS DiD (2023Q1-2026Q3, DOE)",
+      "metric": "DiD Δpp",
+      "est": -6.193362641658599,
+      "ci_low": -7.80877134030842,
+      "ci_high": -4.577953943008778,
+      "p": 3.167700739035314e-10,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M08",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Full Implementation Binom-Logit DiD (2023Q1-2026Q3, DOE)",
+      "metric": "DiD OR",
+      "est": 0.8882048261902764,
+      "ci_low": 0.7997430124524815,
+      "ci_high": 0.9864516488220945,
+      "p": 0.026770695872343854,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M09",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Post-ASR Absolute Harm-Count Ratio DiD (2023Q1-2026Q3, exp[β])",
+      "metric": "Count Ratio",
+      "est": 0.8040294936966583,
+      "ci_low": 0.654066525408482,
+      "ci_high": 0.9883756492970972,
+      "p": 0.03875518638641963,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M10",
+      "domain": "Stapler Reclassification DiD",
+      "spec": "Oncology-Explicit Subgroup DiD (2012-19Q2 vs 2021Q4-26Q3, DOE)",
+      "metric": "DiD OR",
+      "est": 1.279252149016165,
+      "ci_low": 1.0507117900962115,
+      "ci_high": 1.557502329551881,
+      "p": 0.014180909392865492,
+      "alignment": "Attenuated / Reversed"
+    },
+    {
+      "id": "M11",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "Ultrasonic Reprocessed (NLQ flag=Y) vs Pure OEM (LFL not-Y) Harm",
+      "metric": "OR",
+      "est": 2.982601915607908,
+      "ci_low": 2.48747102049466,
+      "ci_high": 3.5762885732911633,
+      "p": 1.7866212838360324e-25,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M12",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "Ultrasonic Blade/Tip Fracture Harm: Reprocessed NLQ vs OEM LFL",
+      "metric": "OR",
+      "est": 10.887577413477004,
+      "ci_low": 8.31546062473943,
+      "ci_high": 14.255294719547678,
+      "p": 2.2020049596628054e-42,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M13",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "Ultrasonic Thermal-Injury Share: Reprocessed NLQ vs OEM LFL",
+      "metric": "OR",
+      "est": 4.671611136467363,
+      "ci_low": 4.021847260787589,
+      "ci_high": 5.426349932068818,
+      "p": 1.6490617480912987e-67,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M14",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "Electrosurgical Reprocessed (NUJ flag=Y) vs Pure OEM (KNS not-Y) Harm",
+      "metric": "OR",
+      "est": 0.57875736735978,
+      "ci_low": 0.4766763689717762,
+      "ci_high": 0.7026991730170207,
+      "p": 5.648587825921338e-09,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M15",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "Thermal Injury Severity: Electrosurgical KNS vs Ultrasonic LFL OEM",
+      "metric": "OR",
+      "est": 2.4120315205555185,
+      "ci_low": 2.179456404557349,
+      "ci_high": 2.669425295219425,
+      "p": 1.0957912511139856e-67,
+      "alignment": "Significant (P < 0.05)"
+    },
+    {
+      "id": "M16",
+      "domain": "OEM vs Reprocessed Energy",
+      "spec": "510(k) Post-Market Recall Hazard: Reprocessed (NLQ+NUJ) vs OEM (LFL+KNS)",
+      "metric": "aHR",
+      "est": 0.8759755182726829,
+      "ci_low": 0.37136143173538344,
+      "ci_high": 2.066270331378582,
+      "p": 0.7623253729601382,
+      "alignment": "Attenuated / Reversed"
+    },
+    {
+      "id": "M17",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Baseline Direct Prior-Recalled Predicate (Adjusted Clustered Cox)",
+      "metric": "aHR",
+      "est": 1.1063504793,
+      "ci_low": 0.69236706534,
+      "ci_high": 1.7678648284,
+      "p": 0.67256826,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M18",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Multi-Generation Upstream Prior-Recalled Ancestor (Adjusted Cox)",
+      "metric": "aHR",
+      "est": 1.598056732,
+      "ci_low": 0.79874742708,
+      "ci_high": 3.1972376151,
+      "p": 0.18520830897,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M19",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Fine-Gray Competing Risks: Upstream Ancestor -> High-Clinical-Risk",
+      "metric": "sHR",
+      "est": 1.6286143451,
+      "ci_low": 0.95703392313,
+      "ci_high": 2.7714636033,
+      "p": 0.072,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M20",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Fine-Gray Negative Control: Upstream Ancestor -> Admin/Labeling Only",
+      "metric": "sHR",
+      "est": 1.2125667022,
+      "ci_low": 0.29322798873,
+      "ci_high": 5.0142485155,
+      "p": 0.79,
+      "alignment": "Negative Control (Null)"
+    },
+    {
+      "id": "M21",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Andersen-Gill Recurrent Recalls: Upstream Ancestor (Clustered)",
+      "metric": "aHR",
+      "est": 1.3899972375,
+      "ci_low": 0.83423269189,
+      "ci_high": 2.3160112748,
+      "p": 0.20616596853,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M22",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Time-Varying Direct-Predicate Recall -> High-Clinical-Risk (Distinct Event)",
+      "metric": "aHR",
+      "est": 0.85483256728,
+      "ci_low": 0.54641759624,
+      "ci_high": 1.3373264754,
+      "p": 0.49212217228,
+      "alignment": "Attenuated / Reversed"
+    },
+    {
+      "id": "M23",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Linked-Lineage-Only Subgroup: Upstream Ancestor (Adjusted Cox)",
+      "metric": "aHR",
+      "est": 1.8421673418,
+      "ci_low": 0.86032201183,
+      "ci_high": 3.9445468887,
+      "p": 0.11579263963,
+      "alignment": "Directionally consistent (NS)"
+    },
+    {
+      "id": "M24",
+      "domain": "510(k) Predicate Survival",
+      "spec": "Lineage-Linkage Selection Bias Check (Has Summary Citation vs None)",
+      "metric": "aHR",
+      "est": 0.74708999057,
+      "ci_low": 0.38728460067,
+      "ci_high": 1.4411713067,
+      "p": 0.38442225912,
+      "alignment": "Negative Control (Null)"
+    }
+  ],
+  "matched_window_audit": {
+    "impl_cut_2023Q1": {
+      "windows": {
+        "pre": "2019Q3..2022Q4",
+        "post": "2023Q1..2026Q3"
+      },
+      "series": {
+        "STAPLERS_GDW_GAG": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 44440,
+            "harm": 8889,
+            "death": 261,
+            "injury": 8628,
+            "malfunction": 35539,
+            "mean_qtr_total": 3174.29,
+            "mean_qtr_harm": 634.93,
+            "mean_qtr_death": 18.64,
+            "mean_qtr_malf": 2538.5,
+            "pooled_harm_pct": 20.0,
+            "mean_qtr_harm_pct": 19.92
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 49956,
+            "harm": 5772,
+            "death": 228,
+            "injury": 5544,
+            "malfunction": 44157,
+            "mean_qtr_total": 3330.4,
+            "mean_qtr_harm": 384.8,
+            "mean_qtr_death": 15.2,
+            "mean_qtr_malf": 2943.8,
+            "pooled_harm_pct": 11.55,
+            "mean_qtr_harm_pct": 11.41
+          },
+          "fold_qtr_total": 1.049,
+          "fold_qtr_harm": 0.606,
+          "fold_qtr_malf": 1.16,
+          "pct_change_qtr_harm": -39.4,
+          "pct_change_qtr_malf": 16.0,
+          "delta_harm_share_pp": -8.45
+        },
+        "GDW_ONLY": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 44269,
+            "harm": 8838,
+            "death": 256,
+            "injury": 8582,
+            "malfunction": 35423,
+            "mean_qtr_total": 3162.07,
+            "mean_qtr_harm": 631.29,
+            "mean_qtr_death": 18.29,
+            "mean_qtr_malf": 2530.21,
+            "pooled_harm_pct": 19.96,
+            "mean_qtr_harm_pct": 19.88
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 46399,
+            "harm": 5329,
+            "death": 203,
+            "injury": 5126,
+            "malfunction": 41044,
+            "mean_qtr_total": 3093.27,
+            "mean_qtr_harm": 355.27,
+            "mean_qtr_death": 13.53,
+            "mean_qtr_malf": 2736.27,
+            "pooled_harm_pct": 11.49,
+            "mean_qtr_harm_pct": 11.32
+          },
+          "fold_qtr_total": 0.978,
+          "fold_qtr_harm": 0.563,
+          "fold_qtr_malf": 1.081,
+          "pct_change_qtr_harm": -43.7,
+          "pct_change_qtr_malf": 8.1,
+          "delta_harm_share_pp": -8.47
+        },
+        "GAG_ONLY": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 172,
+            "harm": 52,
+            "death": 5,
+            "injury": 47,
+            "malfunction": 116,
+            "mean_qtr_total": 12.29,
+            "mean_qtr_harm": 3.71,
+            "mean_qtr_death": 0.36,
+            "mean_qtr_malf": 8.29,
+            "pooled_harm_pct": 30.23,
+            "mean_qtr_harm_pct": 34.02
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 3557,
+            "harm": 443,
+            "death": 25,
+            "injury": 418,
+            "malfunction": 3113,
+            "mean_qtr_total": 237.13,
+            "mean_qtr_harm": 29.53,
+            "mean_qtr_death": 1.67,
+            "mean_qtr_malf": 207.53,
+            "pooled_harm_pct": 12.45,
+            "mean_qtr_harm_pct": 16.93
+          },
+          "fold_qtr_total": 19.295,
+          "fold_qtr_harm": 7.96,
+          "fold_qtr_malf": 25.034,
+          "pct_change_qtr_harm": 696.0,
+          "pct_change_qtr_malf": 2403.4,
+          "delta_harm_share_pp": -17.78
+        },
+        "CTRL_LFL_FZP": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 16646,
+            "harm": 938,
+            "death": 27,
+            "injury": 911,
+            "malfunction": 15703,
+            "mean_qtr_total": 1189.0,
+            "mean_qtr_harm": 67.0,
+            "mean_qtr_death": 1.93,
+            "mean_qtr_malf": 1121.64,
+            "pooled_harm_pct": 5.63,
+            "mean_qtr_harm_pct": 5.71
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 21807,
+            "harm": 740,
+            "death": 13,
+            "injury": 727,
+            "malfunction": 21060,
+            "mean_qtr_total": 1453.8,
+            "mean_qtr_harm": 49.33,
+            "mean_qtr_death": 0.87,
+            "mean_qtr_malf": 1404.0,
+            "pooled_harm_pct": 3.39,
+            "mean_qtr_harm_pct": 3.4
+          },
+          "fold_qtr_total": 1.223,
+          "fold_qtr_harm": 0.736,
+          "fold_qtr_malf": 1.252,
+          "pct_change_qtr_harm": -26.4,
+          "pct_change_qtr_malf": 25.2,
+          "delta_harm_share_pp": -2.24
+        }
+      },
+      "did_log_counts_hac": {
+        "STAPLERS_GDW_GAG_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.802,
+            "ci_low": 0.686,
+            "ci_high": 0.938,
+            "p": 0.007537392286994344
+          },
+          "malf_count_did_irr": {
+            "irr": 0.919,
+            "ci_low": 0.841,
+            "ci_high": 1.004,
+            "p": 0.06037145317809831
+          },
+          "harm_share_did_pp": {
+            "est": -6.19,
+            "ci_low": -8.01,
+            "ci_high": -4.37,
+            "p": 1.640184773901025e-07
+          }
+        },
+        "GDW_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.738,
+            "ci_low": 0.637,
+            "ci_high": 0.855,
+            "p": 0.00023028214176347032
+          },
+          "malf_count_did_irr": {
+            "irr": 0.853,
+            "ci_low": 0.752,
+            "ci_high": 0.966,
+            "p": 0.014583065814508403
+          },
+          "harm_share_did_pp": {
+            "est": -6.25,
+            "ci_low": -8.11,
+            "ci_high": -4.4,
+            "p": 1.9537380894802186e-07
+          }
+        },
+        "GAG_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 9.305,
+            "ci_low": 3.946,
+            "ci_high": 21.942,
+            "p": 1.238197221691763e-05
+          },
+          "malf_count_did_irr": {
+            "irr": 15.094,
+            "ci_low": 4.981,
+            "ci_high": 45.743,
+            "p": 2.8620367070183775e-05
+          },
+          "harm_share_did_pp": {
+            "est": -14.78,
+            "ci_low": -25.65,
+            "ci_high": -3.9,
+            "p": 0.009578872918031247
+          }
+        },
+        "STAPLERS_vs_LFL_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.632,
+            "ci_low": 0.474,
+            "ci_high": 0.842,
+            "p": 0.002864383315335708
+          },
+          "malf_count_did_irr": {
+            "irr": 0.867,
+            "ci_low": 0.747,
+            "ci_high": 1.007,
+            "p": 0.060404794909811425
+          },
+          "harm_share_did_pp": {
+            "est": -7.11,
+            "ci_low": -9.37,
+            "ci_high": -4.86,
+            "p": 6.223023755851162e-07
+          }
+        },
+        "STAPLERS_vs_FZP_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.083,
+            "ci_low": 0.95,
+            "ci_high": 1.236,
+            "p": 0.221408637692848
+          },
+          "malf_count_did_irr": {
+            "irr": 1.011,
+            "ci_low": 0.863,
+            "ci_high": 1.184,
+            "p": 0.8924187635092206
+          },
+          "harm_share_did_pp": {
+            "est": -4.49,
+            "ci_low": -5.71,
+            "ci_high": -3.27,
+            "p": 4.089767530257791e-08
+          }
+        },
+        "RECEIPT_CLOCK_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.893,
+            "ci_low": 0.712,
+            "ci_high": 1.119,
+            "p": 0.3109475303972416
+          },
+          "malf_count_did_irr": {
+            "irr": 0.919,
+            "ci_low": 0.852,
+            "ci_high": 0.991,
+            "p": 0.030335219006989385
+          },
+          "harm_share_did_pp": {
+            "est": -5.07,
+            "ci_low": -7.53,
+            "ci_high": -2.61,
+            "p": 0.00024467360845277286
+          }
+        }
+      }
+    },
+    "rule_cut_2021Q4": {
+      "windows": {
+        "pre": "2019Q3..2021Q3",
+        "post": "2021Q4..2026Q3"
+      },
+      "series": {
+        "STAPLERS_GDW_GAG": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 28532,
+            "harm": 5473,
+            "death": 161,
+            "injury": 5312,
+            "malfunction": 23053,
+            "mean_qtr_total": 3170.22,
+            "mean_qtr_harm": 608.11,
+            "mean_qtr_death": 17.89,
+            "mean_qtr_malf": 2561.44,
+            "pooled_harm_pct": 19.18,
+            "mean_qtr_harm_pct": 19.08
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 65864,
+            "harm": 9188,
+            "death": 328,
+            "injury": 8860,
+            "malfunction": 56643,
+            "mean_qtr_total": 3293.2,
+            "mean_qtr_harm": 459.4,
+            "mean_qtr_death": 16.4,
+            "mean_qtr_malf": 2832.15,
+            "pooled_harm_pct": 13.95,
+            "mean_qtr_harm_pct": 13.92
+          },
+          "fold_qtr_total": 1.039,
+          "fold_qtr_harm": 0.755,
+          "fold_qtr_malf": 1.106,
+          "pct_change_qtr_harm": -24.5,
+          "pct_change_qtr_malf": 10.6,
+          "delta_harm_share_pp": -5.23
+        },
+        "GDW_ONLY": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 28414,
+            "harm": 5440,
+            "death": 156,
+            "injury": 5284,
+            "malfunction": 22968,
+            "mean_qtr_total": 3157.11,
+            "mean_qtr_harm": 604.44,
+            "mean_qtr_death": 17.33,
+            "mean_qtr_malf": 2552.0,
+            "pooled_harm_pct": 19.15,
+            "mean_qtr_harm_pct": 19.04
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 62254,
+            "harm": 8727,
+            "death": 303,
+            "injury": 8424,
+            "malfunction": 53499,
+            "mean_qtr_total": 3112.7,
+            "mean_qtr_harm": 436.35,
+            "mean_qtr_death": 15.15,
+            "mean_qtr_malf": 2674.95,
+            "pooled_harm_pct": 14.02,
+            "mean_qtr_harm_pct": 13.84
+          },
+          "fold_qtr_total": 0.986,
+          "fold_qtr_harm": 0.722,
+          "fold_qtr_malf": 1.048,
+          "pct_change_qtr_harm": -27.8,
+          "pct_change_qtr_malf": 4.8,
+          "delta_harm_share_pp": -5.13
+        },
+        "GAG_ONLY": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 119,
+            "harm": 34,
+            "death": 5,
+            "injury": 29,
+            "malfunction": 85,
+            "mean_qtr_total": 13.22,
+            "mean_qtr_harm": 3.78,
+            "mean_qtr_death": 0.56,
+            "mean_qtr_malf": 9.44,
+            "pooled_harm_pct": 28.57,
+            "mean_qtr_harm_pct": 32.68
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 3610,
+            "harm": 461,
+            "death": 25,
+            "injury": 436,
+            "malfunction": 3144,
+            "mean_qtr_total": 180.5,
+            "mean_qtr_harm": 23.05,
+            "mean_qtr_death": 1.25,
+            "mean_qtr_malf": 157.2,
+            "pooled_harm_pct": 12.77,
+            "mean_qtr_harm_pct": 21.81
+          },
+          "fold_qtr_total": 13.654,
+          "fold_qtr_harm": 6.098,
+          "fold_qtr_malf": 16.653,
+          "pct_change_qtr_harm": 509.8,
+          "pct_change_qtr_malf": 1565.3,
+          "delta_harm_share_pp": -15.8
+        },
+        "CTRL_LFL_FZP": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 10524,
+            "harm": 609,
+            "death": 18,
+            "injury": 591,
+            "malfunction": 9911,
+            "mean_qtr_total": 1169.33,
+            "mean_qtr_harm": 67.67,
+            "mean_qtr_death": 2.0,
+            "mean_qtr_malf": 1101.22,
+            "pooled_harm_pct": 5.79,
+            "mean_qtr_harm_pct": 5.84
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 27929,
+            "harm": 1069,
+            "death": 22,
+            "injury": 1047,
+            "malfunction": 26852,
+            "mean_qtr_total": 1396.45,
+            "mean_qtr_harm": 53.45,
+            "mean_qtr_death": 1.1,
+            "mean_qtr_malf": 1342.6,
+            "pooled_harm_pct": 3.83,
+            "mean_qtr_harm_pct": 3.91
+          },
+          "fold_qtr_total": 1.194,
+          "fold_qtr_harm": 0.79,
+          "fold_qtr_malf": 1.219,
+          "pct_change_qtr_harm": -21.0,
+          "pct_change_qtr_malf": 21.9,
+          "delta_harm_share_pp": -1.96
+        }
+      },
+      "did_log_counts_hac": {
+        "STAPLERS_GDW_GAG_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.925,
+            "ci_low": 0.752,
+            "ci_high": 1.138,
+            "p": 0.44841171235259936
+          },
+          "malf_count_did_irr": {
+            "irr": 0.9,
+            "ci_low": 0.837,
+            "ci_high": 0.968,
+            "p": 0.0061437116212502
+          },
+          "harm_share_did_pp": {
+            "est": -3.23,
+            "ci_low": -6.66,
+            "ci_high": 0.19,
+            "p": 0.06323225385182521
+          }
+        },
+        "GDW_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.869,
+            "ci_low": 0.69,
+            "ci_high": 1.094,
+            "p": 0.2222233261435212
+          },
+          "malf_count_did_irr": {
+            "irr": 0.852,
+            "ci_low": 0.763,
+            "ci_high": 0.951,
+            "p": 0.005892498785739191
+          },
+          "harm_share_did_pp": {
+            "est": -3.28,
+            "ci_low": -6.74,
+            "ci_high": 0.18,
+            "p": 0.06201958918854445
+          }
+        },
+        "GAG_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 5.854,
+            "ci_low": 1.693,
+            "ci_high": 20.245,
+            "p": 0.0069478676738791755
+          },
+          "malf_count_did_irr": {
+            "irr": 6.091,
+            "ci_low": 1.13,
+            "ci_high": 32.842,
+            "p": 0.036532222409476275
+          },
+          "harm_share_did_pp": {
+            "est": -8.95,
+            "ci_low": -24.44,
+            "ci_high": 6.54,
+            "p": 0.24618789404667735
+          }
+        },
+        "STAPLERS_vs_LFL_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.791,
+            "ci_low": 0.522,
+            "ci_high": 1.198,
+            "p": 0.2565980183345226
+          },
+          "malf_count_did_irr": {
+            "irr": 0.805,
+            "ci_low": 0.723,
+            "ci_high": 0.896,
+            "p": 0.0002978659244275192
+          },
+          "harm_share_did_pp": {
+            "est": -3.55,
+            "ci_low": -7.55,
+            "ci_high": 0.45,
+            "p": 0.08000228631969461
+          }
+        },
+        "STAPLERS_vs_FZP_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.107,
+            "ci_low": 0.988,
+            "ci_high": 1.241,
+            "p": 0.07721308072148497
+          },
+          "malf_count_did_irr": {
+            "irr": 1.092,
+            "ci_low": 0.88,
+            "ci_high": 1.355,
+            "p": 0.4114535856032506
+          },
+          "harm_share_did_pp": {
+            "est": -3.06,
+            "ci_low": -5.61,
+            "ci_high": -0.51,
+            "p": 0.020496367604938094
+          }
+        },
+        "RECEIPT_CLOCK_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.109,
+            "ci_low": 0.866,
+            "ci_high": 1.421,
+            "p": 0.39841159997643594
+          },
+          "malf_count_did_irr": {
+            "irr": 0.909,
+            "ci_low": 0.851,
+            "ci_high": 0.971,
+            "p": 0.006414910587464418
+          },
+          "harm_share_did_pp": {
+            "est": -1.34,
+            "ci_low": -4.95,
+            "ci_high": 2.28,
+            "p": 0.4556609413329088
+          }
+        }
+      }
+    },
+    "narrative_matched_window_onco_vs_benign": {
+      "post_asr_all_2019Q3_2026Q3": {
+        "onco_harm": 305,
+        "onco_malf": 731,
+        "onco_n": 1036,
+        "onco_harm_pct": 29.44,
+        "benign_harm": 54,
+        "benign_malf": 42,
+        "benign_n": 96,
+        "benign_harm_pct": 56.25,
+        "fisher_or": 0.325,
+        "fisher_p": 2.49524329143836e-07
+      },
+      "post_asr_pre_2019Q3_2022Q4": {
+        "onco_harm": 172,
+        "onco_malf": 365,
+        "onco_n": 537,
+        "onco_harm_pct": 32.03,
+        "benign_harm": 39,
+        "benign_malf": 40,
+        "benign_n": 79,
+        "benign_harm_pct": 49.37,
+        "fisher_or": 0.483,
+        "fisher_p": 0.003343444633366943
+      },
+      "post_impl_2023Q1_2026Q3": {
+        "onco_harm": 133,
+        "onco_malf": 366,
+        "onco_n": 499,
+        "onco_harm_pct": 26.65,
+        "benign_harm": 15,
+        "benign_malf": 2,
+        "benign_n": 17,
+        "benign_harm_pct": 88.24,
+        "fisher_or": 0.048,
+        "fisher_p": 3.3080849366199703e-07
+      }
+    }
+  }
+}

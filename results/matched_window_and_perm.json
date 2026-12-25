@@ -1,0 +1,618 @@
+{
+  "permutation_two_sided": {
+    "ancestor": {
+      "obs_z": 2.216035746117059,
+      "null_mean_z": -0.03915225264298591,
+      "null_sd_z": 1.0371655199390786,
+      "p_perm_two_sided": 0.028971028971028972,
+      "n_perm": 1000
+    },
+    "direct": {
+      "obs_z": 0.717989201593489,
+      "null_mean_z": 0.029416405075159635,
+      "null_sd_z": 0.9783881349022132,
+      "p_perm_two_sided": 0.48151848151848153,
+      "n_perm": 1000
+    }
+  },
+  "matched_common_window": {
+    "impl_cut_2023Q1": {
+      "windows": {
+        "pre": "2019Q3..2022Q4",
+        "post": "2023Q1..2026Q3"
+      },
+      "series": {
+        "STAPLERS_GDW_GAG": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 44440,
+            "harm": 8889,
+            "death": 261,
+            "injury": 8628,
+            "malfunction": 35539,
+            "mean_qtr_total": 3174.29,
+            "mean_qtr_harm": 634.93,
+            "mean_qtr_death": 18.64,
+            "mean_qtr_malf": 2538.5,
+            "pooled_harm_pct": 20.0,
+            "mean_qtr_harm_pct": 19.92
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 49956,
+            "harm": 5772,
+            "death": 228,
+            "injury": 5544,
+            "malfunction": 44157,
+            "mean_qtr_total": 3330.4,
+            "mean_qtr_harm": 384.8,
+            "mean_qtr_death": 15.2,
+            "mean_qtr_malf": 2943.8,
+            "pooled_harm_pct": 11.55,
+            "mean_qtr_harm_pct": 11.41
+          },
+          "fold_qtr_total": 1.049,
+          "fold_qtr_harm": 0.606,
+          "fold_qtr_malf": 1.16,
+          "pct_change_qtr_harm": -39.4,
+          "pct_change_qtr_malf": 16.0,
+          "delta_harm_share_pp": -8.45
+        },
+        "GDW_ONLY": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 44269,
+            "harm": 8838,
+            "death": 256,
+            "injury": 8582,
+            "malfunction": 35423,
+            "mean_qtr_total": 3162.07,
+            "mean_qtr_harm": 631.29,
+            "mean_qtr_death": 18.29,
+            "mean_qtr_malf": 2530.21,
+            "pooled_harm_pct": 19.96,
+            "mean_qtr_harm_pct": 19.88
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 46399,
+            "harm": 5329,
+            "death": 203,
+            "injury": 5126,
+            "malfunction": 41044,
+            "mean_qtr_total": 3093.27,
+            "mean_qtr_harm": 355.27,
+            "mean_qtr_death": 13.53,
+            "mean_qtr_malf": 2736.27,
+            "pooled_harm_pct": 11.49,
+            "mean_qtr_harm_pct": 11.32
+          },
+          "fold_qtr_total": 0.978,
+          "fold_qtr_harm": 0.563,
+          "fold_qtr_malf": 1.081,
+          "pct_change_qtr_harm": -43.7,
+          "pct_change_qtr_malf": 8.1,
+          "delta_harm_share_pp": -8.47
+        },
+        "GAG_ONLY": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 172,
+            "harm": 52,
+            "death": 5,
+            "injury": 47,
+            "malfunction": 116,
+            "mean_qtr_total": 12.29,
+            "mean_qtr_harm": 3.71,
+            "mean_qtr_death": 0.36,
+            "mean_qtr_malf": 8.29,
+            "pooled_harm_pct": 30.23,
+            "mean_qtr_harm_pct": 34.02
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 3557,
+            "harm": 443,
+            "death": 25,
+            "injury": 418,
+            "malfunction": 3113,
+            "mean_qtr_total": 237.13,
+            "mean_qtr_harm": 29.53,
+            "mean_qtr_death": 1.67,
+            "mean_qtr_malf": 207.53,
+            "pooled_harm_pct": 12.45,
+            "mean_qtr_harm_pct": 16.93
+          },
+          "fold_qtr_total": 19.295,
+          "fold_qtr_harm": 7.96,
+          "fold_qtr_malf": 25.034,
+          "pct_change_qtr_harm": 696.0,
+          "pct_change_qtr_malf": 2403.4,
+          "delta_harm_share_pp": -17.78
+        },
+        "CTRL_LFL_FZP": {
+          "pre": {
+            "n_qtr": 14,
+            "total": 16646,
+            "harm": 938,
+            "death": 27,
+            "injury": 911,
+            "malfunction": 15703,
+            "mean_qtr_total": 1189.0,
+            "mean_qtr_harm": 67.0,
+            "mean_qtr_death": 1.93,
+            "mean_qtr_malf": 1121.64,
+            "pooled_harm_pct": 5.63,
+            "mean_qtr_harm_pct": 5.71
+          },
+          "post": {
+            "n_qtr": 15,
+            "total": 21807,
+            "harm": 740,
+            "death": 13,
+            "injury": 727,
+            "malfunction": 21060,
+            "mean_qtr_total": 1453.8,
+            "mean_qtr_harm": 49.33,
+            "mean_qtr_death": 0.87,
+            "mean_qtr_malf": 1404.0,
+            "pooled_harm_pct": 3.39,
+            "mean_qtr_harm_pct": 3.4
+          },
+          "fold_qtr_total": 1.223,
+          "fold_qtr_harm": 0.736,
+          "fold_qtr_malf": 1.252,
+          "pct_change_qtr_harm": -26.4,
+          "pct_change_qtr_malf": 25.2,
+          "delta_harm_share_pp": -2.24
+        }
+      },
+      "did_log_counts_hac": {
+        "STAPLERS_GDW_GAG_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.802,
+            "ci_low": 0.686,
+            "ci_high": 0.938,
+            "p": 0.007537392286994344
+          },
+          "malf_count_did_irr": {
+            "irr": 0.919,
+            "ci_low": 0.841,
+            "ci_high": 1.004,
+            "p": 0.06037145317809831
+          },
+          "harm_share_did_pp": {
+            "est": -6.19,
+            "ci_low": -8.01,
+            "ci_high": -4.37,
+            "p": 1.640184773901025e-07
+          }
+        },
+        "GDW_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.738,
+            "ci_low": 0.637,
+            "ci_high": 0.855,
+            "p": 0.00023028214176347032
+          },
+          "malf_count_did_irr": {
+            "irr": 0.853,
+            "ci_low": 0.752,
+            "ci_high": 0.966,
+            "p": 0.014583065814508403
+          },
+          "harm_share_did_pp": {
+            "est": -6.25,
+            "ci_low": -8.11,
+            "ci_high": -4.4,
+            "p": 1.9537380894802186e-07
+          }
+        },
+        "GAG_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 9.305,
+            "ci_low": 3.946,
+            "ci_high": 21.942,
+            "p": 1.238197221691763e-05
+          },
+          "malf_count_did_irr": {
+            "irr": 15.094,
+            "ci_low": 4.981,
+            "ci_high": 45.743,
+            "p": 2.8620367070183775e-05
+          },
+          "harm_share_did_pp": {
+            "est": -14.78,
+            "ci_low": -25.65,
+            "ci_high": -3.9,
+            "p": 0.009578872918031247
+          }
+        },
+        "STAPLERS_vs_LFL_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.632,
+            "ci_low": 0.474,
+            "ci_high": 0.842,
+            "p": 0.002864383315335708
+          },
+          "malf_count_did_irr": {
+            "irr": 0.867,
+            "ci_low": 0.747,
+            "ci_high": 1.007,
+            "p": 0.060404794909811425
+          },
+          "harm_share_did_pp": {
+            "est": -7.11,
+            "ci_low": -9.37,
+            "ci_high": -4.86,
+            "p": 6.223023755851162e-07
+          }
+        },
+        "STAPLERS_vs_FZP_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.083,
+            "ci_low": 0.95,
+            "ci_high": 1.236,
+            "p": 0.221408637692848
+          },
+          "malf_count_did_irr": {
+            "irr": 1.011,
+            "ci_low": 0.863,
+            "ci_high": 1.184,
+            "p": 0.8924187635092206
+          },
+          "harm_share_did_pp": {
+            "est": -4.49,
+            "ci_low": -5.71,
+            "ci_high": -3.27,
+            "p": 4.089767530257791e-08
+          }
+        },
+        "RECEIPT_CLOCK_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.893,
+            "ci_low": 0.712,
+            "ci_high": 1.119,
+            "p": 0.3109475303972416
+          },
+          "malf_count_did_irr": {
+            "irr": 0.919,
+            "ci_low": 0.852,
+            "ci_high": 0.991,
+            "p": 0.030335219006989385
+          },
+          "harm_share_did_pp": {
+            "est": -5.07,
+            "ci_low": -7.53,
+            "ci_high": -2.61,
+            "p": 0.00024467360845277286
+          }
+        }
+      }
+    },
+    "rule_cut_2021Q4": {
+      "windows": {
+        "pre": "2019Q3..2021Q3",
+        "post": "2021Q4..2026Q3"
+      },
+      "series": {
+        "STAPLERS_GDW_GAG": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 28532,
+            "harm": 5473,
+            "death": 161,
+            "injury": 5312,
+            "malfunction": 23053,
+            "mean_qtr_total": 3170.22,
+            "mean_qtr_harm": 608.11,
+            "mean_qtr_death": 17.89,
+            "mean_qtr_malf": 2561.44,
+            "pooled_harm_pct": 19.18,
+            "mean_qtr_harm_pct": 19.08
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 65864,
+            "harm": 9188,
+            "death": 328,
+            "injury": 8860,
+            "malfunction": 56643,
+            "mean_qtr_total": 3293.2,
+            "mean_qtr_harm": 459.4,
+            "mean_qtr_death": 16.4,
+            "mean_qtr_malf": 2832.15,
+            "pooled_harm_pct": 13.95,
+            "mean_qtr_harm_pct": 13.92
+          },
+          "fold_qtr_total": 1.039,
+          "fold_qtr_harm": 0.755,
+          "fold_qtr_malf": 1.106,
+          "pct_change_qtr_harm": -24.5,
+          "pct_change_qtr_malf": 10.6,
+          "delta_harm_share_pp": -5.23
+        },
+        "GDW_ONLY": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 28414,
+            "harm": 5440,
+            "death": 156,
+            "injury": 5284,
+            "malfunction": 22968,
+            "mean_qtr_total": 3157.11,
+            "mean_qtr_harm": 604.44,
+            "mean_qtr_death": 17.33,
+            "mean_qtr_malf": 2552.0,
+            "pooled_harm_pct": 19.15,
+            "mean_qtr_harm_pct": 19.04
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 62254,
+            "harm": 8727,
+            "death": 303,
+            "injury": 8424,
+            "malfunction": 53499,
+            "mean_qtr_total": 3112.7,
+            "mean_qtr_harm": 436.35,
+            "mean_qtr_death": 15.15,
+            "mean_qtr_malf": 2674.95,
+            "pooled_harm_pct": 14.02,
+            "mean_qtr_harm_pct": 13.84
+          },
+          "fold_qtr_total": 0.986,
+          "fold_qtr_harm": 0.722,
+          "fold_qtr_malf": 1.048,
+          "pct_change_qtr_harm": -27.8,
+          "pct_change_qtr_malf": 4.8,
+          "delta_harm_share_pp": -5.13
+        },
+        "GAG_ONLY": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 119,
+            "harm": 34,
+            "death": 5,
+            "injury": 29,
+            "malfunction": 85,
+            "mean_qtr_total": 13.22,
+            "mean_qtr_harm": 3.78,
+            "mean_qtr_death": 0.56,
+            "mean_qtr_malf": 9.44,
+            "pooled_harm_pct": 28.57,
+            "mean_qtr_harm_pct": 32.68
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 3610,
+            "harm": 461,
+            "death": 25,
+            "injury": 436,
+            "malfunction": 3144,
+            "mean_qtr_total": 180.5,
+            "mean_qtr_harm": 23.05,
+            "mean_qtr_death": 1.25,
+            "mean_qtr_malf": 157.2,
+            "pooled_harm_pct": 12.77,
+            "mean_qtr_harm_pct": 21.81
+          },
+          "fold_qtr_total": 13.654,
+          "fold_qtr_harm": 6.098,
+          "fold_qtr_malf": 16.653,
+          "pct_change_qtr_harm": 509.8,
+          "pct_change_qtr_malf": 1565.3,
+          "delta_harm_share_pp": -15.8
+        },
+        "CTRL_LFL_FZP": {
+          "pre": {
+            "n_qtr": 9,
+            "total": 10524,
+            "harm": 609,
+            "death": 18,
+            "injury": 591,
+            "malfunction": 9911,
+            "mean_qtr_total": 1169.33,
+            "mean_qtr_harm": 67.67,
+            "mean_qtr_death": 2.0,
+            "mean_qtr_malf": 1101.22,
+            "pooled_harm_pct": 5.79,
+            "mean_qtr_harm_pct": 5.84
+          },
+          "post": {
+            "n_qtr": 20,
+            "total": 27929,
+            "harm": 1069,
+            "death": 22,
+            "injury": 1047,
+            "malfunction": 26852,
+            "mean_qtr_total": 1396.45,
+            "mean_qtr_harm": 53.45,
+            "mean_qtr_death": 1.1,
+            "mean_qtr_malf": 1342.6,
+            "pooled_harm_pct": 3.83,
+            "mean_qtr_harm_pct": 3.91
+          },
+          "fold_qtr_total": 1.194,
+          "fold_qtr_harm": 0.79,
+          "fold_qtr_malf": 1.219,
+          "pct_change_qtr_harm": -21.0,
+          "pct_change_qtr_malf": 21.9,
+          "delta_harm_share_pp": -1.96
+        }
+      },
+      "did_log_counts_hac": {
+        "STAPLERS_GDW_GAG_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.925,
+            "ci_low": 0.752,
+            "ci_high": 1.138,
+            "p": 0.44841171235259936
+          },
+          "malf_count_did_irr": {
+            "irr": 0.9,
+            "ci_low": 0.837,
+            "ci_high": 0.968,
+            "p": 0.0061437116212502
+          },
+          "harm_share_did_pp": {
+            "est": -3.23,
+            "ci_low": -6.66,
+            "ci_high": 0.19,
+            "p": 0.06323225385182521
+          }
+        },
+        "GDW_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.869,
+            "ci_low": 0.69,
+            "ci_high": 1.094,
+            "p": 0.2222233261435212
+          },
+          "malf_count_did_irr": {
+            "irr": 0.852,
+            "ci_low": 0.763,
+            "ci_high": 0.951,
+            "p": 0.005892498785739191
+          },
+          "harm_share_did_pp": {
+            "est": -3.28,
+            "ci_low": -6.74,
+            "ci_high": 0.18,
+            "p": 0.06201958918854445
+          }
+        },
+        "GAG_ONLY_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 5.854,
+            "ci_low": 1.693,
+            "ci_high": 20.245,
+            "p": 0.0069478676738791755
+          },
+          "malf_count_did_irr": {
+            "irr": 6.091,
+            "ci_low": 1.13,
+            "ci_high": 32.842,
+            "p": 0.036532222409476275
+          },
+          "harm_share_did_pp": {
+            "est": -8.95,
+            "ci_low": -24.44,
+            "ci_high": 6.54,
+            "p": 0.24618789404667735
+          }
+        },
+        "STAPLERS_vs_LFL_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 0.791,
+            "ci_low": 0.522,
+            "ci_high": 1.198,
+            "p": 0.2565980183345226
+          },
+          "malf_count_did_irr": {
+            "irr": 0.805,
+            "ci_low": 0.723,
+            "ci_high": 0.896,
+            "p": 0.0002978659244275192
+          },
+          "harm_share_did_pp": {
+            "est": -3.55,
+            "ci_low": -7.55,
+            "ci_high": 0.45,
+            "p": 0.08000228631969461
+          }
+        },
+        "STAPLERS_vs_FZP_ONLY": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.107,
+            "ci_low": 0.988,
+            "ci_high": 1.241,
+            "p": 0.07721308072148497
+          },
+          "malf_count_did_irr": {
+            "irr": 1.092,
+            "ci_low": 0.88,
+            "ci_high": 1.355,
+            "p": 0.4114535856032506
+          },
+          "harm_share_did_pp": {
+            "est": -3.06,
+            "ci_low": -5.61,
+            "ci_high": -0.51,
+            "p": 0.020496367604938094
+          }
+        },
+        "RECEIPT_CLOCK_vs_CTRL": {
+          "n_paired_quarters": 29,
+          "harm_count_did_irr": {
+            "irr": 1.109,
+            "ci_low": 0.866,
+            "ci_high": 1.421,
+            "p": 0.39841159997643594
+          },
+          "malf_count_did_irr": {
+            "irr": 0.909,
+            "ci_low": 0.851,
+            "ci_high": 0.971,
+            "p": 0.006414910587464418
+          },
+          "harm_share_did_pp": {
+            "est": -1.34,
+            "ci_low": -4.95,
+            "ci_high": 2.28,
+            "p": 0.4556609413329088
+          }
+        }
+      }
+    },
+    "narrative_matched_window_onco_vs_benign": {
+      "post_asr_all_2019Q3_2026Q3": {
+        "onco_harm": 305,
+        "onco_malf": 731,
+        "onco_n": 1036,
+        "onco_harm_pct": 29.44,
+        "benign_harm": 54,
+        "benign_malf": 42,
+        "benign_n": 96,
+        "benign_harm_pct": 56.25,
+        "fisher_or": 0.325,
+        "fisher_p": 2.49524329143836e-07
+      },
+      "post_asr_pre_2019Q3_2022Q4": {
+        "onco_harm": 172,
+        "onco_malf": 365,
+        "onco_n": 537,
+        "onco_harm_pct": 32.03,
+        "benign_harm": 39,
+        "benign_malf": 40,
+        "benign_n": 79,
+        "benign_harm_pct": 49.37,
+        "fisher_or": 0.483,
+        "fisher_p": 0.003343444633366943
+      },
+      "post_impl_2023Q1_2026Q3": {
+        "onco_harm": 133,
+        "onco_malf": 366,
+        "onco_n": 499,
+        "onco_harm_pct": 26.65,
+        "benign_harm": 15,
+        "benign_malf": 2,
+        "benign_n": 17,
+        "benign_harm_pct": 88.24,
+        "fisher_or": 0.048,
+        "fisher_p": 3.3080849366199703e-07
+      }
+    }
+  }
+}
