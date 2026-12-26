@@ -133,7 +133,7 @@ def run_matched_common_window_audit():
             }
 
         # Contemporaneously paired 29-quarter calendar differences (Y_treat,q - Y_ctrl,q)
-        # with finite-sample lag-4 Newey-West HAC and t-distribution inference (fixes GPT-6.3 P0-02!)
+        # with finite-sample lag-4 Newey-West HAC and t-distribution inference (fixes independent peer audit P0-02!)
         for label, treat_sub, ctrl_sub in [
             ("STAPLERS_GDW_GAG_vs_CTRL", series_map["STAPLERS_GDW_GAG"], series_map["CTRL_LFL_FZP"]),
             ("GDW_ONLY_vs_CTRL", series_map["GDW_ONLY"], series_map["CTRL_LFL_FZP"]),

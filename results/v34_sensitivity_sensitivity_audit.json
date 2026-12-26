@@ -1,0 +1,593 @@
+{
+  "maude_extraction_utc": "2026-12-14T12:33:23Z",
+  "doe_eligibility_total": {
+    "post2003_rec": 314665,
+    "valid_post2003_doe": 291785,
+    "excluded_n": 22880,
+    "elig_pct": 92.73
+  },
+  "doe_eligibility_per_code": [
+    {
+      "code": "GDW",
+      "post2003_rec": 173121,
+      "valid_post2003_doe": 163756,
+      "excluded_n": 9365,
+      "elig_pct": 94.59,
+      "harm_rec_pct": 19.28,
+      "harm_doe_pct": 18.55
+    },
+    {
+      "code": "GAG",
+      "post2003_rec": 11490,
+      "valid_post2003_doe": 10247,
+      "excluded_n": 1243,
+      "elig_pct": 89.18,
+      "harm_rec_pct": 38.7,
+      "harm_doe_pct": 38.48
+    },
+    {
+      "code": "LFL",
+      "post2003_rec": 65290,
+      "valid_post2003_doe": 59895,
+      "excluded_n": 5395,
+      "elig_pct": 91.74,
+      "harm_rec_pct": 4.66,
+      "harm_doe_pct": 4.3
+    },
+    {
+      "code": "NLQ",
+      "post2003_rec": 1170,
+      "valid_post2003_doe": 1113,
+      "excluded_n": 57,
+      "elig_pct": 95.13,
+      "harm_rec_pct": 12.48,
+      "harm_doe_pct": 12.31
+    },
+    {
+      "code": "NUJ",
+      "post2003_rec": 945,
+      "valid_post2003_doe": 879,
+      "excluded_n": 66,
+      "elig_pct": 93.02,
+      "harm_rec_pct": 14.07,
+      "harm_doe_pct": 14.68
+    },
+    {
+      "code": "KNS",
+      "post2003_rec": 16573,
+      "valid_post2003_doe": 14306,
+      "excluded_n": 2267,
+      "elig_pct": 86.32,
+      "harm_rec_pct": 21.5,
+      "harm_doe_pct": 20.97
+    },
+    {
+      "code": "FZP",
+      "post2003_rec": 42723,
+      "valid_post2003_doe": 38470,
+      "excluded_n": 4253,
+      "elig_pct": 90.05,
+      "harm_rec_pct": 8.09,
+      "harm_doe_pct": 7.6
+    },
+    {
+      "code": "OCW",
+      "post2003_rec": 3353,
+      "valid_post2003_doe": 3119,
+      "excluded_n": 234,
+      "elig_pct": 93.02,
+      "harm_rec_pct": 27.56,
+      "harm_doe_pct": 28.21
+    }
+  ],
+  "matched_window_doe_to_rec_coverage": {
+    "staplers_GDW_GAG": {
+      "2012Q1_2026Q3": {
+        "doe_total": 150659,
+        "doe_harm": 25487,
+        "doe_harm_pct": 16.92,
+        "rec_total": 157489,
+        "rec_harm": 27940,
+        "rec_harm_pct": 17.74,
+        "doe_to_rec_ratio_pct": 95.7
+      },
+      "2019Q3_2022Q4": {
+        "doe_total": 44440,
+        "doe_harm": 8889,
+        "doe_harm_pct": 20.0,
+        "rec_total": 47102,
+        "rec_harm": 9773,
+        "rec_harm_pct": 20.75,
+        "doe_to_rec_ratio_pct": 94.3
+      },
+      "2023Q1_2026Q3": {
+        "doe_total": 49956,
+        "doe_harm": 5772,
+        "doe_harm_pct": 11.55,
+        "rec_total": 52003,
+        "rec_harm": 6458,
+        "rec_harm_pct": 12.42,
+        "doe_to_rec_ratio_pct": 96.1
+      }
+    },
+    "comparators_LFL_FZP": {
+      "2012Q1_2026Q3": {
+        "doe_total": 75278,
+        "doe_harm": 3689,
+        "doe_harm_pct": 4.9,
+        "rec_total": 80313,
+        "rec_harm": 4486,
+        "rec_harm_pct": 5.59,
+        "doe_to_rec_ratio_pct": 93.7
+      },
+      "2019Q3_2022Q4": {
+        "doe_total": 16646,
+        "doe_harm": 938,
+        "doe_harm_pct": 5.63,
+        "rec_total": 17811,
+        "rec_harm": 1337,
+        "rec_harm_pct": 7.51,
+        "doe_to_rec_ratio_pct": 93.5
+      },
+      "2023Q1_2026Q3": {
+        "doe_total": 21807,
+        "doe_harm": 740,
+        "doe_harm_pct": 3.39,
+        "rec_total": 22742,
+        "rec_harm": 937,
+        "rec_harm_pct": 4.12,
+        "doe_to_rec_ratio_pct": 95.9
+      }
+    }
+  },
+  "late_quarter_truncation_sensitivity_2023Q1": {
+    "full_2019Q3_2026Q3": {
+      "n_quarters": 29,
+      "df": 27,
+      "share_did_pp": -6.19,
+      "share_ci_low": -8.01,
+      "share_ci_high": -4.37,
+      "share_p": 1.640184773901025e-07,
+      "harm_irr": 0.802,
+      "harm_irr_ci_low": 0.686,
+      "harm_irr_ci_high": 0.938,
+      "harm_irr_p": 0.007537392286994344
+    },
+    "excl_2026Q3": {
+      "n_quarters": 28,
+      "df": 26,
+      "share_did_pp": -6.26,
+      "share_ci_low": -8.08,
+      "share_ci_high": -4.44,
+      "share_p": 1.701290868739664e-07,
+      "harm_irr": 0.786,
+      "harm_irr_ci_low": 0.679,
+      "harm_irr_ci_high": 0.91,
+      "harm_irr_p": 0.0022597882562686487
+    },
+    "excl_2026Q2_2026Q3": {
+      "n_quarters": 27,
+      "df": 25,
+      "share_did_pp": -6.28,
+      "share_ci_low": -8.14,
+      "share_ci_high": -4.42,
+      "share_p": 2.8066709787169557e-07,
+      "harm_irr": 0.778,
+      "harm_irr_ci_low": 0.673,
+      "harm_irr_ci_high": 0.898,
+      "harm_irr_p": 0.0014237951536681713
+    }
+  },
+  "annual_staplers_doe": {
+    "2012": {
+      "harm": 1137,
+      "death": 50,
+      "injury": 1087,
+      "malfunction": 2173,
+      "other": 39,
+      "total": 3349,
+      "harm_pct": 33.95
+    },
+    "2013": {
+      "harm": 1003,
+      "death": 25,
+      "injury": 978,
+      "malfunction": 2731,
+      "other": 32,
+      "total": 3766,
+      "harm_pct": 26.63
+    },
+    "2014": {
+      "harm": 1170,
+      "death": 50,
+      "injury": 1120,
+      "malfunction": 3586,
+      "other": 43,
+      "total": 4799,
+      "harm_pct": 24.38
+    },
+    "2015": {
+      "harm": 1038,
+      "death": 43,
+      "injury": 995,
+      "malfunction": 3718,
+      "other": 26,
+      "total": 4782,
+      "harm_pct": 21.71
+    },
+    "2016": {
+      "harm": 1196,
+      "death": 39,
+      "injury": 1157,
+      "malfunction": 3829,
+      "other": 85,
+      "total": 5110,
+      "harm_pct": 23.41
+    },
+    "2017": {
+      "harm": 1616,
+      "death": 56,
+      "injury": 1560,
+      "malfunction": 10395,
+      "other": 2,
+      "total": 12013,
+      "harm_pct": 13.45
+    },
+    "2018": {
+      "harm": 1985,
+      "death": 70,
+      "injury": 1915,
+      "malfunction": 12067,
+      "other": 1,
+      "total": 14053,
+      "harm_pct": 14.13
+    },
+    "2019": {
+      "harm": 3079,
+      "death": 75,
+      "injury": 3004,
+      "malfunction": 12260,
+      "other": 5,
+      "total": 15344,
+      "harm_pct": 20.07
+    },
+    "2020": {
+      "harm": 2189,
+      "death": 62,
+      "injury": 2127,
+      "malfunction": 9752,
+      "other": 2,
+      "total": 11943,
+      "harm_pct": 18.33
+    },
+    "2021": {
+      "harm": 2469,
+      "death": 86,
+      "injury": 2383,
+      "malfunction": 10032,
+      "other": 3,
+      "total": 12504,
+      "harm_pct": 19.75
+    },
+    "2022": {
+      "harm": 2833,
+      "death": 90,
+      "injury": 2743,
+      "malfunction": 10202,
+      "other": 5,
+      "total": 13040,
+      "harm_pct": 21.73
+    },
+    "2023": {
+      "harm": 1833,
+      "death": 72,
+      "injury": 1761,
+      "malfunction": 12853,
+      "other": 2,
+      "total": 14688,
+      "harm_pct": 12.48
+    },
+    "2024": {
+      "harm": 1368,
+      "death": 67,
+      "injury": 1301,
+      "malfunction": 12229,
+      "other": 2,
+      "total": 13599,
+      "harm_pct": 10.06
+    },
+    "2025": {
+      "harm": 1436,
+      "death": 57,
+      "injury": 1379,
+      "malfunction": 11006,
+      "other": 0,
+      "total": 12442,
+      "harm_pct": 11.54
+    },
+    "2026": {
+      "harm": 1135,
+      "death": 32,
+      "injury": 1103,
+      "malfunction": 8069,
+      "other": 23,
+      "total": 9227,
+      "harm_pct": 12.3
+    }
+  },
+  "energy_510k_clearances_by_code": {
+    "LFL": {
+      "clearances": 94,
+      "recalled": 13,
+      "pct": 13.8
+    },
+    "NLQ": {
+      "clearances": 26,
+      "recalled": 4,
+      "pct": 15.4
+    },
+    "KNS": {
+      "clearances": 85,
+      "recalled": 17,
+      "pct": 20.0
+    },
+    "NUJ": {
+      "clearances": 35,
+      "recalled": 7,
+      "pct": 20.0
+    }
+  },
+  "audit_300_extended": {
+    "sampling_frame_primary_coded_narratives": 9552,
+    "date_received_min": "20140102",
+    "date_received_max": "20261008",
+    "engine_b_fallback_triggered_all_300": 0,
+    "engine_b_fallback_triggered_malf_192": 0,
+    "consensus_all_192": {
+      "k": 8,
+      "n": 192,
+      "pct": 4.17,
+      "ci_low_pct": 1.82,
+      "ci_high_pct": 8.04
+    },
+    "single_case_excl_lit_190": {
+      "k": 6,
+      "n": 190,
+      "pct": 3.16,
+      "ci_low_pct": 1.17,
+      "ci_high_pct": 6.75
+    },
+    "single_case_orig_denom_192": {
+      "k": 6,
+      "n": 192,
+      "pct": 3.12,
+      "ci_low_pct": 1.16,
+      "ci_high_pct": 6.68
+    }
+  },
+  "trinational_sensitivity": {
+    "n_pairs": 18,
+    "n_unique_fda_events": 16,
+    "n_direct_posting": 12,
+    "n_enforcement_proxy": 6,
+    "proxy_pair_numbers": [
+      2,
+      3,
+      13,
+      14,
+      15,
+      16
+    ],
+    "proxy_fda_events": [
+      "84032",
+      "86214",
+      "86886",
+      "87618",
+      "90362"
+    ],
+    "repeated_fda_events": {
+      "90362": [
+        -36,
+        -50
+      ],
+      "96750": [
+        -18,
+        -14
+      ]
+    },
+    "direct_posting_only_n12": {
+      "n": 12,
+      "earlier_n": 12,
+      "median": -34.0,
+      "iqr": [
+        -50.8,
+        -17.0
+      ],
+      "wilcoxon_p": 0.00048828125
+    },
+    "event_level_mean_n16": {
+      "n": 16,
+      "earlier_n": 16,
+      "median": -33.0,
+      "iqr": [
+        -47.2,
+        -25.8
+      ],
+      "wilcoxon_p": 0.0004339135941093194
+    },
+    "event_level_earliest_n16": {
+      "n": 16,
+      "earlier_n": 16,
+      "median": -33.0,
+      "iqr": [
+        -48.5,
+        -25.8
+      ],
+      "wilcoxon_p": 0.0004339135941093194
+    },
+    "pair_flags": [
+      {
+        "pair_no": 1,
+        "agency": "Health_Canada",
+        "fda_event_id": "80423",
+        "fda_code": "GDW",
+        "fda_post_date": "2018-07-19",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -69
+      },
+      {
+        "pair_no": 2,
+        "agency": "Health_Canada",
+        "fda_event_id": "84032",
+        "fda_code": "FZP",
+        "fda_post_date": "2019-11-27",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -26
+      },
+      {
+        "pair_no": 3,
+        "agency": "Health_Canada",
+        "fda_event_id": "90362",
+        "fda_code": "GAG",
+        "fda_post_date": "2022-07-13",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -36
+      },
+      {
+        "pair_no": 4,
+        "agency": "Health_Canada",
+        "fda_event_id": "93071",
+        "fda_code": "LFL",
+        "fda_post_date": "2023-10-12",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -13
+      },
+      {
+        "pair_no": 5,
+        "agency": "Health_Canada",
+        "fda_event_id": "93735",
+        "fda_code": "GDW",
+        "fda_post_date": "2024-01-26",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -30
+      },
+      {
+        "pair_no": 6,
+        "agency": "Health_Canada",
+        "fda_event_id": "96750",
+        "fda_code": "GDW",
+        "fda_post_date": "2025-05-20",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -18
+      },
+      {
+        "pair_no": 7,
+        "agency": "Health_Canada",
+        "fda_event_id": "97694",
+        "fda_code": "NLQ",
+        "fda_post_date": "2025-11-12",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -47
+      },
+      {
+        "pair_no": 8,
+        "agency": "Health_Canada",
+        "fda_event_id": "98188",
+        "fda_code": "LFL",
+        "fda_post_date": "2026-02-17",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -48
+      },
+      {
+        "pair_no": 9,
+        "agency": "UK_MHRA",
+        "fda_event_id": "72285",
+        "fda_code": "LFL",
+        "fda_post_date": "2015-11-16",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -38
+      },
+      {
+        "pair_no": 10,
+        "agency": "UK_MHRA",
+        "fda_event_id": "72749",
+        "fda_code": "GDW",
+        "fda_post_date": "2016-02-18",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -59
+      },
+      {
+        "pair_no": 11,
+        "agency": "UK_MHRA",
+        "fda_event_id": "73181",
+        "fda_code": "FZP",
+        "fda_post_date": "2016-02-25",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -2
+      },
+      {
+        "pair_no": 12,
+        "agency": "UK_MHRA",
+        "fda_event_id": "73737",
+        "fda_code": "FZP",
+        "fda_post_date": "2016-05-06",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -25
+      },
+      {
+        "pair_no": 13,
+        "agency": "UK_MHRA",
+        "fda_event_id": "86214",
+        "fda_code": "GDW",
+        "fda_post_date": "2020-10-07",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -36
+      },
+      {
+        "pair_no": 14,
+        "agency": "UK_MHRA",
+        "fda_event_id": "86886",
+        "fda_code": "GDW",
+        "fda_post_date": "2021-01-06",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -30
+      },
+      {
+        "pair_no": 15,
+        "agency": "UK_MHRA",
+        "fda_event_id": "87618",
+        "fda_code": "GDW",
+        "fda_post_date": "2021-04-21",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -30
+      },
+      {
+        "pair_no": 16,
+        "agency": "UK_MHRA",
+        "fda_event_id": "90362",
+        "fda_code": "GAG",
+        "fda_post_date": "2022-07-13",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -50
+      },
+      {
+        "pair_no": 17,
+        "agency": "UK_MHRA",
+        "fda_event_id": "95950",
+        "fda_code": "LFL",
+        "fda_post_date": "2025-01-21",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -120
+      },
+      {
+        "pair_no": 18,
+        "agency": "UK_MHRA",
+        "fda_event_id": "96750",
+        "fda_code": "GDW",
+        "fda_post_date": "2025-05-20",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -14
+      }
+    ]
+  }
+}
