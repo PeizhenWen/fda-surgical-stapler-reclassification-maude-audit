@@ -1,4 +1,4 @@
-# Post-Market Reporting After FDA Surgical Stapler Reclassification, Reprocessed Energy-Device Safety Signals, and Tri-National Recall Timing (2003–2026)
+# Injury and Death in FDA Reports on Surgical Staplers and Reprocessed Energy Devices
 
 Reproducible Python (3.10) and R (4.5.3) data-acquisition scripts, dual-clock difference-in-differences (with quasibinomial overdispersion correction, paired-difference pre-trends, clean-baseline event-study, Kitagawa decomposition, and 2024 VMSR sensitivity checks), flag-purified and structured IMDRF energy-device contrasts, decoupled 300-case narrative reliability audit, same-manufacturer/entity model-line tri-national recall synchronization, supplementary time-anchored 510(k) survival models, figure-generation code, and aggregate regulatory summary outputs.
 
