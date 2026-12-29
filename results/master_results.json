@@ -1,6 +1,6 @@
 {
-  "article": "fda-surgical-stapler-reclassification-maude-audit",
-  "generated_at_utc": "2026-12-14T12:49:21Z",
+  "article": "Post-Market Reporting After FDA Surgical Stapler Reclassification, Reprocessed Energy-Device Safety Signals, and Tri-National Recall Timing (2003-2026)",
+  "generated_at_utc": "2026-12-28T23:34:59Z",
   "disjointness_proof": {
     "codes_8": [
       "GDW",
@@ -40,8 +40,8 @@
     "fda_c1_unique_events": 6,
     "fda_c1_records": 26,
     "fda_enf_records": 418,
-    "uk_mhra_strict_entries": 45,
-    "health_canada_strict_entries": 36
+    "uk_mhra_strict_entries": 34,
+    "health_canada_strict_entries": 29
   },
   "census_per_code": [
     {
@@ -323,16 +323,6 @@
   },
   "federal_register_rules": [
     {
-      "document_number": "2021-21912",
-      "citation": "86 FR 55862",
-      "publication_date": "2021-10-07",
-      "effective_on": null,
-      "type": "Notice",
-      "title": "Agency Information Collection Activities; Comment Request; Miner's Claim for Benefits Under the Black Lung Benefit's Act (CM-911) and Employment History (CM-911A) Division of Coal Mine Workers' Compensation",
-      "abstract": "Currently, the Office of Workers' Compensation Programs is soliciting comments concerning the proposed collection: Miner's Claim for Benefits under the Black Lung Benefit's Act (CM-911) and Employment History (CM-911A). A copy of the proposed information collection request can be obtained by contacting the office listed below in the addresses section of this Notice. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed.",
-      "html_url": "https://www.federalregister.gov/documents/2021/10/07/2021-21912/agency-information-collection-activities-comment-request-miners-claim-for-benefits-under-the-black"
-    },
-    {
       "document_number": "2019-08260",
       "citation": "84 FR 17116",
       "publication_date": "2019-04-24",
@@ -391,16 +381,6 @@
       "title": "General and Plastic Surgery Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting",
       "abstract": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the General and Plastic Surgery Devices Panel of the Medical Devices Advisory Committee. The general function of the committee is to provide advice and recommendations to the Agency on FDA's regulatory issues. The meeting will be open to the public.",
       "html_url": "https://www.federalregister.gov/documents/2019/04/24/2019-08261/general-and-plastic-surgery-devices-panel-of-the-medical-devices-advisory-committee-notice-of"
-    },
-    {
-      "document_number": "2016-04578",
-      "citation": null,
-      "publication_date": "2016-03-03",
-      "effective_on": null,
-      "type": "Proposed Rule",
-      "title": "General and Plastic Surgery Devices; Reclassification of Blood Lancets",
-      "abstract": "The Food and Drug Administration (FDA or the Agency) is proposing to reclassify the following three types of blood lancets used to puncture skin to obtain a drop of blood for diagnostic purposes from class I (general controls) exempt from premarket notification into class II (special controls) and subject to premarket review: Single use only blood lancets with an integral sharps injury prevention feature, single use only blood lancets without an integral sharps injury prevention feature, and multiple use blood lancets for single patient use only. FDA is identifying proposed special controls for these types of blood lancets that we believe are necessary to provide a reasonable assurance of safety and effectiveness. FDA is also proposing to reclassify multiple use blood lancets for multiple patient use from class I (general controls) exempt from premarket notification into class III (premarket approval). FDA is proposing the reclassification of these four types of blood lancets on its own initiative based on new information.",
-      "html_url": "https://www.federalregister.gov/documents/2016/03/03/2016-04578/general-and-plastic-surgery-devices-reclassification-of-blood-lancets"
     }
   ],
   "did_natural_experiment": {
@@ -500,7 +480,13 @@
           "ci_low": 0.8475757608901802,
           "ci_high": 1.0354802628866173,
           "se": 0.05108173253754497,
-          "p": 0.20144000054128097
+          "p": 0.20144000054128097,
+          "qb_dispersion": 27.761470385684156,
+          "qb_se": 0.26914533155612025,
+          "qb_ci_low": 0.5496179774164679,
+          "qb_ci_high": 1.5968327233915405,
+          "qb_p": 0.8088732811471236,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -0.012549388031283248,
@@ -508,7 +494,13 @@
           "ci_low": 0.9100129097697226,
           "ci_high": 1.0716480711905156,
           "se": 0.04170770662267941,
-          "p": 0.7634991771115667
+          "p": 0.7634991771115667,
+          "qb_dispersion": 27.761470385684156,
+          "qb_se": 0.21975438125861863,
+          "qb_ci_low": 0.6389273494220419,
+          "qb_ci_high": 1.5263293712428283,
+          "qb_p": 0.9545621713006657,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -0.5685782164290911,
@@ -516,6 +508,15 @@
           "ci_low": -0.8885837034659705,
           "ci_high": -0.2485727293922117,
           "p": 0.0007663722680781067
+        },
+        "pretrend_paired_hac": {
+          "est": -0.5685782164290887,
+          "se": 0.13572730814379688,
+          "ci_low": -0.846603003767486,
+          "ci_high": -0.2905534290906914,
+          "p": 0.00025257212322507896,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.7717190205390994,
@@ -641,7 +642,13 @@
           "ci_low": 0.5805925265082962,
           "ci_high": 0.689934064812909,
           "se": 0.04401705492095067,
-          "p": 2.691614617338804e-25
+          "p": 2.691614617338804e-25,
+          "qb_dispersion": 39.28771769760076,
+          "qb_se": 0.2758985269897557,
+          "qb_ci_low": 0.3663778002057452,
+          "qb_ci_high": 1.0933265104733931,
+          "qb_p": 0.10012098092696695,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -0.14268280773877046,
@@ -649,7 +656,13 @@
           "ci_low": 0.8037692760133724,
           "ci_high": 0.9352675935235321,
           "se": 0.038653170092259846,
-          "p": 0.00022305721433794537
+          "p": 0.00022305721433794537,
+          "qb_dispersion": 39.28771769760076,
+          "qb_se": 0.2422777423680631,
+          "qb_ci_low": 0.5364804819929782,
+          "qb_ci_high": 1.401242695228226,
+          "qb_p": 0.5570992163606108,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -0.6743109802106877,
@@ -657,6 +670,15 @@
           "ci_low": -0.9869330212596144,
           "ci_high": -0.3616889391617611,
           "p": 6.425134542937874e-05
+        },
+        "pretrend_paired_hac": {
+          "est": -0.6743109802106853,
+          "se": 0.13504676907027077,
+          "ci_low": -0.9509417464506009,
+          "ci_high": -0.3976802139707695,
+          "p": 2.8256502837820232e-05,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.827763049953432,
@@ -782,7 +804,13 @@
           "ci_low": 0.7817314346663865,
           "ci_high": 0.9740036406190312,
           "se": 0.05609790658405835,
-          "p": 0.015117976927340817
+          "p": 0.015117976927340817,
+          "qb_dispersion": 29.532266108456042,
+          "qb_se": 0.30485620671471675,
+          "qb_ci_low": 0.4767164389223872,
+          "qb_ci_high": 1.5971953160930572,
+          "qb_p": 0.6557540317087863,
+          "df_resid": 104
         },
         "binom_post": {
           "log_or": 0.015261914260303822,
@@ -790,7 +818,13 @@
           "ci_low": 0.934502281086812,
           "ci_high": 1.1032551527105046,
           "se": 0.042348533356852645,
-          "p": 0.7185568046172177
+          "p": 0.7185568046172177,
+          "qb_dispersion": 29.532266108456042,
+          "qb_se": 0.23013716598776812,
+          "qb_ci_low": 0.643322759357616,
+          "qb_ci_high": 1.6026083980896861,
+          "qb_p": 0.9472530858138136,
+          "df_resid": 104
         },
         "pretrend_interaction": {
           "est": -0.6882228470572717,
@@ -798,6 +832,15 @@
           "ci_low": -0.9336326476909536,
           "ci_high": -0.44281304642358976,
           "p": 7.413954559857479e-07
+        },
+        "pretrend_paired_hac": {
+          "est": -0.6882228470572721,
+          "se": 0.09787318486037255,
+          "ci_low": -0.8894040597915036,
+          "ci_high": -0.4870416343230406,
+          "p": 1.8179774592698664e-07,
+          "n_paired_qtr": 28,
+          "df_resid": 26
         },
         "log_malf_trans": {
           "est": 0.8424879801990414,
@@ -923,7 +966,13 @@
           "ci_low": 0.8156313664350463,
           "ci_high": 1.066872477518237,
           "se": 0.0685010798748957,
-          "p": 0.3100914211153508
+          "p": 0.3100914211153508,
+          "qb_dispersion": 27.519958170589735,
+          "qb_se": 0.3593530230001968,
+          "qb_ci_low": 0.4576994112235787,
+          "qb_ci_high": 1.901192431783743,
+          "qb_p": 0.8469269019248051,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -0.015014151727882369,
@@ -931,7 +980,13 @@
           "ci_low": 0.8855473618327302,
           "ci_high": 1.0958398260784152,
           "se": 0.05435468647172504,
-          "p": 0.782374854611859
+          "p": 0.782374854611859,
+          "qb_dispersion": 27.519958170589735,
+          "qb_se": 0.28514179533395323,
+          "qb_ci_low": 0.5599061669928459,
+          "qb_ci_high": 1.7331798150874411,
+          "qb_p": 0.9581005665068054,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -0.6661408230738204,
@@ -939,6 +994,15 @@
           "ci_low": -1.0190292515026464,
           "ci_high": -0.31325239464499427,
           "p": 0.0003807936858333898
+        },
+        "pretrend_paired_hac": {
+          "est": -0.666140823073818,
+          "se": 0.16039801559076797,
+          "ci_low": -0.9947012637397319,
+          "ci_high": -0.33758038240790395,
+          "p": 0.00027840489941910164,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.6938906818557407,
@@ -1064,7 +1128,13 @@
           "ci_low": 0.793696457016828,
           "ci_high": 1.0503215893114228,
           "se": 0.07146698458894127,
-          "p": 0.20301096347941494
+          "p": 0.20301096347941494,
+          "qb_dispersion": 27.186853374264306,
+          "qb_se": 0.372636104157622,
+          "qb_ci_low": 0.43635045137037226,
+          "qb_ci_high": 1.9104747607036927,
+          "qb_p": 0.8075617728047997,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -0.10770022174028854,
@@ -1072,7 +1142,13 @@
           "ci_low": 0.7973438944110358,
           "ci_high": 1.0111302490992922,
           "se": 0.06059642113692138,
-          "p": 0.07551291695567137
+          "p": 0.07551291695567137,
+          "qb_dispersion": 27.186853374264306,
+          "qb_se": 0.31595588408036784,
+          "qb_ci_low": 0.4801165917058877,
+          "qb_ci_high": 1.679214058629134,
+          "qb_p": 0.7338392338837368,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -0.44897755838484443,
@@ -1080,6 +1156,15 @@
           "ci_low": -0.743369489459079,
           "ci_high": -0.15458562731060987,
           "p": 0.0034415987616743535
+        },
+        "pretrend_paired_hac": {
+          "est": -0.4489775583848423,
+          "se": 0.11332658184864458,
+          "ci_low": -0.6811165379988492,
+          "ci_high": -0.21683857877083548,
+          "p": 0.0004654814454735922,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.8877888911596472,
@@ -1205,7 +1290,13 @@
           "ci_low": 0.4091659475438332,
           "ci_high": 0.5472626930813886,
           "se": 0.07418574412413724,
-          "p": 6.377441375738395e-24
+          "p": 6.377441375738395e-24,
+          "qb_dispersion": 27.004350449115698,
+          "qb_se": 0.38551148860658907,
+          "qb_ci_low": 0.22045272529207255,
+          "qb_ci_high": 1.0157336820099112,
+          "qb_p": 0.05478617272996274,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -1.254752296419247,
@@ -1213,7 +1304,13 @@
           "ci_low": 0.2542210543962301,
           "ci_high": 0.31983389525359673,
           "se": 0.0585708169036199,
-          "p": 8.18720062560711e-102
+          "p": 8.18720062560711e-102,
+          "qb_dispersion": 27.004350449115698,
+          "qb_se": 0.30436741020801983,
+          "qb_ci_low": 0.1560127874342636,
+          "qb_ci_high": 0.5211656776357663,
+          "qb_p": 7.217044802666082e-05,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -1.2397958565218405,
@@ -1221,6 +1318,15 @@
           "ci_low": -1.5843068808373721,
           "ci_high": -0.8952848322063088,
           "p": 1.561776902176257e-09
+        },
+        "pretrend_paired_hac": {
+          "est": -1.2397958565218383,
+          "se": 0.08873872426464334,
+          "ci_low": -1.4215688930593326,
+          "ci_high": -1.058022819984344,
+          "p": 3.8027929655877375e-14,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.315625269203733,
@@ -1346,7 +1452,13 @@
           "ci_low": 0.8644425566771403,
           "ci_high": 1.0562751084443283,
           "se": 0.05112731981014494,
-          "p": 0.3739117530362974
+          "p": 0.3739117530362974,
+          "qb_dispersion": 27.090965396639735,
+          "qb_se": 0.266112495461027,
+          "qb_ci_low": 0.5639844074707756,
+          "qb_ci_high": 1.618997162337955,
+          "qb_p": 0.864663084057994,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": 0.015287459236973028,
@@ -1354,7 +1466,13 @@
           "ci_low": 0.9354772559418109,
           "ci_high": 1.102161624009741,
           "se": 0.04182954336492989,
-          "p": 0.714760310959139
+          "p": 0.714760310959139,
+          "qb_dispersion": 27.090965396639735,
+          "qb_se": 0.21771851546632406,
+          "qb_ci_low": 0.659618348626165,
+          "qb_ci_high": 1.5630964993324383,
+          "qb_p": 0.9441464630687157,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": -0.5541555938934442,
@@ -1362,6 +1480,15 @@
           "ci_low": -0.8794554740976748,
           "ci_high": -0.2288557136892136,
           "p": 0.0012018083347027492
+        },
+        "pretrend_paired_hac": {
+          "est": -0.5541555938934422,
+          "se": 0.1366867455708454,
+          "ci_low": -0.8341456997095114,
+          "ci_high": -0.274165488077373,
+          "p": 0.00036330777811257323,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": 0.7853023877697831,
@@ -1487,7 +1614,13 @@
           "ci_low": 0.3520710110430338,
           "ci_high": 0.8321686988203185,
           "se": 0.2194393602303333,
-          "p": 0.005154364121770806
+          "p": 0.005154364121770806,
+          "qb_dispersion": 5.3909572365903555,
+          "qb_se": 0.5095038521050831,
+          "qb_ci_low": 0.1972392512300208,
+          "qb_ci_high": 1.4854166872209356,
+          "qb_p": 0.23084205199740598,
+          "df_resid": 112
         },
         "binom_post": {
           "log_or": -1.18504390218306,
@@ -1495,7 +1628,13 @@
           "ci_low": 0.25466802665101373,
           "ci_high": 0.36703672562152145,
           "se": 0.09324006941951705,
-          "p": 5.230188331338283e-37
+          "p": 5.230188331338283e-37,
+          "qb_dispersion": 5.3909572365903555,
+          "qb_se": 0.2164888490830665,
+          "qb_ci_low": 0.1990918892154332,
+          "qb_ci_high": 0.46949435755937685,
+          "qb_p": 2.723704803949187e-07,
+          "df_resid": 112
         },
         "pretrend_interaction": {
           "est": 0.16705322497360997,
@@ -1503,6 +1642,15 @@
           "ci_low": -0.38896238300922326,
           "ci_high": 0.7230688329564432,
           "p": 0.5496913178536267
+        },
+        "pretrend_paired_hac": {
+          "est": 0.16705322497361358,
+          "se": 0.2776038840672353,
+          "ci_low": -0.4015925537398101,
+          "ci_high": 0.7356990036870372,
+          "p": 0.5521702304737615,
+          "n_paired_qtr": 30,
+          "df_resid": 28
         },
         "log_malf_trans": {
           "est": -0.5033887612063587,
@@ -1594,7 +1742,13 @@
           "ci_low": 0.9456710496705042,
           "ci_high": 1.1750038581199762,
           "se": 0.055390798244809344,
-          "p": 0.34134034074912056
+          "p": 0.34134034074912056,
+          "qb_dispersion": 26.05568531289369,
+          "qb_se": 0.2827410549434807,
+          "qb_ci_low": 0.5980049673627351,
+          "qb_ci_high": 1.8581235817748707,
+          "qb_p": 0.852822599780855,
+          "df_resid": 54
         },
         "pretrend_interaction": {
           "est": -0.24987471808231254,
@@ -1602,6 +1756,15 @@
           "ci_low": -0.6257341484626485,
           "ci_high": 0.12598471229802344,
           "p": 0.17582061704090762
+        },
+        "pretrend_paired_hac": {
+          "est": -0.24987471808231454,
+          "se": 0.21732753582848954,
+          "ci_low": -0.7637726798412606,
+          "ci_high": 0.26402324367663155,
+          "p": 0.28800388672075433,
+          "n_paired_qtr": 9,
+          "df_resid": 7
         },
         "log_harm_post": {
           "est": -0.07570083357082247,
@@ -1672,7 +1835,13 @@
           "ci_low": 0.8807212749207114,
           "ci_high": 1.0848684182567616,
           "se": 0.05318183234031072,
-          "p": 0.6684339994069454
+          "p": 0.6684339994069454,
+          "qb_dispersion": 16.06266674631359,
+          "qb_se": 0.21314351379451651,
+          "qb_ci_low": 0.6375613945162067,
+          "qb_ci_high": 1.4986269630916662,
+          "qb_p": 0.9152917335358773,
+          "df_resid": 54
         },
         "pretrend_interaction": {
           "est": 0.11344668390417173,
@@ -1680,6 +1849,15 @@
           "ci_low": -0.19255626802209252,
           "ci_high": 0.419449635830436,
           "p": 0.4483632537146539
+        },
+        "pretrend_paired_hac": {
+          "est": 0.11344668390417295,
+          "se": 0.18628807761944843,
+          "ci_low": -0.30162901949758025,
+          "ci_high": 0.5285223873059262,
+          "p": 0.5561153132588562,
+          "n_paired_qtr": 12,
+          "df_resid": 10
         },
         "log_harm_post": {
           "est": -0.1412767514708028,
@@ -1750,7 +1928,13 @@
           "ci_low": 0.7997430124524815,
           "ci_high": 0.9864516488220945,
           "se": 0.0535264973937259,
-          "p": 0.026770695872343854
+          "p": 0.026770695872343854,
+          "qb_dispersion": 7.863851859524654,
+          "qb_se": 0.1501020028686262,
+          "qb_ci_low": 0.6573824598957241,
+          "qb_ci_high": 1.2000743271927852,
+          "qb_p": 0.43309007734736094,
+          "df_resid": 54
         },
         "pretrend_interaction": {
           "est": 0.19374829208380526,
@@ -1758,6 +1942,15 @@
           "ci_low": -0.04082193531408995,
           "ci_high": 0.42831851948170047,
           "p": 0.10115999916937213
+        },
+        "pretrend_paired_hac": {
+          "est": 0.1937482920838008,
+          "se": 0.14205157342616734,
+          "ci_low": -0.11575549857100764,
+          "ci_high": 0.5032520827386092,
+          "p": 0.19762666048802863,
+          "n_paired_qtr": 14,
+          "df_resid": 12
         },
         "log_harm_post": {
           "est": -0.21811932677368995,
@@ -1792,7 +1985,12 @@
           "ci_low": 0.8475757669,
           "ci_high": 1.0354802555,
           "se": 0.051081728922,
-          "p": 0.20143996864
+          "p": 0.20143996864,
+          "qb_dispersion": 27.7614762449,
+          "qb_se": 0.26914534091,
+          "qb_ci_low": 0.54961796723,
+          "qb_ci_high": 1.596832753,
+          "qb_p": 0.80887328766
         },
         "binom_post": {
           "log_or": -0.012549388031,
@@ -1800,12 +1998,22 @@
           "ci_low": 0.91001292061,
           "ci_high": 1.0716480584,
           "se": 0.041707700544,
-          "p": 0.76349914367
+          "p": 0.76349914367,
+          "qb_dispersion": 27.7614762449,
+          "qb_se": 0.21975437242,
+          "qb_ci_low": 0.63892736061,
+          "qb_ci_high": 1.5263293445,
+          "qb_p": 0.95456216948
         },
         "pretrend_interaction": {
           "est": -0.56857821643,
           "se": 0.15974390098,
           "p": 0.00076637226808
+        },
+        "pretrend_paired_hac": {
+          "est": -0.56857821643,
+          "se": 0.13572730814,
+          "p": 0.00025257212323
         },
         "log_malf_trans": {
           "est": 0.77171902054,
@@ -1851,7 +2059,12 @@
           "ci_low": 0.58059258248,
           "ci_high": 0.68993399829,
           "se": 0.044017005729,
-          "p": 2.6912868128e-25
+          "p": 2.6912868128e-25,
+          "qb_dispersion": 39.2877422366,
+          "qb_se": 0.27589830482,
+          "qb_ci_low": 0.36637796148,
+          "qb_ci_high": 1.0933260292,
+          "qb_p": 0.10012071082
         },
         "binom_post": {
           "log_or": -0.14268280774,
@@ -1859,12 +2072,22 @@
           "ci_low": 0.80376931518,
           "ci_high": 0.93526754795,
           "se": 0.038653145232,
-          "p": 0.00022305513191
+          "p": 0.00022305513191,
+          "qb_dispersion": 39.2877422366,
+          "qb_se": 0.24227766221,
+          "qb_ci_low": 0.53648056719,
+          "qb_ci_high": 1.4012424727,
+          "qb_p": 0.5570990861
         },
         "pretrend_interaction": {
           "est": -0.67431098021,
           "se": 0.15605815023,
           "p": 6.4251345429e-05
+        },
+        "pretrend_paired_hac": {
+          "est": -0.67431098021,
+          "se": 0.13504676907,
+          "p": 2.8256502838e-05
         },
         "log_malf_trans": {
           "est": 0.82776304995,
@@ -1910,7 +2133,12 @@
           "ci_low": 0.78173144001,
           "ci_high": 0.97400363397,
           "se": 0.056097903099,
-          "p": 0.015117970633
+          "p": 0.015117970633,
+          "qb_dispersion": 29.5322734102,
+          "qb_se": 0.30485622546,
+          "qb_ci_low": 0.47671642119,
+          "qb_ci_high": 1.5971953755,
+          "qb_p": 0.65575405149
         },
         "binom_post": {
           "log_or": 0.01526191426,
@@ -1918,12 +2146,22 @@
           "ci_low": 0.93450229289,
           "ci_high": 1.1032551388,
           "se": 0.042348526911,
-          "p": 0.7185567636
+          "p": 0.7185567636,
+          "qb_dispersion": 29.5322734102,
+          "qb_se": 0.23013715941,
+          "qb_ci_low": 0.64332276774,
+          "qb_ci_high": 1.6026083772,
+          "qb_p": 0.94725308431
         },
         "pretrend_interaction": {
           "est": -0.68822284706,
           "se": 0.12229845333,
           "p": 7.4139545599e-07
+        },
+        "pretrend_paired_hac": {
+          "est": -0.68822284706,
+          "se": 0.09787318486,
+          "p": 1.8179774593e-07
         },
         "log_malf_trans": {
           "est": 0.8424879802,
@@ -1969,7 +2207,12 @@
           "ci_low": 0.81563162474,
           "ci_high": 1.0668721401,
           "se": 0.068500918404,
-          "p": 0.31009028209
+          "p": 0.31009028209,
+          "qb_dispersion": 27.520013465,
+          "qb_se": 0.35935253695,
+          "qb_ci_low": 0.4576998521,
+          "qb_ci_high": 1.9011906013,
+          "qb_p": 0.84692669793
         },
         "binom_post": {
           "log_or": -0.015014151513,
@@ -1977,12 +2220,22 @@
           "ci_low": 0.88554764271,
           "ci_high": 1.095839479,
           "se": 0.054354524753,
-          "p": 0.78237422646
+          "p": 0.78237422646,
+          "qb_dispersion": 27.520013465,
+          "qb_se": 0.28514123343,
+          "qb_ci_low": 0.55990679048,
+          "qb_ci_high": 1.7331778859,
+          "qb_p": 0.95810048461
         },
         "pretrend_interaction": {
           "est": -0.66614082307,
           "se": 0.17615877369,
           "p": 0.00038079368583
+        },
+        "pretrend_paired_hac": {
+          "est": -0.66614082307,
+          "se": 0.16039801559,
+          "p": 0.00027840489942
         },
         "log_malf_trans": {
           "est": 0.69389068186,
@@ -2028,7 +2281,12 @@
           "ci_low": 0.79369649575,
           "ci_high": 1.0503215381,
           "se": 0.071466959694,
-          "p": 0.20301080614
+          "p": 0.20301080614,
+          "qb_dispersion": 27.1868860915,
+          "qb_se": 0.37263619857,
+          "qb_ci_low": 0.43635036974,
+          "qb_ci_high": 1.9104751181,
+          "qb_p": 0.8075618206
         },
         "binom_post": {
           "log_or": -0.10770022195,
@@ -2036,12 +2294,22 @@
           "ci_low": 0.7973445317,
           "ci_high": 1.0111294405,
           "se": 0.060596013241,
-          "p": 0.075510949146
+          "p": 0.075510949146,
+          "qb_dispersion": 27.1868860915,
+          "qb_se": 0.31595394738,
+          "qb_ci_low": 0.48011843396,
+          "qb_ci_high": 1.6792076146,
+          "qb_p": 0.73383766463
         },
         "pretrend_interaction": {
           "est": -0.44897755838,
           "se": 0.14695784101,
           "p": 0.0034415987617
+        },
+        "pretrend_paired_hac": {
+          "est": -0.44897755838,
+          "se": 0.11332658185,
+          "p": 0.00046548144547
         },
         "log_malf_trans": {
           "est": 0.88778889116,
@@ -2087,7 +2355,12 @@
           "ci_low": 0.40916598927,
           "ci_high": 0.54726263728,
           "se": 0.074185692095,
-          "p": 6.3769820192e-24
+          "p": 6.3769820192e-24,
+          "qb_dispersion": 27.0043582983,
+          "qb_se": 0.38551127426,
+          "qb_ci_low": 0.22045281892,
+          "qb_ci_high": 1.0157332507,
+          "qb_p": 0.054786040199
         },
         "binom_post": {
           "log_or": -1.2547522964,
@@ -2095,12 +2368,22 @@
           "ci_low": 0.25422108735,
           "ci_high": 0.3198338538,
           "se": 0.058570750773,
-          "p": 8.1829501599e-102
+          "p": 8.1829501599e-102,
+          "qb_dispersion": 27.0043582983,
+          "qb_se": 0.30436711079,
+          "qb_ci_low": 0.15601287999,
+          "qb_ci_high": 0.52116536846,
+          "qb_p": 7.2169345304e-05
         },
         "pretrend_interaction": {
           "est": -1.2397958565,
           "se": 0.17197684785,
           "p": 1.5617769022e-09
+        },
+        "pretrend_paired_hac": {
+          "est": -1.2397958565,
+          "se": 0.088738724265,
+          "p": 3.8027929656e-14
         },
         "log_malf_trans": {
           "est": 0.3156252692,
@@ -2146,7 +2429,12 @@
           "ci_low": 0.8644425628,
           "ci_high": 1.056275101,
           "se": 0.051127316195,
-          "p": 0.37391171926
+          "p": 0.37391171926,
+          "qb_dispersion": 27.0909717368,
+          "qb_se": 0.26611250779,
+          "qb_ci_low": 0.56398439369,
+          "qb_ci_high": 1.6189972019,
+          "qb_p": 0.86466309027
         },
         "binom_post": {
           "log_or": 0.015287459237,
@@ -2154,12 +2442,22 @@
           "ci_low": 0.93547726724,
           "ci_high": 1.1021616107,
           "se": 0.041829537201,
-          "p": 0.71476027076
+          "p": 0.71476027076,
+          "qb_dispersion": 27.0909717368,
+          "qb_se": 0.21771850886,
+          "qb_ci_low": 0.65961835726,
+          "qb_ci_high": 1.5630964789,
+          "qb_p": 0.94414646138
         },
         "pretrend_interaction": {
           "est": -0.55415559389,
           "se": 0.1623868151,
           "p": 0.0012018083347
+        },
+        "pretrend_paired_hac": {
+          "est": -0.55415559389,
+          "se": 0.13668674557,
+          "p": 0.00036330777811
         },
         "log_malf_trans": {
           "est": 0.78530238777,
@@ -2205,7 +2503,12 @@
           "ci_low": 0.35207111899,
           "ci_high": 0.83216844369,
           "se": 0.21943920381,
-          "p": 0.0051543323099
+          "p": 0.0051543323099,
+          "qb_dispersion": 5.3909598849,
+          "qb_se": 0.50950361406,
+          "qb_ci_low": 0.19723934426,
+          "qb_ci_high": 1.4854159867,
+          "qb_p": 0.23084183551
         },
         "binom_post": {
           "log_or": -1.1850439022,
@@ -2213,12 +2516,22 @@
           "ci_low": 0.25466802811,
           "ci_high": 0.36703672352,
           "se": 0.093240066503,
-          "p": 5.2301617476e-37
+          "p": 5.2301617476e-37,
+          "qb_dispersion": 5.3909598849,
+          "qb_se": 0.21648889549,
+          "qb_ci_low": 0.19909187091,
+          "qb_ci_high": 0.46949440073,
+          "qb_p": 2.7237190327e-07
         },
         "pretrend_interaction": {
           "est": 0.16705322497,
           "se": 0.27755806017,
           "p": 0.54969131785
+        },
+        "pretrend_paired_hac": {
+          "est": 0.16705322497,
+          "se": 0.27760388407,
+          "p": 0.55217023047
         },
         "log_malf_trans": {
           "est": -0.50338876121,
@@ -2254,12 +2567,22 @@
           "ci_low": 0.94567105266,
           "ci_high": 1.1750038544,
           "se": 0.05539079663,
-          "p": 0.34134032668
+          "p": 0.34134032668,
+          "qb_dispersion": 26.0556920492,
+          "qb_se": 0.28274108325,
+          "qb_ci_low": 0.59800493342,
+          "qb_ci_high": 1.8581236872,
+          "qb_p": 0.85282261434
         },
         "pretrend_interaction": {
           "est": -0.24987471808,
           "se": 0.17524326895,
           "p": 0.17582061704
+        },
+        "pretrend_paired_hac": {
+          "est": -0.24987471808,
+          "se": 0.21732753583,
+          "p": 0.28800388672
         },
         "log_harm_post": {
           "est": -0.075700833571,
@@ -2280,12 +2603,22 @@
           "ci_low": 0.88072125116,
           "ci_high": 1.0848684475,
           "se": 0.053181846104,
-          "p": 0.66843408011
+          "p": 0.66843408011,
+          "qb_dispersion": 16.0626677511,
+          "qb_se": 0.21314357562,
+          "qb_ci_low": 0.63756131548,
+          "qb_ci_high": 1.4986271489,
+          "qb_p": 0.91529175802
         },
         "pretrend_interaction": {
           "est": 0.1134466839,
           "se": 0.14669621959,
           "p": 0.44836325371
+        },
+        "pretrend_paired_hac": {
+          "est": 0.1134466839,
+          "se": 0.18628807762,
+          "p": 0.55611531326
         },
         "log_harm_post": {
           "est": -0.14127675147,
@@ -2306,12 +2639,22 @@
           "ci_low": 0.79974297168,
           "ci_high": 0.98645169912,
           "se": 0.053526523405,
-          "p": 0.026770769777
+          "p": 0.026770769777,
+          "qb_dispersion": 7.8638520126,
+          "qb_se": 0.15010207727,
+          "qb_ci_low": 0.65738236184,
+          "qb_ci_high": 1.2000745062,
+          "qb_p": 0.43309030407
         },
         "pretrend_interaction": {
           "est": 0.19374829208,
           "se": 0.11365395168,
           "p": 0.10115999917
+        },
+        "pretrend_paired_hac": {
+          "est": 0.19374829208,
+          "se": 0.14205157343,
+          "p": 0.19762666049
         },
         "log_harm_post": {
           "est": -0.21811932677,
@@ -3281,12 +3624,12 @@
     },
     "mech_agreement": {
       "n": 300,
-      "po": 0.62,
-      "pe": 0.2880888888888889,
-      "kappa": 0.46622549631664373,
-      "ci_low": 0.3890716972187138,
-      "ci_high": 0.5433792954145736,
-      "ac1": 0.540227567188784
+      "po": 0.5,
+      "pe": 0.25727777777777777,
+      "kappa": 0.3268008078390306,
+      "ci_low": 0.25062114781580525,
+      "ci_high": 0.40298046786225594,
+      "ac1": 0.41443229210719795
     },
     "malf_to_harm_consensus_n": 8,
     "malf_to_harm_consensus_pct": 4.166666666666667,
@@ -3383,8 +3726,8 @@
         "date_received": "20220830",
         "brand_name": "OVERSTITCHSX¿ ENDOSCOPIC SUTURE SYSTEM",
         "clean_patient_problems": "Hemorrhage/Blood Loss/Bleeding; Pain",
-        "mechanism_A": "Other_Mechanical_Use",
-        "mechanism_B": "Clip_Failure_Migration",
+        "mechanism_A": "Endoscopic_Suturing_Approximation",
+        "mechanism_B": "Other_Mechanical_Use",
         "excerpt": "THE EVENT WAS FROM AN LITERATURE REVIEW AND THE PATIENT HAD PAIN AND BLEEDING. REPAIRED THE BLEEDING WITH OVERSTITCHSX . NO FUTURE COMPLICATIONS AND PATIENT DOING WELL."
       },
       {
@@ -3394,7 +3737,7 @@
         "brand_name": "OVERSTITCH ENDOSCOPIC SUTURING SYSTEM",
         "clean_patient_problems": "Abdominal Pain; Fever; Gastrointestinal Hemorrhage; Vomiting",
         "mechanism_A": "Other_Mechanical_Use",
-        "mechanism_B": "Clip_Failure_Migration",
+        "mechanism_B": "Other_Mechanical_Use",
         "excerpt": "REVIEW OF LITERATURE REVIEW WHERE IT STATES 7 PATIENTS FOR BLEEDING, 3 PATIENTS FOR DRAINAGE, AND 5 PATIENTS FOR FEVER. ALSO REPORT FOR VOMITING, PAIN AND NAUSEA."
       },
       {
@@ -3404,7 +3747,7 @@
         "brand_name": "ENDO STITCH",
         "clean_patient_problems": "Hemorrhage/Blood Loss/Bleeding",
         "mechanism_A": "Blade_Tip_Mechanical_Fracture",
-        "mechanism_B": "Clip_Failure_Migration",
+        "mechanism_B": "Blade_Tip_Mechanical_Fracture",
         "excerpt": "NURSING: DURING TOTAL LAPAROSCOPIC HYSTERECTOMY, THE SURGEON WAS USING THE ENDO STITCH SUTURING DEVICE WITH THE V-LOC 180 ABSORBABLE RELOAD AND THE SUTURE NEEDLE BROKE. ALL PIECES WERE FOUND, ONE PIECE WAS STUCK IN THE ENDO STITCH DEVICE ITSELF. SURGEON: THERE WAS SLIGHT BLEEDING AT THE RIGHT EDGE, AND THE V-LOC SUTURE"
       }
     ]
@@ -3421,53 +3764,53 @@
       "pct_earlier": 0.0,
       "wilcoxon_p": 7.687892659571584e-28
     },
-    "n_pairs_total": 18,
-    "n_pairs_hc": 8,
+    "n_pairs_total": 33,
+    "n_pairs_hc": 23,
     "n_pairs_uk": 10,
     "n_reproc_pairs": 1,
     "pooled_vs_post": {
-      "n": 18,
-      "median": -33.0,
-      "iqr_low": -47.75,
-      "iqr_high": -25.25,
+      "n": 33,
+      "median": -30.0,
+      "iqr_low": -40.0,
+      "iqr_high": -18.0,
       "min": -120.0,
-      "max": -2.0,
-      "n_earlier": 18,
+      "max": -1.0,
+      "n_earlier": 33,
       "pct_earlier": 100.0,
-      "wilcoxon_p": 0.0002122461646570837
+      "wilcoxon_p": 5.589394644056814e-07
     },
     "pooled_vs_init": {
-      "n": 18,
-      "median": 15.0,
-      "iqr_low": 10.0,
-      "iqr_high": 19.75,
+      "n": 33,
+      "median": 17.0,
+      "iqr_low": 13.0,
+      "iqr_high": 22.0,
       "min": -63.0,
-      "max": 70.0,
-      "n_earlier": 3,
-      "pct_earlier": 16.666666666666668,
-      "wilcoxon_p": 0.007370627795598477
+      "max": 39.0,
+      "n_earlier": 1,
+      "pct_earlier": 3.0303030303030303,
+      "wilcoxon_p": 1.0132666838874113e-05
     },
     "hc_vs_post": {
-      "n": 8,
-      "median": -33.0,
-      "iqr_low": -47.25,
-      "iqr_high": -24.0,
-      "min": -69.0,
-      "max": -13.0,
-      "n_earlier": 8,
+      "n": 23,
+      "median": -26.0,
+      "iqr_low": -39.0,
+      "iqr_high": -18.0,
+      "min": -86.0,
+      "max": -1.0,
+      "n_earlier": 23,
       "pct_earlier": 100.0,
-      "wilcoxon_p": 0.01426618670144692
+      "wilcoxon_p": 2.846076137358901e-05
     },
     "hc_vs_init": {
-      "n": 8,
-      "median": 16.5,
-      "iqr_low": 8.0,
-      "iqr_high": 25.75,
-      "min": -11.0,
-      "max": 70.0,
-      "n_earlier": 1,
-      "pct_earlier": 12.5,
-      "wilcoxon_p": 0.04231527490571397
+      "n": 23,
+      "median": 17.0,
+      "iqr_low": 14.0,
+      "iqr_high": 25.5,
+      "min": 1.0,
+      "max": 39.0,
+      "n_earlier": 0,
+      "pct_earlier": 0.0,
+      "wilcoxon_p": 2.8673987562819293e-05
     },
     "uk_vs_post": {
       "n": 10,
@@ -3482,33 +3825,205 @@
     },
     "uk_vs_init": {
       "n": 10,
-      "median": 14.0,
-      "iqr_low": 10.25,
-      "iqr_high": 18.25,
+      "median": 15.0,
+      "iqr_low": 11.75,
+      "iqr_high": 18.75,
       "min": -63.0,
       "max": 21.0,
-      "n_earlier": 2,
-      "pct_earlier": 20.0,
-      "wilcoxon_p": 0.10269401160864534
+      "n_earlier": 1,
+      "pct_earlier": 10.0,
+      "wilcoxon_p": 0.08293108208496211
     },
     "pairs": [
       {
         "agency": "Health_Canada",
+        "intl_id": "RA-65552",
+        "intl_pub_date": "2018-01-08",
+        "fda_event_id": "79483",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2017-12-13",
+        "fda_post_date": "2018-04-04",
+        "is_enforcement_proxy": true,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_SIGNIA_HANDLE",
+        "lag_vs_fda_init_days": 26,
+        "lag_vs_fda_post_days": -86,
+        "fda_internal_lag_days": 112,
+        "intl_title": "Signia Power Handle (2017-12-13)",
+        "fda_desc": "Signia\" Power Handle (SIGPHANDLE, SIGNVAL1 and SIGVAL20 - Kits) The Signia\" Power Handle, when used with Endo GIA\" single-use reloads and Endo GIA\" single-use reloads with Tri-Staple\" Technology, has applications in open"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-65820",
+        "intl_pub_date": "2018-01-29",
+        "fda_event_id": "79530",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-01-22",
+        "fda_post_date": "2018-04-11",
+        "is_enforcement_proxy": true,
+        "oem": "B_BRAUN",
+        "is_reproc": false,
+        "subproduct": "CLIP_AESCULAP_DS",
+        "lag_vs_fda_init_days": 7,
+        "lag_vs_fda_post_days": -72,
+        "fda_internal_lag_days": 79,
+        "intl_title": "Challenger Ligature and Marking Clips, DS Clip Appliers (2018-01-16)",
+        "fda_desc": "DS Titanium Ligation Clip, used in laparoscopic surgery DS Titanium Ligation Clip, used in laparoscopic surgery Added a contraindication to IFU: Do not use the DS clips for living donor nephrectomies. Added other contrai"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-66622",
+        "intl_pub_date": "2018-05-01",
+        "fda_event_id": "79905",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-04-09",
+        "fda_post_date": "2018-05-02",
+        "is_enforcement_proxy": true,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_EEA_HEMORRHOID",
+        "lag_vs_fda_init_days": 22,
+        "lag_vs_fda_post_days": -1,
+        "fda_internal_lag_days": 23,
+        "intl_title": "EEA Hemorrhoid and Prolapse Stapler Set with DST (2018-04-09)",
+        "fda_desc": "EEA\" Hemorrhoid and Prolapse Stapler Set with DST Series\" Technology 3.5MM, Product Number HEM3335, GTIN Number 1 - 10884521047518, GTIN Number 2 - 20884521047515 Product Usage: The EEA Hemorrhoid and prolapse stapler se"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-66806",
+        "intl_pub_date": "2018-05-18",
+        "fda_event_id": "80318",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-04-23",
+        "fda_post_date": "2018-07-18",
+        "is_enforcement_proxy": true,
+        "oem": "INTUITIVE_SURGICAL",
+        "is_reproc": false,
+        "subproduct": "INTUITIVE_ENDOWRIST_STAPLER",
+        "lag_vs_fda_init_days": 25,
+        "lag_vs_fda_post_days": -61,
+        "fda_internal_lag_days": 86,
+        "intl_title": "da Vinci Xi EndoWrist Stapler 45 Reload (2018-04-27)",
+        "fda_desc": "da Vinci Xi EndoWrist Stapler 45 Reload Blue, Model 48645B-03, 12 reloads/box. da Vinci Xi EndoWrist Stapler 45 Reload Green, Model 48445G-03, 12 reloads/box. Intuitive Surgical, Inc. (ISI) has recently become aware of a"
+      },
+      {
+        "agency": "Health_Canada",
         "intl_id": "RA-66730",
         "intl_pub_date": "2018-05-11",
+        "fda_event_id": "79974",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-04-26",
+        "fda_post_date": "2018-05-16",
+        "is_enforcement_proxy": false,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_ENDOGIA_UNIVERSAL",
+        "lag_vs_fda_init_days": 15,
+        "lag_vs_fda_post_days": -5,
+        "fda_internal_lag_days": 20,
+        "intl_title": "Covidien Endo GIA Articulating Loading Units (2018-04-26)",
+        "fda_desc": "Endo GIA\" Auto Suture\" Universal Articulating Loading Unit 30mm- 2.0mm ( Item Code 030450) Product Usage: The Endo GIA universal and Endo GIA universal XL staplers place two, triple-staggered rows of titanium staples and"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-66812",
+        "intl_pub_date": "2018-05-18",
+        "fda_event_id": "80066",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-05-03",
+        "fda_post_date": "2018-06-06",
+        "is_enforcement_proxy": true,
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_HARMONIC_ACE",
+        "lag_vs_fda_init_days": 15,
+        "lag_vs_fda_post_days": -19,
+        "fda_internal_lag_days": 34,
+        "intl_title": "HARMONIC ACE+ Shears with Adaptive Tissue Technology, 23 cm and 36 cm (2018-05-08)",
+        "fda_desc": "HARMONIC ACE Shears + Adaptive Tissue Technology, 5mm Diameter / 23cm Length / Curved, Product Code HAR23, GTIN 10705036014430 Product Usage: The HARMONIC ACE Shears + Adaptive Tissue Technology are indicated for soft ti"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-66988",
+        "intl_pub_date": "2018-06-06",
         "fda_event_id": "80423",
         "fda_code": "GDW",
         "fda_class": "Class II",
         "fda_init_date": "2018-05-22",
         "fda_post_date": "2018-07-19",
+        "is_enforcement_proxy": false,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
-        "lag_vs_fda_init_days": -11,
-        "lag_vs_fda_post_days": -69,
+        "subproduct": "MEDTRONIC_ENDOGIA_TRISTAPLE",
+        "lag_vs_fda_init_days": 15,
+        "lag_vs_fda_post_days": -43,
         "fda_internal_lag_days": 58,
-        "intl_title": "Covidien Endo GIA Articulating Loading Units (2018-04-26)",
+        "intl_title": "Endo GIA Reload w/Tri-Staple Technology Med/Thick, Endo GIA Curved Tip Reload w/Tri-Staple Technology Vascular and Vascular/Medium, and Endo GIA Gray Articulating Reload Extra Thin/Vascular (2018-05-2",
         "fda_desc": "Endo GIA 45 mm Articulating Medium/Thick Reload with Tri-Staple Technology, Item Code EGIA45AMT Endo GIA 45 mm Articulating Medium/Thick Reload with Tri-Staple Technology, Item Code EGIA45AMT Device may be missing a sled"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-68644",
+        "intl_pub_date": "2019-01-09",
+        "fda_event_id": "81773",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2018-12-07",
+        "fda_post_date": "2019-01-16",
+        "is_enforcement_proxy": true,
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "ETHICON_PROXIMATE_PPH_HCS",
+        "lag_vs_fda_init_days": 33,
+        "lag_vs_fda_post_days": -7,
+        "fda_internal_lag_days": 40,
+        "intl_title": "PROXIMATE HCS Hemorrhoidal Circular Stapler and PROXIMATE PPH Procedure for Prolapse and Hemorrhoids Set (2018-12-11)",
+        "fda_desc": "PROXIMATE HCS Hemorrhoidal Circular Stapler Product Code: PPH01 PPH01: The PROXIMATE HCS Hemorrhoidal Circular Stapler and Accessories have application for general surgical treatment of anorectal wall defects by means of"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-69566",
+        "intl_pub_date": "2019-04-12",
+        "fda_event_id": "82539",
+        "fda_code": "GDW",
+        "fda_class": "Class I",
+        "fda_init_date": "2019-04-11",
+        "fda_post_date": "2019-05-22",
+        "is_enforcement_proxy": true,
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "ETHICON_PROXIMATE_ILS",
+        "lag_vs_fda_init_days": 1,
+        "lag_vs_fda_post_days": -40,
+        "fda_internal_lag_days": 41,
+        "intl_title": "PROXIMATE ILS Intraluminal Stapler, Endopath ILS Endoscopic Circular Stapler (2019-03-28)",
+        "fda_desc": "Curved Intraluminal Staplers, 21 mm diameter, Model CDH21A The Ethicon Endo-Surgery Intraluminal Staplers (ILS) are anastomotic staplers available in four sizes to permit proper matching of instrument to diameter of the "
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-70125",
+        "intl_pub_date": "2019-06-07",
+        "fda_event_id": "82950",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2019-05-17",
+        "fda_post_date": "2019-06-26",
+        "is_enforcement_proxy": true,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_ENDOGIA_TRISTAPLE",
+        "lag_vs_fda_init_days": 21,
+        "lag_vs_fda_post_days": -19,
+        "fda_internal_lag_days": 40,
+        "intl_title": "Endo GIA: Ultra Articulating Sulu w/Tri-Staple Technology Med/Thick and Med/Thick Dissect, Reload w/Tri-Staple Technology Med/Thick, Curved Tip Reload w/Tri-Staple Technology Medium/Thick (2019-05-16)",
+        "fda_desc": "EGIA 30 ARTICULATING MED THICK SULU, Item Code EGIA30AMT EGIA 45 ARTICULATING XTRA THICK SULU, Item Code EGIA45AXT The device may be missing one of two pin components that maintain alignment of the device jaws, resulting"
       },
       {
         "agency": "Health_Canada",
@@ -3519,9 +4034,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2019-10-04",
         "fda_post_date": "2019-11-27",
+        "is_enforcement_proxy": true,
         "oem": "TELEFLEX_WECK",
         "is_reproc": false,
-        "subproduct": "CLIP_HEMOLOK",
+        "subproduct": "CLIP_TELEFLEX_HEMOLOK",
         "lag_vs_fda_init_days": 28,
         "lag_vs_fda_post_days": -26,
         "fda_internal_lag_days": 54,
@@ -3530,21 +4046,117 @@
       },
       {
         "agency": "Health_Canada",
+        "intl_id": "RA-71738",
+        "intl_pub_date": "2019-11-29",
+        "fda_event_id": "84280",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2019-11-07",
+        "fda_post_date": "2019-12-18",
+        "is_enforcement_proxy": true,
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "CLIP_ETHICON_LIGACLIP",
+        "lag_vs_fda_init_days": 22,
+        "lag_vs_fda_post_days": -19,
+        "fda_internal_lag_days": 41,
+        "intl_title": "LIGAMAX Endoscopic Multiple Clip Applier with Clips (2019-11-07)",
+        "fda_desc": "Ligamax 5 mm Endoscopic Multiple Clip Applier Ligamax 5 mm Endoscopic Multiple Clip Applier A potential exists that certain LIGAMAX devices within the impacted lots may have small holes in the Tyvek lidding which could r"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-73863",
+        "intl_pub_date": "2020-09-04",
+        "fda_event_id": "86214",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2020-08-12",
+        "fda_post_date": "2020-10-07",
+        "is_enforcement_proxy": true,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_ENDOGIA_UNIVERSAL",
+        "lag_vs_fda_init_days": 23,
+        "lag_vs_fda_post_days": -33,
+        "fda_internal_lag_days": 56,
+        "intl_title": "Endo GIA Autosuture Universal Loading Unit Articulating (2020-08-18)",
+        "fda_desc": "Endo GIA Auto Suture Gray Universal Articulating Loading Unit 30 mm - 2.0 mm, Item Code 030450 - Product Usage: The Endo GIA universal staplers have applications in abdominal, gynecologic, pediatric and thoracic surgery "
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-74633",
+        "intl_pub_date": "2020-12-24",
+        "fda_event_id": "86886",
+        "fda_code": "GDW",
+        "fda_class": "Class II",
+        "fda_init_date": "2020-11-23",
+        "fda_post_date": "2021-01-06",
+        "is_enforcement_proxy": true,
+        "oem": "MEDTRONIC_COVIDIEN",
+        "is_reproc": false,
+        "subproduct": "MEDTRONIC_TA_VASCULAR",
+        "lag_vs_fda_init_days": 31,
+        "lag_vs_fda_post_days": -13,
+        "fda_internal_lag_days": 44,
+        "intl_title": "TA AUTOSUTURE VASCULAR STAPLER WITH DST SERIES TECHNOLOGY (2020-11-26)",
+        "fda_desc": "Covidien TA Auto Suture Vascular Stapler with DST Series Technology 30mm-V 3. Intended for abdominal, gynecological, pediatric and thoracic surgical procedures for resection or transection of tissue. Item Number: TA30V3S"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-76165",
+        "intl_pub_date": "2021-08-06",
+        "fda_event_id": "88434",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2021-07-20",
+        "fda_post_date": "2021-09-01",
+        "is_enforcement_proxy": true,
+        "oem": "ETHICON_JJ",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_HARMONIC_HD1000",
+        "lag_vs_fda_init_days": 17,
+        "lag_vs_fda_post_days": -26,
+        "fda_internal_lag_days": 43,
+        "intl_title": "HARMONIC HD 1000I SHEARS (2021-07-21)",
+        "fda_desc": "HARMONIC HD 1000i Shears (20cm Shaft Length)-indicated for soft tissue incisions when bleeding control and minimal thermal injury are desired. Product Code: HARHD20 HARMONICHD 1000i Shears (36cm Shaft Length)-indicated f"
+      },
+      {
+        "agency": "Health_Canada",
         "intl_id": "RA-64233",
-        "intl_pub_date": "2022-06-07",
+        "intl_pub_date": "2022-06-10",
         "fda_event_id": "90362",
         "fda_code": "GAG",
         "fda_class": "Class II",
         "fda_init_date": "2022-05-13",
         "fda_post_date": "2022-07-13",
+        "is_enforcement_proxy": true,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
-        "lag_vs_fda_init_days": 25,
-        "lag_vs_fda_post_days": -36,
+        "subproduct": "MEDTRONIC_EEA_CIRCULAR",
+        "lag_vs_fda_init_days": 28,
+        "lag_vs_fda_post_days": -33,
         "fda_internal_lag_days": 61,
         "intl_title": "Eea Autosuture Circular Stapler With Dst Series",
         "fda_desc": "EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2535, and EEAXL2535. EEA Autosuture Circular Stapler with DST Series Technology, 25mm. Model Numbers EEA25, EEAXL25, EEA2"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-73659",
+        "intl_pub_date": "2023-05-11",
+        "fda_event_id": "92212",
+        "fda_code": "FZP",
+        "fda_class": "Class II",
+        "fda_init_date": "2023-04-28",
+        "fda_post_date": "2023-05-30",
+        "is_enforcement_proxy": false,
+        "oem": "TELEFLEX_WECK",
+        "is_reproc": false,
+        "subproduct": "CLIP_TELEFLEX_HORIZON",
+        "lag_vs_fda_init_days": 13,
+        "lag_vs_fda_post_days": -19,
+        "fda_internal_lag_days": 32,
+        "intl_title": "Horizon® Microclip™ Titanium Ligating Clips with Tape",
+        "fda_desc": "Teleflex HORIZON Microclip Titanium Ligating Clips w/tape, REF 005200; for use in general surgical procedures that require vessel or tissue ligation Teleflex HORIZON Microclip Titanium Ligating Clips w/tape, REF 005200; "
       },
       {
         "agency": "Health_Canada",
@@ -3555,9 +4167,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2023-09-12",
         "fda_post_date": "2023-10-12",
+        "is_enforcement_proxy": false,
         "oem": "OLYMPUS",
         "is_reproc": false,
-        "subproduct": "ULTRASONIC_OLYMPUS",
+        "subproduct": "ULTRASONIC_THUNDERBEAT",
         "lag_vs_fda_init_days": 17,
         "lag_vs_fda_post_days": -13,
         "fda_internal_lag_days": 30,
@@ -3573,14 +4186,34 @@
         "fda_class": "Class II",
         "fda_init_date": "2023-12-11",
         "fda_post_date": "2024-01-26",
+        "is_enforcement_proxy": false,
         "oem": "ETHICON_JJ",
         "is_reproc": false,
-        "subproduct": "STAPLER_ETHICON",
+        "subproduct": "ETHICON_ECHELON_GST",
         "lag_vs_fda_init_days": 16,
         "lag_vs_fda_post_days": -30,
         "fda_internal_lag_days": 46,
         "intl_title": "Endopath Echelon Endoscopic Linear Cutter Reload With Gripping Surface Technology",
         "fda_desc": "ENDOPATH ECHELON 45mm RELOADS WITH GRIPPING SURFACE TECHNOLOGY (GST), ECHELON Endopath Stapler, Endoscopic Linear Cutter Reload (+Gripping Surface technology), 45MM WHITE VASCULAR/THIN, Product No. GST45W ENDOPATH ECHELO"
+      },
+      {
+        "agency": "Health_Canada",
+        "intl_id": "RA-76796",
+        "intl_pub_date": "2025-01-03",
+        "fda_event_id": "95950",
+        "fda_code": "LFL",
+        "fda_class": "Class II",
+        "fda_init_date": "2024-11-25",
+        "fda_post_date": "2025-01-21",
+        "is_enforcement_proxy": false,
+        "oem": "OLYMPUS",
+        "is_reproc": false,
+        "subproduct": "ULTRASONIC_THUNDERBEAT",
+        "lag_vs_fda_init_days": 39,
+        "lag_vs_fda_post_days": -18,
+        "fda_internal_lag_days": 57,
+        "intl_title": "Thunderbeat Hand Instruments",
+        "fda_desc": "Brand Name: Olympus Thunderbeat Front-Actuated Grip Type S Hand Instrument Product Name: THUNDERBEAT 5 mm, 35 cm, Front-actuated Grip Type S Model Number: TB-0535FCS Catalog Number/Product Code: R5000687 Software Version"
       },
       {
         "agency": "Health_Canada",
@@ -3591,9 +4224,10 @@
         "fda_class": "Class I",
         "fda_init_date": "2025-04-22",
         "fda_post_date": "2025-05-20",
+        "is_enforcement_proxy": false,
         "oem": "ETHICON_JJ",
         "is_reproc": false,
-        "subproduct": "STAPLER_ETHICON",
+        "subproduct": "ETHICON_ECHELON_VASCULAR",
         "lag_vs_fda_init_days": 10,
         "lag_vs_fda_post_days": -18,
         "fda_internal_lag_days": 28,
@@ -3609,9 +4243,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2025-09-24",
         "fda_post_date": "2025-11-12",
+        "is_enforcement_proxy": false,
         "oem": "REPROC_STRYKER_SUST",
         "is_reproc": true,
-        "subproduct": "ULTRASONIC_HARMONIC",
+        "subproduct": "ULTRASONIC_HARMONIC_FOCUS",
         "lag_vs_fda_init_days": 2,
         "lag_vs_fda_post_days": -47,
         "fda_internal_lag_days": 49,
@@ -3620,21 +4255,22 @@
       },
       {
         "agency": "Health_Canada",
-        "intl_id": "RA-76796",
-        "intl_pub_date": "2025-12-31",
-        "fda_event_id": "98188",
-        "fda_code": "LFL",
+        "intl_id": "RA-81924",
+        "intl_pub_date": "2026-04-24",
+        "fda_event_id": "98871",
+        "fda_code": "OCW",
         "fda_class": "Class II",
-        "fda_init_date": "2025-10-22",
-        "fda_post_date": "2026-02-17",
-        "oem": "OLYMPUS",
+        "fda_init_date": "2026-04-15",
+        "fda_post_date": "2026-06-01",
+        "is_enforcement_proxy": false,
+        "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "ULTRASONIC_OLYMPUS",
-        "lag_vs_fda_init_days": 70,
-        "lag_vs_fda_post_days": -48,
-        "fda_internal_lag_days": 118,
-        "intl_title": "Thunderbeat Hand Instruments",
-        "fda_desc": "Olympus Thunderbeat 5 mm, 45 cm, Front-Actuated Grip Type S Olympus Thunderbeat 5 mm, 45 cm, Front-Actuated Grip Type S Firm is initiating a removal due to continued reports of adverse events."
+        "subproduct": "MEDTRONIC_ENDO_STITCH",
+        "lag_vs_fda_init_days": 9,
+        "lag_vs_fda_post_days": -38,
+        "fda_internal_lag_days": 47,
+        "intl_title": "Polysorb Coated Braided Absorbable Single Stitch Reload For Use With The Endo Stitch And Sils Stitch Suturing Devices",
+        "fda_desc": "Covidien EndoStitch\" Polysorb Single Use Loading Unit; Product numbers: 170053 and 170071; Covidien EndoStitch\" Polysorb Single Use Loading Unit; Product numbers: 170053 and 170071; The presence of holes in the pouch may"
       },
       {
         "agency": "UK_MHRA",
@@ -3645,9 +4281,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2015-09-23",
         "fda_post_date": "2015-11-16",
+        "is_enforcement_proxy": false,
         "oem": "ETHICON_JJ",
         "is_reproc": false,
-        "subproduct": "ULTRASONIC_HARMONIC",
+        "subproduct": "ULTRASONIC_HARMONIC_ACE7",
         "lag_vs_fda_init_days": 16,
         "lag_vs_fda_post_days": -38,
         "fda_internal_lag_days": 54,
@@ -3663,9 +4300,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2015-12-02",
         "fda_post_date": "2016-02-18",
+        "is_enforcement_proxy": false,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
+        "subproduct": "MEDTRONIC_ENDOGIA_UNIVERSAL",
         "lag_vs_fda_init_days": 19,
         "lag_vs_fda_post_days": -59,
         "fda_internal_lag_days": 78,
@@ -3681,9 +4319,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2016-02-02",
         "fda_post_date": "2016-02-25",
+        "is_enforcement_proxy": false,
         "oem": "TELEFLEX_WECK",
         "is_reproc": false,
-        "subproduct": "CLIP_HEMOLOK",
+        "subproduct": "CLIP_TELEFLEX_HEMOLOK",
         "lag_vs_fda_init_days": 21,
         "lag_vs_fda_post_days": -2,
         "fda_internal_lag_days": 23,
@@ -3699,9 +4338,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2016-04-01",
         "fda_post_date": "2016-05-06",
+        "is_enforcement_proxy": false,
         "oem": "APPLIED_MEDICAL",
         "is_reproc": false,
-        "subproduct": "CLIP_OTHER",
+        "subproduct": "CLIP_APPLIED_CA090",
         "lag_vs_fda_init_days": 10,
         "lag_vs_fda_post_days": -25,
         "fda_internal_lag_days": 35,
@@ -3717,9 +4357,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2020-08-12",
         "fda_post_date": "2020-10-07",
+        "is_enforcement_proxy": true,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
+        "subproduct": "MEDTRONIC_ENDOGIA_UNIVERSAL",
         "lag_vs_fda_init_days": 20,
         "lag_vs_fda_post_days": -36,
         "fda_internal_lag_days": 56,
@@ -3735,9 +4376,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2020-11-23",
         "fda_post_date": "2021-01-06",
+        "is_enforcement_proxy": true,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
+        "subproduct": "MEDTRONIC_TA_VASCULAR",
         "lag_vs_fda_init_days": 14,
         "lag_vs_fda_post_days": -30,
         "fda_internal_lag_days": 44,
@@ -3748,19 +4390,20 @@
         "agency": "UK_MHRA",
         "intl_id": "MHRA-0f0db26800",
         "intl_pub_date": "2021-03-22",
-        "fda_event_id": "87618",
+        "fda_event_id": "87475",
         "fda_code": "GDW",
         "fda_class": "Class II",
-        "fda_init_date": "2021-03-23",
+        "fda_init_date": "2021-03-04",
         "fda_post_date": "2021-04-21",
+        "is_enforcement_proxy": true,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
-        "lag_vs_fda_init_days": -1,
+        "subproduct": "MEDTRONIC_SIGNIA_CURVED_TIP",
+        "lag_vs_fda_init_days": 18,
         "lag_vs_fda_post_days": -30,
-        "fda_internal_lag_days": 29,
+        "fda_internal_lag_days": 48,
         "intl_title": "Medtronic: Signia Small Diameter Curved Tip Intelligent Reload",
-        "fda_desc": "Covidien Tri-Staple 2.0 Reinforced Intelligent Reload 60 mm Medium/Thick-For use with Signia stapling system. Staple line reinforcement has applications in abdominal, gynecologic, pediatric and thoracic surgery for resec"
+        "fda_desc": "Covidien Signia Small Diameter Curved Tip Intelligent Reload 45 mm Vascular/Thin 8 mm - Long Item Code: SIGSDL45CTVT Covidien Signia Small Diameter Curved Tip Intelligent Reload 45 mm Vascular/Thin 8 mm - Long Item Code:"
       },
       {
         "agency": "UK_MHRA",
@@ -3771,9 +4414,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2022-05-13",
         "fda_post_date": "2022-07-13",
+        "is_enforcement_proxy": true,
         "oem": "MEDTRONIC_COVIDIEN",
         "is_reproc": false,
-        "subproduct": "STAPLER_MEDTRONIC",
+        "subproduct": "MEDTRONIC_EEA_CIRCULAR",
         "lag_vs_fda_init_days": 11,
         "lag_vs_fda_post_days": -50,
         "fda_internal_lag_days": 61,
@@ -3789,9 +4433,10 @@
         "fda_class": "Class II",
         "fda_init_date": "2024-11-25",
         "fda_post_date": "2025-01-21",
+        "is_enforcement_proxy": false,
         "oem": "OLYMPUS",
         "is_reproc": false,
-        "subproduct": "ULTRASONIC_OLYMPUS",
+        "subproduct": "ULTRASONIC_THUNDERBEAT",
         "lag_vs_fda_init_days": -63,
         "lag_vs_fda_post_days": -120,
         "fda_internal_lag_days": 57,
@@ -3807,9 +4452,10 @@
         "fda_class": "Class I",
         "fda_init_date": "2025-04-22",
         "fda_post_date": "2025-05-20",
+        "is_enforcement_proxy": false,
         "oem": "ETHICON_JJ",
         "is_reproc": false,
-        "subproduct": "STAPLER_ETHICON",
+        "subproduct": "ETHICON_ECHELON_VASCULAR",
         "lag_vs_fda_init_days": 14,
         "lag_vs_fda_post_days": -14,
         "fda_internal_lag_days": 28,
@@ -3819,9 +4465,9 @@
     ]
   },
   "dual_engine_parity": {
-    "n_checks": 26,
-    "n_pass": 26,
-    "max_abs_diff": 6.628731707980506e-08,
+    "n_checks": 30,
+    "n_pass": 30,
+    "max_abs_diff": 8.01580631037968e-08,
     "checks": [
       {
         "metric": "DiD_Primary_DOE_PostC2_OLS_est",
@@ -3898,6 +4544,34 @@
         "py": -6.193362641658599,
         "r": -6.1933626417,
         "abs_diff": 4.140154885590164e-11,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_2023Q1_QuasiBinom_SE",
+        "py": 0.1501020028686262,
+        "r": 0.15010207727,
+        "abs_diff": 7.440137378411649e-08,
+        "pass": true
+      },
+      {
+        "metric": "DiD_Audit_REC_QuasiBinom_SE",
+        "py": 0.2422777423680631,
+        "r": 0.24227766221,
+        "abs_diff": 8.01580631037968e-08,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_2021Q4_PairedPreTrend_P",
+        "py": 0.28800388672075433,
+        "r": 0.28800388672,
+        "abs_diff": 7.543410340815626e-13,
+        "pass": true
+      },
+      {
+        "metric": "DiD_PostASR_2023Q1_PairedPreTrend_P",
+        "py": 0.19762666048802863,
+        "r": 0.19762666049,
+        "abs_diff": 1.9713675136756592e-12,
         "pass": true
       },
       {
@@ -3993,15 +4667,15 @@
       },
       {
         "metric": "GRRAS_Mech_Kappa",
-        "py": 0.46622549631664373,
-        "r": 0.46622549632,
-        "abs_diff": 3.3562597145930795e-12,
+        "py": 0.3268008078390306,
+        "r": 0.32680080784,
+        "abs_diff": 9.693912339514554e-13,
         "pass": true
       },
       {
         "metric": "TriNat_Pooled_LagPost_Median",
-        "py": -33.0,
-        "r": -33.0,
+        "py": -30.0,
+        "r": -30.0,
         "abs_diff": 0.0,
         "pass": true
       }
@@ -4022,89 +4696,89 @@
     {
       "id": "M02",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Full-Series DOE Binom-Logit DiD (2012Q1-2026Q3, Post-Class II)",
+      "spec": "Full-Series DOE Quasibinomial DiD (2012Q1-2026Q3, Post-Class II, phi=27.76x)",
       "metric": "DiD OR",
       "est": 0.987529027174995,
-      "ci_low": 0.9100129097697226,
-      "ci_high": 1.0716480711905156,
-      "p": 0.7634991771115667,
+      "ci_low": 0.6389273494220419,
+      "ci_high": 1.5263293712428283,
+      "p": 0.9545621713006657,
       "alignment": "Directionally consistent (NS)"
     },
     {
       "id": "M03",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Reporting-Clock Audit: Date-Received Binom-Logit DiD (2012Q1-2026Q3)",
+      "spec": "Reporting-Clock Audit: Date-Received Quasi-Binom DiD (2012Q1-2026Q3)",
       "metric": "DiD OR",
       "est": 0.867029040185609,
-      "ci_low": 0.8037692760133724,
-      "ci_high": 0.9352675935235321,
-      "p": 0.00022305721433794537,
-      "alignment": "Clock Audit (Signal)"
+      "ci_low": 0.5364804819929782,
+      "ci_high": 1.401242695228226,
+      "p": 0.5570992163606108,
+      "alignment": "Clock Audit (Overdispersed NS)"
     },
     {
       "id": "M04",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Clean-Baseline Pre-Trend Check (2019Q3-2022Q2, DOE)",
+      "spec": "Post-ASR Clean Pre-Rule Paired Pre-Trend Check (2019Q3-2021Q3, DOE)",
       "metric": "Slope Δpp/qtr",
-      "est": 0.11344668390417173,
-      "ci_low": -0.19255626802209252,
-      "ci_high": 0.419449635830436,
-      "p": 0.4483632537146539,
-      "alignment": "Parallel-Trends Held (Null)"
+      "est": -0.24987471808231454,
+      "ci_low": -0.7637726798412606,
+      "ci_high": 0.26402324367663155,
+      "p": 0.28800388672075433,
+      "alignment": "No Diff. Pre-Trend Detected (Null)"
     },
     {
       "id": "M05",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Immediate Oct 2021 Rule)",
+      "spec": "Post-ASR Paired-Qtr HAC OLS DiD (Immediate Oct 2021 Rule)",
       "metric": "DiD Δpp",
-      "est": -3.2336337403271966,
-      "ci_low": -7.589782435324283,
-      "ci_high": 1.1225149546698892,
-      "p": 0.14250149851783192,
+      "est": -3.23,
+      "ci_low": -6.66,
+      "ci_high": 0.19,
+      "p": 0.06323225385182521,
       "alignment": "Directionally consistent (NS)"
     },
     {
       "id": "M06",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Post-180d Special Controls, 2022Q3+)",
+      "spec": "Post-ASR Paired-Qtr HAC OLS DiD (Post-180d Special Controls, 2022Q3+)",
       "metric": "DiD Δpp",
-      "est": -4.8996871145995,
-      "ci_low": -7.493361424697223,
-      "ci_high": -2.3060128045017767,
-      "p": 0.0003844793497809673,
+      "est": -4.899687114599498,
+      "ci_low": -7.3084606738243,
+      "ci_high": -2.4909135553746964,
+      "p": 0.000279166232896122,
       "alignment": "Significant (P < 0.05)"
     },
     {
       "id": "M07",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Full Implementation HAC OLS DiD (2023Q1-2026Q3, DOE)",
+      "spec": "Post-ASR Paired-Qtr HAC OLS DiD (Post-Inventory 2023Q1+)",
       "metric": "DiD Δpp",
-      "est": -6.193362641658599,
-      "ci_low": -7.80877134030842,
-      "ci_high": -4.577953943008778,
-      "p": 3.167700739035314e-10,
+      "est": -6.19,
+      "ci_low": -8.01,
+      "ci_high": -4.37,
+      "p": 1.640184773901025e-07,
       "alignment": "Significant (P < 0.05)"
     },
     {
       "id": "M08",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Full Implementation Binom-Logit DiD (2023Q1-2026Q3, DOE)",
+      "spec": "Post-ASR Post-Inventory Quasi-Binom DiD (2023Q1-2026Q3, DOE)",
       "metric": "DiD OR",
       "est": 0.8882048261902764,
-      "ci_low": 0.7997430124524815,
-      "ci_high": 0.9864516488220945,
-      "p": 0.026770695872343854,
-      "alignment": "Significant (P < 0.05)"
+      "ci_low": 0.6573824598957241,
+      "ci_high": 1.2000743271927852,
+      "p": 0.43309007734736094,
+      "alignment": "Directionally consistent (NS)"
     },
     {
       "id": "M09",
       "domain": "Stapler Reclassification DiD",
-      "spec": "Post-ASR Absolute Harm-Count Ratio DiD (2023Q1-2026Q3, exp[β])",
+      "spec": "Post-ASR Paired-Qtr Geometric Harm Count Ratio (2023Q1+, Pooled Comp.)",
       "metric": "Count Ratio",
-      "est": 0.8040294936966583,
-      "ci_low": 0.654066525408482,
-      "ci_high": 0.9883756492970972,
-      "p": 0.03875518638641963,
+      "est": 0.802,
+      "ci_low": 0.686,
+      "ci_high": 0.938,
+      "p": 0.007537392286994344,
       "alignment": "Significant (P < 0.05)"
     },
     {
@@ -4132,23 +4806,23 @@
     {
       "id": "M12",
       "domain": "OEM vs Reprocessed Energy",
-      "spec": "Ultrasonic Blade/Tip Fracture Harm: Reprocessed NLQ vs OEM LFL",
+      "spec": "Ultrasonic NLQ (flag Y) vs Non-Flag-Y LFL: IMDRF Break/Detach Harm",
       "metric": "OR",
-      "est": 10.887577413477004,
-      "ci_low": 8.31546062473943,
-      "ci_high": 14.255294719547678,
-      "p": 2.2020049596628054e-42,
+      "est": 4.833177188021668,
+      "ci_low": 3.431,
+      "ci_high": 6.808,
+      "p": 6.63621216176544e-14,
       "alignment": "Significant (P < 0.05)"
     },
     {
       "id": "M13",
       "domain": "OEM vs Reprocessed Energy",
-      "spec": "Ultrasonic Thermal-Injury Share: Reprocessed NLQ vs OEM LFL",
+      "spec": "Ultrasonic NLQ (flag Y) vs Non-Flag-Y LFL: IMDRF Patient Burn Share",
       "metric": "OR",
-      "est": 4.671611136467363,
-      "ci_low": 4.021847260787589,
-      "ci_high": 5.426349932068818,
-      "p": 1.6490617480912987e-67,
+      "est": 4.0609721200228925,
+      "ci_low": 2.808,
+      "ci_high": 5.872,
+      "p": 4.279687661289259e-10,
       "alignment": "Significant (P < 0.05)"
     },
     {
@@ -4165,12 +4839,12 @@
     {
       "id": "M15",
       "domain": "OEM vs Reprocessed Energy",
-      "spec": "Thermal Injury Severity: Electrosurgical KNS vs Ultrasonic LFL OEM",
+      "spec": "Strict Thermal Harm Severity: Non-Flag-Y OEM KNS vs OEM LFL",
       "metric": "OR",
-      "est": 2.4120315205555185,
-      "ci_low": 2.179456404557349,
-      "ci_high": 2.669425295219425,
-      "p": 1.0957912511139856e-67,
+      "est": 1.7547931677343858,
+      "ci_low": 1.537,
+      "ci_high": 2.003,
+      "p": 3.9547438110359545e-17,
       "alignment": "Significant (P < 0.05)"
     },
     {

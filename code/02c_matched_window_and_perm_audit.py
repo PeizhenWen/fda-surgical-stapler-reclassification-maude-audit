@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""final Surgical Patch Verification & Matched Common-Window Audit for Article 58 (matched-window-audit).
+"""matched-window Surgical Patch Verification & Matched Common-Window Audit for Surgical Device Vigilance Audit (G1-10 / G3-13).
 1. Reproduces exact stratified log-rank permutation test with TWO-SIDED P = (1 + sum(|Z_perm| >= |Z_obs|)) / (B + 1)
-   using the exact same strata and seed as 02_analyze_p12.py:934-981.
+   using the exact same strata and seed as 02_analyze_surgical_devices.py:934-981.
 2. Runs matched common-window decomposition (2019Q3-2022Q4 vs 2023Q1-2026Q3 and 2019Q3-2021Q3 vs 2021Q4-2026Q3)
    comparing absolute quarterly harm counts, absolute quarterly malfunction counts, deaths, and conditional harm share
    across pooled staplers (GDW+GAG), GDW only, GAG only, and concurrent controls (LFL+FZP), with Newey-West HAC
@@ -24,7 +24,7 @@ RAW_DIR = WORK_DIR / "01_raw_data/primary"
 
 
 def run_two_sided_permutation():
-    sdf = pd.read_csv(RES_DIR / "p12_510k_survival.csv").reset_index(drop=True)
+    sdf = pd.read_csv(RES_DIR / "surgical_510k_survival.csv").reset_index(drop=True)
     rng = np.random.default_rng(2026058)
     sdf["era_bin"] = pd.cut(sdf["dec_year"], bins=[2002, 2009, 2016, 2027], labels=["e1", "e2", "e3"]).astype(str)
     sdf["perm_stratum"] = sdf["product_code"] + "_" + sdf["era_bin"]
@@ -78,7 +78,7 @@ def run_two_sided_permutation():
 
 
 def run_matched_common_window_audit():
-    df = pd.read_csv(RES_DIR / "p12_did_quarterly_panel.csv")
+    df = pd.read_csv(RES_DIR / "surgical_did_quarterly_panel.csv")
     out = {}
 
     def summarize_window(sub, lo, hi):
@@ -133,7 +133,7 @@ def run_matched_common_window_audit():
             }
 
         # Contemporaneously paired 29-quarter calendar differences (Y_treat,q - Y_ctrl,q)
-        # with finite-sample lag-4 Newey-West HAC and t-distribution inference (fixes independent peer audit P0-02!)
+        # with finite-sample lag-4 Newey-West HAC and t-distribution inference (fixes GPT-6.3 P0-02!)
         for label, treat_sub, ctrl_sub in [
             ("STAPLERS_GDW_GAG_vs_CTRL", series_map["STAPLERS_GDW_GAG"], series_map["CTRL_LFL_FZP"]),
             ("GDW_ONLY_vs_CTRL", series_map["GDW_ONLY"], series_map["CTRL_LFL_FZP"]),
@@ -265,18 +265,18 @@ def main():
     out = {"permutation_two_sided": perm, "matched_common_window": mw, "fixed_ref9_files": fixed_refs}
     (RES_DIR / "matched_window_and_perm.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    print("=== A58 TWO-SIDED PERMUTATION (G3-13 FIXED) ===")
+    print("=== STUDY TWO-SIDED PERMUTATION (G3-13 FIXED) ===")
     print("  Ancestor:", perm["ancestor"])
     print("  Direct:  ", perm["direct"])
-    print("\n=== A58 REF 9 FIXED FILES ===", fixed_refs)
-    print("\n=== A58 MATCHED COMMON WINDOW (2019Q3-2022Q4 vs 2023Q1-2026Q3) ===")
+    print("\n=== STUDY REF 9 FIXED FILES ===", fixed_refs)
+    print("\n=== STUDY MATCHED COMMON WINDOW (2019Q3-2022Q4 vs 2023Q1-2026Q3) ===")
     w = mw["impl_cut_2023Q1"]
     for s, d in w["series"].items():
         print(f"  {s:18s}: harm/q {d['pre']['mean_qtr_harm']:6.1f} -> {d['post']['mean_qtr_harm']:6.1f} ({d['pct_change_qtr_harm']:+6.1f}%) | malf/q {d['pre']['mean_qtr_malf']:6.1f} -> {d['post']['mean_qtr_malf']:6.1f} ({d['pct_change_qtr_malf']:+6.1f}%, {d['fold_qtr_malf']}x) | harm% {d['pre']['pooled_harm_pct']:5.2f}% -> {d['post']['pooled_harm_pct']:5.2f}% ({d['delta_harm_share_pp']:+.2f} pp)")
     print("  DiD HAC (2019Q3-2026Q3, cut 2023Q1):")
     for k, v in w["did_log_counts_hac"].items():
         print(f"    {k}: harm_IRR={v['harm_count_did_irr']}, malf_IRR={v['malf_count_did_irr']}, share_DiD={v['harm_share_did_pp']}")
-    print("\n=== A58 NARRATIVE MATCHED COMMON WINDOW (ONCO vs BENIGN) ===")
+    print("\n=== STUDY NARRATIVE MATCHED COMMON WINDOW (ONCO vs BENIGN) ===")
     for k, v in mw["narrative_matched_window_onco_vs_benign"].items():
         print(f"  {k}: {v}")
 

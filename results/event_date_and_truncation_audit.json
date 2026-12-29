@@ -366,29 +366,63 @@
     }
   },
   "trinational_sensitivity": {
-    "n_pairs": 18,
-    "n_unique_fda_events": 16,
-    "n_direct_posting": 12,
-    "n_enforcement_proxy": 6,
+    "n_pairs": 33,
+    "n_unique_fda_events": 28,
+    "n_direct_posting": 15,
+    "n_enforcement_proxy": 18,
     "proxy_pair_numbers": [
+      1,
       2,
       3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
       13,
       14,
       15,
-      16
+      16,
+      28,
+      29,
+      30,
+      31
     ],
     "proxy_fda_events": [
+      "79483",
+      "79530",
+      "79905",
+      "80066",
+      "80318",
+      "81773",
+      "82539",
+      "82950",
       "84032",
+      "84280",
       "86214",
       "86886",
-      "87618",
+      "87475",
+      "88434",
       "90362"
     ],
     "repeated_fda_events": {
+      "86214": [
+        -33,
+        -36
+      ],
+      "86886": [
+        -13,
+        -30
+      ],
       "90362": [
-        -36,
+        -33,
         -50
+      ],
+      "95950": [
+        -18,
+        -120
       ],
       "96750": [
         -18,
@@ -396,47 +430,128 @@
       ]
     },
     "direct_posting_only_n12": {
-      "n": 12,
-      "earlier_n": 12,
-      "median": -34.0,
+      "n": 15,
+      "earlier_n": 15,
+      "median": -25.0,
       "iqr": [
-        -50.8,
-        -17.0
+        -40.5,
+        -16.0
       ],
-      "wilcoxon_p": 0.00048828125
+      "wilcoxon_p": 0.0006516660806139112
     },
     "event_level_mean_n16": {
-      "n": 16,
-      "earlier_n": 16,
-      "median": -33.0,
+      "n": 28,
+      "earlier_n": 28,
+      "median": -28.0,
       "iqr": [
-        -47.2,
-        -25.8
+        -41.9,
+        -19.0
       ],
-      "wilcoxon_p": 0.0004339135941093194
+      "wilcoxon_p": 3.754166201909462e-06
     },
     "event_level_earliest_n16": {
-      "n": 16,
-      "earlier_n": 16,
-      "median": -33.0,
+      "n": 28,
+      "earlier_n": 28,
+      "median": -30.0,
       "iqr": [
-        -48.5,
-        -25.8
+        -44.0,
+        -19.0
       ],
-      "wilcoxon_p": 0.0004339135941093194
+      "wilcoxon_p": 3.7460236276452698e-06
     },
     "pair_flags": [
       {
         "pair_no": 1,
         "agency": "Health_Canada",
+        "fda_event_id": "79483",
+        "fda_code": "GDW",
+        "fda_post_date": "2018-04-04",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -86
+      },
+      {
+        "pair_no": 2,
+        "agency": "Health_Canada",
+        "fda_event_id": "79530",
+        "fda_code": "FZP",
+        "fda_post_date": "2018-04-11",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -72
+      },
+      {
+        "pair_no": 3,
+        "agency": "Health_Canada",
+        "fda_event_id": "79905",
+        "fda_code": "GDW",
+        "fda_post_date": "2018-05-02",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -1
+      },
+      {
+        "pair_no": 4,
+        "agency": "Health_Canada",
+        "fda_event_id": "80318",
+        "fda_code": "GDW",
+        "fda_post_date": "2018-07-18",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -61
+      },
+      {
+        "pair_no": 5,
+        "agency": "Health_Canada",
+        "fda_event_id": "79974",
+        "fda_code": "GDW",
+        "fda_post_date": "2018-05-16",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -5
+      },
+      {
+        "pair_no": 6,
+        "agency": "Health_Canada",
+        "fda_event_id": "80066",
+        "fda_code": "LFL",
+        "fda_post_date": "2018-06-06",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -19
+      },
+      {
+        "pair_no": 7,
+        "agency": "Health_Canada",
         "fda_event_id": "80423",
         "fda_code": "GDW",
         "fda_post_date": "2018-07-19",
         "is_enforcement_proxy": false,
-        "lag_vs_fda_post_days": -69
+        "lag_vs_fda_post_days": -43
       },
       {
-        "pair_no": 2,
+        "pair_no": 8,
+        "agency": "Health_Canada",
+        "fda_event_id": "81773",
+        "fda_code": "GDW",
+        "fda_post_date": "2019-01-16",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -7
+      },
+      {
+        "pair_no": 9,
+        "agency": "Health_Canada",
+        "fda_event_id": "82539",
+        "fda_code": "GDW",
+        "fda_post_date": "2019-05-22",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -40
+      },
+      {
+        "pair_no": 10,
+        "agency": "Health_Canada",
+        "fda_event_id": "82950",
+        "fda_code": "GDW",
+        "fda_post_date": "2019-06-26",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -19
+      },
+      {
+        "pair_no": 11,
         "agency": "Health_Canada",
         "fda_event_id": "84032",
         "fda_code": "FZP",
@@ -445,16 +560,61 @@
         "lag_vs_fda_post_days": -26
       },
       {
-        "pair_no": 3,
+        "pair_no": 12,
+        "agency": "Health_Canada",
+        "fda_event_id": "84280",
+        "fda_code": "FZP",
+        "fda_post_date": "2019-12-18",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -19
+      },
+      {
+        "pair_no": 13,
+        "agency": "Health_Canada",
+        "fda_event_id": "86214",
+        "fda_code": "GDW",
+        "fda_post_date": "2020-10-07",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -33
+      },
+      {
+        "pair_no": 14,
+        "agency": "Health_Canada",
+        "fda_event_id": "86886",
+        "fda_code": "GDW",
+        "fda_post_date": "2021-01-06",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -13
+      },
+      {
+        "pair_no": 15,
+        "agency": "Health_Canada",
+        "fda_event_id": "88434",
+        "fda_code": "LFL",
+        "fda_post_date": "2021-09-01",
+        "is_enforcement_proxy": true,
+        "lag_vs_fda_post_days": -26
+      },
+      {
+        "pair_no": 16,
         "agency": "Health_Canada",
         "fda_event_id": "90362",
         "fda_code": "GAG",
         "fda_post_date": "2022-07-13",
         "is_enforcement_proxy": true,
-        "lag_vs_fda_post_days": -36
+        "lag_vs_fda_post_days": -33
       },
       {
-        "pair_no": 4,
+        "pair_no": 17,
+        "agency": "Health_Canada",
+        "fda_event_id": "92212",
+        "fda_code": "FZP",
+        "fda_post_date": "2023-05-30",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -19
+      },
+      {
+        "pair_no": 18,
         "agency": "Health_Canada",
         "fda_event_id": "93071",
         "fda_code": "LFL",
@@ -463,7 +623,7 @@
         "lag_vs_fda_post_days": -13
       },
       {
-        "pair_no": 5,
+        "pair_no": 19,
         "agency": "Health_Canada",
         "fda_event_id": "93735",
         "fda_code": "GDW",
@@ -472,7 +632,16 @@
         "lag_vs_fda_post_days": -30
       },
       {
-        "pair_no": 6,
+        "pair_no": 20,
+        "agency": "Health_Canada",
+        "fda_event_id": "95950",
+        "fda_code": "LFL",
+        "fda_post_date": "2025-01-21",
+        "is_enforcement_proxy": false,
+        "lag_vs_fda_post_days": -18
+      },
+      {
+        "pair_no": 21,
         "agency": "Health_Canada",
         "fda_event_id": "96750",
         "fda_code": "GDW",
@@ -481,7 +650,7 @@
         "lag_vs_fda_post_days": -18
       },
       {
-        "pair_no": 7,
+        "pair_no": 22,
         "agency": "Health_Canada",
         "fda_event_id": "97694",
         "fda_code": "NLQ",
@@ -490,16 +659,16 @@
         "lag_vs_fda_post_days": -47
       },
       {
-        "pair_no": 8,
+        "pair_no": 23,
         "agency": "Health_Canada",
-        "fda_event_id": "98188",
-        "fda_code": "LFL",
-        "fda_post_date": "2026-02-17",
+        "fda_event_id": "98871",
+        "fda_code": "OCW",
+        "fda_post_date": "2026-06-01",
         "is_enforcement_proxy": false,
-        "lag_vs_fda_post_days": -48
+        "lag_vs_fda_post_days": -38
       },
       {
-        "pair_no": 9,
+        "pair_no": 24,
         "agency": "UK_MHRA",
         "fda_event_id": "72285",
         "fda_code": "LFL",
@@ -508,7 +677,7 @@
         "lag_vs_fda_post_days": -38
       },
       {
-        "pair_no": 10,
+        "pair_no": 25,
         "agency": "UK_MHRA",
         "fda_event_id": "72749",
         "fda_code": "GDW",
@@ -517,7 +686,7 @@
         "lag_vs_fda_post_days": -59
       },
       {
-        "pair_no": 11,
+        "pair_no": 26,
         "agency": "UK_MHRA",
         "fda_event_id": "73181",
         "fda_code": "FZP",
@@ -526,7 +695,7 @@
         "lag_vs_fda_post_days": -2
       },
       {
-        "pair_no": 12,
+        "pair_no": 27,
         "agency": "UK_MHRA",
         "fda_event_id": "73737",
         "fda_code": "FZP",
@@ -535,7 +704,7 @@
         "lag_vs_fda_post_days": -25
       },
       {
-        "pair_no": 13,
+        "pair_no": 28,
         "agency": "UK_MHRA",
         "fda_event_id": "86214",
         "fda_code": "GDW",
@@ -544,7 +713,7 @@
         "lag_vs_fda_post_days": -36
       },
       {
-        "pair_no": 14,
+        "pair_no": 29,
         "agency": "UK_MHRA",
         "fda_event_id": "86886",
         "fda_code": "GDW",
@@ -553,16 +722,16 @@
         "lag_vs_fda_post_days": -30
       },
       {
-        "pair_no": 15,
+        "pair_no": 30,
         "agency": "UK_MHRA",
-        "fda_event_id": "87618",
+        "fda_event_id": "87475",
         "fda_code": "GDW",
         "fda_post_date": "2021-04-21",
         "is_enforcement_proxy": true,
         "lag_vs_fda_post_days": -30
       },
       {
-        "pair_no": 16,
+        "pair_no": 31,
         "agency": "UK_MHRA",
         "fda_event_id": "90362",
         "fda_code": "GAG",
@@ -571,7 +740,7 @@
         "lag_vs_fda_post_days": -50
       },
       {
-        "pair_no": 17,
+        "pair_no": 32,
         "agency": "UK_MHRA",
         "fda_event_id": "95950",
         "fda_code": "LFL",
@@ -580,7 +749,7 @@
         "lag_vs_fda_post_days": -120
       },
       {
-        "pair_no": 18,
+        "pair_no": 33,
         "agency": "UK_MHRA",
         "fda_event_id": "96750",
         "fda_code": "GDW",

@@ -3,7 +3,7 @@
 Stage 1A: Complete 8-Code Disjoint openFDA Acquisition, Quarterly Dual-Clock DiD Series
 (date_of_event & date_received, 2012-Q1..2026-Q3), Oncology-Explicit & OEM-vs-Reprocessed
 Forensic Strata, 510(k) Predicate Lineage DAG (100% external ancestor resolution), and
-Federal Register Regulatory Metadata — Article 58 (P12).
+Federal Register Regulatory Metadata — Surgical Device Vigilance Audit (SURG).
 """
 import csv
 import gzip
@@ -24,7 +24,7 @@ PRIM_DIR.mkdir(parents=True, exist_ok=True)
 
 CODES_8 = ["GDW", "GAG", "LFL", "NLQ", "NUJ", "KNS", "FZP", "OCW"]
 FORBIDDEN_OVERLAP = {
-    # Hard redlines: HCC ablation / robotic / ortho / CDx (A56) / IV chemo infusion (A57)
+    # Hard redlines: HCC ablation / robotic / ortho / CDx (excluded) / IV chemo infusion (excluded)
     "GEI", "NAY", "OLO",
     "PQP", "OWD", "PLS", "MVC", "NYQ", "MVD", "PJG", "QNH", "NKF", "OWE", "PKW", "NQF", "PNK", "PZM",
     "LJT", "LJS", "FRN", "MEB", "ONB", "LHI",
@@ -32,7 +32,7 @@ FORBIDDEN_OVERLAP = {
 assert set(CODES_8).isdisjoint(FORBIDDEN_OVERLAP), "FATAL: Product code overlap detected!"
 
 S = requests.Session()
-S.headers.update({"User-Agent": "AcademicSurgicalSafetyAudit/1.0 (PanCancer-P12)"})
+S.headers.update({"User-Agent": "AcademicSurgicalSafetyAudit/1.0 (PanCancer-SURG)"})
 API_CALLS = 0
 
 
@@ -302,7 +302,7 @@ def step3_maude_census_did_and_strata():
         ev03 = openfda_event_breakdown(q_03)
         ev_doe = openfda_event_breakdown(q_doe)
         reproc = openfda_count_field(q_all, "reprocessed_and_reused_flag.exact", 10)
-        dprob = openfda_count_field(q_03, "device.device_problem.exact", 15)
+        dprob = openfda_count_field(q_03, "product_problems.exact", 15)
         pprob = openfda_count_field(q_03, "patient.patient_problems.exact", 15)
         out["per_code"][c] = {
             "all_time": all_ev,
@@ -448,7 +448,7 @@ def step3_maude_census_did_and_strata():
 def step4_federal_register_rules():
     print("[4/5] Fetching official Federal Register JSON metadata for FDA Surgical Stapler Final Rule (86 FR 56195) & ASR notices...", flush=True)
     docs = []
-    for doc_num in ["2021-21912", "2019-08260", "2024-19414"]:
+    for doc_num in ["2021-22041", "2021-22042", "2019-08260", "2024-19414"]:
         d = api_get(f"https://www.federalregister.gov/api/v1/documents/{doc_num}.json")
         if d:
             docs.append({
@@ -500,4 +500,4 @@ if __name__ == "__main__":
         step2_lineage_and_ancestors(k_list)
     step3_maude_census_did_and_strata()
     step4_federal_register_rules()
-    print(f"[DONE 01a P12] Finished in {time.time() - t0:.1f}s (API calls={API_CALLS})", flush=True)
+    print(f"[DONE 01a SURG] Finished in {time.time() - t0:.1f}s (API calls={API_CALLS})", flush=True)

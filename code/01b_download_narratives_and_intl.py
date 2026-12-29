@@ -2,7 +2,7 @@
 """
 Stage 1B: Stratified Real Case-Level MAUDE Narratives (8 Disjoint Codes, limit=200 batches),
 UK MHRA Field Safety Notices (GOV.UK Search & Content APIs), Health Canada Medical Device
-Recalls (category:144), and Cryptographic SHA-256 Sealing — Article 58 (P12).
+Recalls (category:144), and Cryptographic SHA-256 Sealing — Surgical Device Vigilance Audit (SURG).
 """
 import gzip
 import hashlib
@@ -25,7 +25,7 @@ VER_DIR.mkdir(parents=True, exist_ok=True)
 
 CODES_8 = ["GDW", "GAG", "LFL", "NLQ", "NUJ", "KNS", "FZP", "OCW"]
 S = requests.Session()
-S.headers.update({"User-Agent": "AcademicSurgicalSafetyAudit/1.0 (PanCancer-P12)"})
+S.headers.update({"User-Agent": "AcademicSurgicalSafetyAudit/1.0 (PanCancer-SURG)"})
 
 
 def get_json(url: str, params: dict = None, timeout: int = 35):
@@ -56,7 +56,7 @@ def extract_narrative_record(raw: dict, tag: str) -> dict:
         for pp in (p.get("patient_problems") or []):
             if pp:
                 pprobs.append(str(pp))
-    dprobs = [str(dp) for dp in (raw.get("device_problem") or d0.get("device_problem") or []) if dp]
+    dprobs = [str(dp) for dp in (raw.get("product_problems") or raw.get("device_problem") or d0.get("device_problem") or []) if dp]
     texts = []
     for t in (raw.get("mdr_text") or []):
         tt = (t.get("text_type_code") or "").strip()
@@ -129,11 +129,14 @@ def step1_download_narratives():
     print(f"  Saved {out_path.name}: {len(dedup):,} deduplicated real narratives", flush=True)
 
 
-def classify_p12_family(txt: str) -> str:
+def classify_surg_family(txt: str) -> str:
     t = txt.lower()
+    # Guard against non-surgical false positives (Contour diabetes strips/app, body contouring, MRI, consumer tools, food/vehicle recalls)
+    if any(ex in t for ex in ["blood glucose", "diabetes app", "body contouring", "airis vento", "brad nailer", "motorhome", "vehicle recall", "food recall", "apricot kernel", "holy basil", "vacutainer", "alaris", "alinity", "trephine"]):
+        return ""
     if any(x in t for x in ["reprocessed", "stryker sustainability", "sterilmed", "renewal", "innovative health", "vanguard"]) and any(x in t for x in ["harmonic", "ultrasonic", "sonicision", "ligasure", "enseal", "electrosurg", "laparoscopic"]):
         return "Reprocessed_Energy"
-    if any(x in t for x in ["echelon", "endo gia", "signia", "tri-staple", "proximate", "contour", "dst series", "eea ", "circular stapler", "linear stapler", "surgical stapler", "stapling", "reload", "staple cartridge", "powered stapler"]):
+    if any(x in t for x in ["echelon", "endo gia", "signia", "tri-staple", "proximate", "contour curved cutter", "dst series", "eea ", "circular stapler", "linear stapler", "surgical stapler", "stapling", "reload", "staple cartridge", "powered stapler"]):
         return "Surgical_Stapler_GDW_GAG"
     if any(x in t for x in ["harmonic", "sonicision", "thunderbeat", "ultrasonic shear", "ultrasonic scalpel", "ultrasonic surgical", "lotus ultrasonic"]):
         return "Ultrasonic_LFL"
@@ -198,7 +201,7 @@ def step2_uk_mhra_fsns():
                 ln = line.strip()
                 if len(ln) < 25:
                     continue
-                fam = classify_p12_family(ln)
+                fam = classify_surg_family(ln)
                 if not fam:
                     continue
                 # Extract MHRA ref if present
@@ -218,7 +221,7 @@ def step2_uk_mhra_fsns():
         else:
             plain = re.sub(r"<[^>]+>", " ", body)
             plain = re.sub(r"\s+", " ", plain).strip()
-            fam = classify_p12_family(doc_tit + " " + plain[:800])
+            fam = classify_surg_family(doc_tit + " " + plain[:800])
             if fam:
                 ek = f"{pub_dt}|{link}"
                 if ek not in seen_entry:
@@ -233,7 +236,7 @@ def step2_uk_mhra_fsns():
                     })
         time.sleep(0.12)
 
-    out_uk = VAL_DIR / "uk_mhra_p12_fsns.json"
+    out_uk = VAL_DIR / "uk_mhra_surgical_fsns.json"
     out_uk.write_text(json.dumps({
         "fetched_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "candidate_docs_scanned": len(cand_paths),
@@ -281,29 +284,57 @@ def step3_health_canada_recalls():
             tit = re.sub(r"\s+", " ", tit)
             plain = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", html, flags=re.S | re.I)
             plain = re.sub(r"\s+", " ", plain).strip()
-            fam = classify_p12_family(tit + " " + plain[:1200])
+            fam = classify_surg_family(tit + " " + plain[:1200])
             if not fam:
                 continue
-            # Extract recall date (YYYY-MM-DD) & ID
-            m_dt = re.search(r"(?:Published|Last updated|Recall date|Date)[^0-9]{0,20}(20\d{2}-\d{2}-\d{2})", plain, re.I)
-            if not m_dt:
-                m_dt = re.search(r"(20\d{2}-\d{2}-\d{2})", tit + " " + plain[:1500])
-            dt_s = m_dt.group(1) if m_dt else ""
+            # Exclude non-medical recalls (Vehicle, Food, Consumer products)
+            if any(k in plain for k in ("Vehicle recall", "Food recall", "Consumer product recall")) or "medical device" not in plain.lower():
+                continue
+            # Strictly extract original Posting date / Original published date / dcterms.issued (NEVER Last updated!)
+            m_post = re.search(r"Posting date:\s*([A-Za-z]+ \d{1,2}, 20\d{2}|20\d{2}-\d{2}-\d{2})", plain, re.I)
+            m_orig = re.search(r"Original published date:\s*(20\d{2}-\d{2}-\d{2}|[A-Za-z]+ \d{1,2}, 20\d{2})", plain, re.I)
+            m_iss = re.search(r'<meta name="dcterms\.issued" content="(20\d{2}-\d{2}-\d{2})"', html, re.I)
+            dt_s = ""
+            for m_cand in (m_post, m_orig, m_iss):
+                if m_cand:
+                    raw_d = m_cand.group(1).strip()
+                    for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
+                        try:
+                            dt_s = datetime.strptime(raw_d, fmt).strftime("%Y-%m-%d")
+                            break
+                        except ValueError:
+                            pass
+                    if dt_s:
+                        break
+            m_start = re.search(r"(?:Starting date|Recall [Ss]tart [Dd]ate|Recall date)[:\s]+([A-Za-z]+ \d{1,2}, 20\d{2}|20\d{2}-\d{2}-\d{2})", plain)
+            start_s = ""
+            if m_start:
+                for fmt in ("%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"):
+                    try:
+                        start_s = datetime.strptime(m_start.group(1).strip(), fmt).strftime("%Y-%m-%d")
+                        break
+                    except ValueError:
+                        pass
             m_id = re.search(r"Identification number[^A-Z0-9]{0,15}([A-Z0-9\-]+)", plain, re.I)
             rec_id = m_id.group(1) if m_id else u.rsplit("/", 1)[-1]
+            m_brand = re.search(r"Brand\(s\)\s+(.{2,80}?)(?:\s+Last updated|\s+Summary)", plain)
+            m_comp = re.search(r"Companies\s+(.{2,100}?)(?:\s+Published by|\s+Audience)", plain)
+            comp = (m_brand.group(1) if m_brand else "") or (m_comp.group(1) if m_comp else "")
             records.append({
                 "identification_number": rec_id,
                 "date": dt_s,
+                "start_date": start_s,
+                "company": comp.strip(),
                 "title": tit,
                 "url": u,
                 "device_family": fam,
-                "text_excerpt": plain[:600],
+                "text_excerpt": plain[:1200],
             })
         except Exception:
             continue
         time.sleep(0.18)
 
-    out_hc = VAL_DIR / "health_canada_p12_recalls.json"
+    out_hc = VAL_DIR / "health_canada_surgical_recalls.json"
     out_hc.write_text(json.dumps({
         "fetched_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "candidate_urls_scanned": len(cand_urls),
@@ -317,7 +348,7 @@ def seal_sha256():
     files = sorted([p for p in RAW_DIR.rglob("*") if p.is_file() and p.name != "SHA256SUMS.txt"])
     lines = []
     manifest = {
-        "article": "Article 58 (P12)",
+        "article": "Surgical Device Vigilance Audit (SURG)",
         "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "n_files": len(files),
         "files": [],
@@ -341,4 +372,4 @@ if __name__ == "__main__":
     step2_uk_mhra_fsns()
     step3_health_canada_recalls()
     seal_sha256()
-    print(f"[DONE 01b P12] Finished in {time.time() - t0:.1f}s", flush=True)
+    print(f"[DONE 01b SURG] Finished in {time.time() - t0:.1f}s", flush=True)

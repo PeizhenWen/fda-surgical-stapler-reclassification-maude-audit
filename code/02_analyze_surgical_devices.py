@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Stage 1C: Master Dual-Engine Analytical Pipeline — Article 58 (P12)
+Stage 1C: Master Dual-Engine Analytical Pipeline — Surgical Device Vigilance Audit (SURG)
 Pan-Cancer Minimally Invasive Surgical Staplers (2021 FDA Class I->II Reclassification
 DiD Natural Experiment), Ultrasonic/Electrosurgical Energy Thermal Safety, OEM vs
 Reprocessed Single-Use Instruments, 510(k) Predicate-Chain Survival, 300-Case Strictly
 Decoupled Surgical Narrative Audit, and Tri-National Recall Synchronization (2003-2026).
 
 8 Strictly Disjoint FDA Product Codes:
-  GDW, GAG, LFL, NLQ, NUJ, KNS, FZP, OCW (0% overlap with GEI/NAY/OLO, A56, A57).
+  GDW, GAG, LFL, NLQ, NUJ, KNS, FZP, OCW (0% overlap with GEI/NAY/OLO, excluded, excluded).
 """
 import csv
 import gzip
@@ -41,8 +41,8 @@ VER_DIR.mkdir(parents=True, exist_ok=True)
 
 CODES_8 = ["GDW", "GAG", "LFL", "NLQ", "NUJ", "KNS", "FZP", "OCW"]
 EXCLUDED_CODES = ["GEI", "NAY", "OLO"]
-A56_CODES = ["PQP", "OWD", "PLS", "MVC", "NYQ", "MVD", "PJG", "QNH", "NKF", "OWE", "PKW", "NQF", "PNK", "PZM"]
-A57_CODES = ["LJT", "LJS", "FRN", "MEB", "ONB", "LHI"]
+excluded_CODES = ["PQP", "OWD", "PLS", "MVC", "NYQ", "MVD", "PJG", "QNH", "NKF", "OWE", "PKW", "NQF", "PNK", "PZM"]
+excluded_CODES = ["LJT", "LJS", "FRN", "MEB", "ONB", "LHI"]
 
 CENSOR_DATE = date(2026, 12, 11)
 ERA_START = date(2003, 1, 1)
@@ -253,15 +253,44 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
             "p": pval,
         }
 
-    def get_bin(fit, col):
+    def get_bin(fit, col, d_frame):
         est = float(fit.params[col])
         se = float(fit.bse[col])
+        # Exact grouped-binomial Pearson chi-square overdispersion matching R family=quasibinomial()
+        n_tr = d_frame["total"].values.astype(float)
+        y_ev = d_frame["harm"].values.astype(float)
+        p_hat = np.clip(fit.mu, 1e-12, 1.0 - 1e-12)
+        chi2_p = float(np.sum(((y_ev - n_tr * p_hat) ** 2) / (n_tr * p_hat * (1.0 - p_hat))))
+        df_r = int(fit.df_resid)
+        phi = chi2_p / max(1, df_r)
+        se_qb = se * math.sqrt(max(phi, 1e-12))
+        t_qb = est / se_qb
+        p_qb = float(2.0 * stats.t.sf(abs(t_qb), df=df_r))
+        t_crit = float(stats.t.ppf(0.975, df=df_r))
         return {
             "log_or": est, "or": float(math.exp(est)),
             "ci_low": float(math.exp(est - 1.96 * se)),
             "ci_high": float(math.exp(est + 1.96 * se)),
             "se": se, "p": float(fit.pvalues[col]),
+            "qb_dispersion": float(phi),
+            "qb_se": float(se_qb),
+            "qb_ci_low": float(math.exp(est - t_crit * se_qb)),
+            "qb_ci_high": float(math.exp(est + t_crit * se_qb)),
+            "qb_p": p_qb,
+            "df_resid": df_r,
         }
+
+    def get_paired_pretrend(pre_df):
+        t_p = pre_df[pre_df["treat"] == 1][["quarter", "q_idx", "harm_pct"]].copy()
+        c_p = pre_df[pre_df["treat"] == 0][["quarter", "harm_pct"]].copy()
+        mg_p = t_p.merge(c_p, on="quarter", suffixes=("_t", "_c")).sort_values("q_idx").reset_index(drop=True)
+        mg_p["diff_pct"] = mg_p["harm_pct_t"] - mg_p["harm_pct_c"]
+        Xp_pair = sm.add_constant(mg_p[["q_idx"]])
+        fit_pair = sm.OLS(mg_p["diff_pct"], Xp_pair).fit(cov_type="HAC", cov_kwds={"maxlags": 4, "use_correction": True}, use_t=True)
+        res_p = get_ols(fit_pair, "q_idx")
+        res_p["n_paired_qtr"] = int(len(mg_p))
+        res_p["df_resid"] = int(fit_pair.df_resid)
+        return res_p
 
     if is_two_period:
         d["p_post"] = (d["period"] == "post_policy").astype(float)
@@ -274,6 +303,7 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
         pre["tr_q"] = pre["treat"] * pre["q_idx"]
         Xp = sm.add_constant(pre[["treat", "q_idx", "tr_q"]])
         pre_ols = sm.OLS(pre["harm_pct"], Xp).fit(cov_type="HAC", cov_kwds={"maxlags": 4, "use_correction": True})
+        pre_paired = get_paired_pretrend(pre)
         d["log_harm"] = np.log(np.maximum(d["harm"].values, 1.0))
         hc_ols = sm.OLS(d["log_harm"], X).fit(cov_type="HAC", cov_kwds={"maxlags": 4, "use_correction": True})
         era_means = {}
@@ -292,8 +322,9 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
         return {
             "n_obs": int(len(d)), "era_means": era_means,
             "ols_hac_post": get_ols(ols, "tr_post"),
-            "binom_post": get_bin(bglm, "tr_post"),
+            "binom_post": get_bin(bglm, "tr_post", d),
             "pretrend_interaction": get_ols(pre_ols, "tr_q"),
+            "pretrend_paired_hac": pre_paired,
             "log_harm_post": get_ols(hc_ols, "tr_post"),
         }
 
@@ -310,6 +341,7 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
     pre["tr_q"] = pre["treat"] * pre["q_idx"]
     Xp = sm.add_constant(pre[["treat", "q_idx", "tr_q"]])
     pre_ols = sm.OLS(pre["harm_pct"], Xp).fit(cov_type="HAC", cov_kwds={"maxlags": 4, "use_correction": True})
+    pre_paired = get_paired_pretrend(pre)
     d["log_malf"] = np.log(np.maximum(d["Malfunction"].values, 1.0))
     vol_ols = sm.OLS(d["log_malf"], X).fit(cov_type="HAC", cov_kwds={"maxlags": 4, "use_correction": True})
     d["log_harm"] = np.log(np.maximum(d["harm"].values, 1.0))
@@ -334,9 +366,10 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
         "ols_hac_treat_base": get_ols(ols, "treat"),
         "ols_hac_trans": get_ols(ols, "tr_trans"),
         "ols_hac_post": get_ols(ols, "tr_post"),
-        "binom_trans": get_bin(bglm, "tr_trans"),
-        "binom_post": get_bin(bglm, "tr_post"),
+        "binom_trans": get_bin(bglm, "tr_trans", d),
+        "binom_post": get_bin(bglm, "tr_post", d),
         "pretrend_interaction": get_ols(pre_ols, "tr_q"),
+        "pretrend_paired_hac": pre_paired,
         "log_malf_trans": get_ols(vol_ols, "tr_trans"),
         "log_malf_post": get_ols(vol_ols, "tr_post"),
         "log_harm_trans": get_ols(hc_ols, "tr_trans"),
@@ -345,16 +378,16 @@ def fit_python_did(df_sub: pd.DataFrame) -> dict:
 
 
 def main():
-    print("=== Article 58 (P12) Master Dual-Engine Analysis ===", flush=True)
+    print("=== Surgical Device Vigilance Audit (SURG) Master Dual-Engine Analysis ===", flush=True)
 
     # ------------------------------------------------------------------
     # 0. Disjointness Proof & Load All Real Public Data
     # ------------------------------------------------------------------
     ov_excl = set(CODES_8) & set(EXCLUDED_CODES)
-    ov_a56 = set(CODES_8) & set(A56_CODES)
-    ov_a57 = set(CODES_8) & set(A57_CODES)
+    ov_a56 = set(CODES_8) & set(excluded_CODES)
+    ov_a57 = set(CODES_8) & set(excluded_CODES)
     assert len(ov_excl) == 0 and len(ov_a56) == 0 and len(ov_a57) == 0, "Code overlap violation!"
-    print("[0/8] Disjointness proof PASSED (0 overlap vs GEI/NAY/OLO, A56, A57)", flush=True)
+    print("[0/8] Disjointness proof PASSED (0 overlap vs GEI/NAY/OLO, excluded, excluded)", flush=True)
 
     with open(PRIM_DIR / "fda_classification_8codes.json") as f:
         cls_data = json.load(f)
@@ -372,9 +405,9 @@ def main():
         fr_data = json.load(f)
     with gzip.open(PRIM_DIR / "fda_maude_narratives_8codes.json.gz", "rt", encoding="utf-8") as f:
         narr_data = json.load(f)
-    with open(VAL_DIR / "uk_mhra_p12_fsns.json") as f:
+    with open(VAL_DIR / "uk_mhra_surgical_fsns.json") as f:
         mhra_data = json.load(f)
-    with open(VAL_DIR / "health_canada_p12_recalls.json") as f:
+    with open(VAL_DIR / "health_canada_surgical_recalls.json") as f:
         hc_data = json.load(f)
 
     k_list = k510_data["results"]
@@ -596,7 +629,7 @@ def main():
               f"Binom OR={rr['binom_post']['or']:.3f} (p={rr['binom_post']['p']:.4g}) | "
               f"LogHarmCount={rr['log_harm_post']['est']:+.2f} (exp={math.exp(rr['log_harm_post']['est']):.2f}x, p={rr['log_harm_post']['p']:.4g})", flush=True)
 
-    pd.DataFrame(did_panel_rows).to_csv(RES_DIR / "p12_did_quarterly_panel.csv", index=False)
+    pd.DataFrame(did_panel_rows).to_csv(RES_DIR / "surgical_did_quarterly_panel.csv", index=False)
 
     # Print headline DiD results
     for sp in ("primary_doe_stap_vs_lflfzp", "audit_rec_stap_vs_lflfzp", "sens_doe_washout2019"):
@@ -657,7 +690,7 @@ def main():
         c2_results[nm] = res
         c2_csv.append({"name": nm, "a": a, "b": b, "c": c_, "d": d})
         print(f"  2x2 {nm}: {res['rate_exp_pct']:.2f}% vs {res['rate_ref_pct']:.2f}%, OR={res['logit_or']:.2f} ({res['ci_low']:.2f}-{res['ci_high']:.2f}), P={res['fisher_p']:.4g}", flush=True)
-    pd.DataFrame(c2_csv).to_csv(RES_DIR / "p12_2x2_contrasts.csv", index=False)
+    pd.DataFrame(c2_csv).to_csv(RES_DIR / "surgical_2x2_contrasts.csv", index=False)
 
     # Oncology-Explicit DiD OR (ratio of post/pre ORs: Stapler Onco vs Control Onco)
     s_onco_pre = fs["STAP_doe_onco_pre_2012_2019Q2"]
@@ -882,9 +915,9 @@ def main():
                 })
 
     sdf = pd.DataFrame(cohort_rows)
-    sdf.to_csv(RES_DIR / "p12_510k_survival.csv", index=False)
-    pd.DataFrame(ag_rows).to_csv(RES_DIR / "p12_510k_ag_recurrent.csv", index=False)
-    pd.DataFrame(tv_rows).to_csv(RES_DIR / "p12_510k_tv_direct.csv", index=False)
+    sdf.to_csv(RES_DIR / "surgical_510k_survival.csv", index=False)
+    pd.DataFrame(ag_rows).to_csv(RES_DIR / "surgical_510k_ag_recurrent.csv", index=False)
+    pd.DataFrame(tv_rows).to_csv(RES_DIR / "surgical_510k_tv_direct.csv", index=False)
 
     # Fit Python lifelines Cox models matching R coxph (robust/cluster SE + Efron ties, GDW+GAG pooled as code_grp to eliminate zero-event GAG separation!)
     sdf["code_grp"] = sdf["product_code"].apply(lambda c: "GDW_GAG" if c in ("GDW", "GAG") else c)
@@ -1077,8 +1110,12 @@ def main():
         re.I,
     )
 
+    # Load real openFDA IMDRF product_problems for the 300-case audit (strictly decoupling Engine B from product_code!)
+    imdrf_dp_path = PRIM_DIR / "fda_300case_product_problems.json"
+    imdrf_dp_300 = json.loads(imdrf_dp_path.read_text(encoding="utf-8")).get("product_problems_by_mdr_key", {}) if imdrf_dp_path.exists() else {}
+
     def engine_a_text_only(rec: dict) -> tuple:
-        """Engine A: Pure verbatim Event-Description NLP (reads ONLY mdr_text; ZERO FDA codes/event_type)."""
+        """Engine A: Pure verbatim Event-Description NLP (reads ONLY Event Description text; ZERO FDA metadata/brand_name/event_type)."""
         ev_txt = extract_event_desc(rec.get("mdr_text") or "")
         cleaned = NEG_CLIN_RE.sub(" [NEGATED] ", ev_txt)
         explicit_no_harm = bool(NO_HARM_RE.search(ev_txt))
@@ -1086,21 +1123,23 @@ def main():
         hard_ov = bool(HARD_CLIN_OVERRIDE_RE.search(cleaned))
         harm_a = 1 if (hard_ov or (has_harm_txt and not explicit_no_harm)) else 0
 
-        low = (ev_txt + " " + (rec.get("brand_name") or "")).lower()
-        if any(k in low for k in ["thermal", "burn", "charr", "arcing", "overheat", "hot tip", "insulation", "stayed hot"]):
+        low = ev_txt.lower()
+        if any(k in low for k in ["thermal", "burn", "charr", "arcing", "overheat", "hot tip", "insulation", "stayed hot", "spark"]):
             mech_a = "Thermal_Energy_Burn"
-        elif any(k in low for k in ["blade broke", "tip broke", "broken blade", "broken tip", "jaw broke", "fractur", "broke off", "snapped", "fell into", "detached", "fragment", "retained", "needle broke"]):
+        elif any(k in low for k in ["blade broke", "tip broke", "broken blade", "broken tip", "jaw broke", "fractur", "broke off", "snapped", "fell into", "detached", "detach", "fragment", "retained", "needle broke", "broke in", "broken", "separated", "separation", "fell apart", "piece fell", "tip came off"]):
             mech_a = "Blade_Tip_Mechanical_Fracture"
-        elif any(k in low for k in ["staple", "misfir", "malform", "reload", "cartridge", "anvil", "did not fire", "failed to fire", "locked on tissue", "jammed", "echelon", "endo gia", "signia", "eea"]):
+        elif any(k in low for k in ["staple", "misfir", "malform", "reload", "cartridge", "anvil", "did not fire", "failed to fire", "locked on tissue", "jammed", "interlock"]):
             mech_a = "Stapler_Misfire_Malformation"
         elif any(k in low for k in ["clip", "hem-o-lok", "scissoring", "dislodg", "migrat", "applier", "ligaclip"]):
             mech_a = "Clip_Failure_Migration"
+        elif any(k in low for k in ["suture", "suturing", "overstitch", "endo stitch", "endostitch", "cinch", "helix", "needle", "tack", "tacker", "absorbatack", "anchor"]):
+            mech_a = "Endoscopic_Suturing_Approximation"
         else:
             mech_a = "Other_Mechanical_Use"
         return harm_a, mech_a
 
     def engine_b_structured_regulatory(rec: dict) -> tuple:
-        """Engine B: Strictly decoupled structured FDA IMDRF patient_problems (purged!) + device_problems.
+        """Engine B: Strictly decoupled structured FDA IMDRF patient_problems (purged!) + IMDRF product_problems (ZERO product_code hardcoding!).
         Fallback clinical rubric is used ONLY when patient_problems is completely empty (pre-IMDRF era)."""
         raw_pp = rec.get("patient_problems") or []
         clean_pp = [p.strip() for p in raw_pp if p.strip() and not NON_HARM_PPROB_RE.search(p.strip())]
@@ -1122,17 +1161,20 @@ def main():
             ))
             harm_b = 1 if (op_esc and not no_h) else 0
 
-        # Mechanism B: structured FDA device_problems + product_code domain (strictly independent of Engine A text!)
-        dp_blob = " ".join(rec.get("device_problems") or []).lower()
-        pc = rec.get("product_code", "")
-        if any(k in dp_blob for k in ["thermal", "overheat", "burn", "electrical", "arcing", "insulation", "spark", "shock", "energy", "high temperature"]):
+        # Mechanism B: strictly structured FDA IMDRF product_problems (ZERO product_code leakage!)
+        k_id = str(rec.get("mdr_report_key") or "")
+        dps = imdrf_dp_300.get(k_id) or rec.get("device_problems") or []
+        dp_blob = " | ".join(str(x) for x in dps).lower()
+        if any(k in dp_blob for k in ["thermal", "overheat", "burn", "electrical", "arcing", "insulation", "spark", "shock", "high temperature", "melting", "charring", "energy output"]):
             mech_b = "Thermal_Energy_Burn"
-        elif any(k in dp_blob for k in ["break", "fracture", "detach", "material separation", "crack", "bent", "fragment", "foreign body", "tip", "component missing"]):
+        elif any(k in dp_blob for k in ["break", "fracture", "detach", "material separation", "crack", "fragment", "foreign body", "component missing", "component falling", "separation", "dislodg", "material deformation", "bent"]):
             mech_b = "Blade_Tip_Mechanical_Fracture"
-        elif pc in ("GDW", "GAG") or any(k in dp_blob for k in ["misfir", "staple", "jam", "fail to fire", "malform", "deploy"]):
+        elif any(k in dp_blob for k in ["staple", "misfir", "jam", "fail to fire", "malform", "fail-safe", "activation", "failure to cut", "mechanical jam"]):
             mech_b = "Stapler_Misfire_Malformation"
-        elif pc in ("FZP", "OCW") or "clip" in dp_blob:
+        elif any(k in dp_blob for k in ["clip", "migration", "expulsion"]):
             mech_b = "Clip_Failure_Migration"
+        elif any(k in dp_blob for k in ["suture", "needle", "anchoring", "tack", "fastener"]):
+            mech_b = "Endoscopic_Suturing_Approximation"
         else:
             mech_b = "Other_Mechanical_Use"
         return harm_b, mech_b, clean_pp
@@ -1173,7 +1215,7 @@ def main():
                 })
 
     aud_df = pd.DataFrame(audit_rows)
-    aud_df.to_csv(RES_DIR / "p12_300case_adjudication.csv", index=False)
+    aud_df.to_csv(RES_DIR / "surgical_300case_adjudication.csv", index=False)
     kap_harm = cohen_kappa_ac1(aud_df["engA_harm"].tolist(), aud_df["engB_harm"].tolist())
     kap_mech = cohen_kappa_ac1(aud_df["engA_mech"].tolist(), aud_df["engB_mech"].tolist())
     n_malf_aud = int((aud_df["event_type"] == "Malfunction").sum())
@@ -1186,46 +1228,134 @@ def main():
         print(f"    [{idx_m:02d}] MDR {mc['mdr_report_key']} ({mc['product_code']}, {mc['date_received']}) | PP=[{mc['clean_patient_problems']}] | {mc['excerpt'][:175]}", flush=True)
 
     # ------------------------------------------------------------------
-    # 6. Strict 1:1 OEM-Verified, Sub-Product-Concordant, Symmetric +/-120-Day Tri-National Matching
+    # 6. Strict 1:1 Same-Manufacturer/Entity, Model-Line-Concordant, Symmetric +/-120-Day Tri-National Matching
     # ------------------------------------------------------------------
-    print("[6/8] Running strict 1:1 OEM-verified, sub-product-concordant, symmetric +/-120-day tri-national matching...", flush=True)
+    print("[6/8] Running strict 1:1 same-manufacturer/entity, model-line-concordant, symmetric +/-120-day tri-national matching...", flush=True)
 
-    def extract_subproduct(txt: str) -> str:
-        t = (txt or "").lower()
-        # Strict device-family + sub-product line tag (prevents cross-product collisions!)
-        if any(k in t for k in ["echelon", "proximate", "contour", "pph", "ils ", "cdh", "tlc", "tx ", "ntlc", "linear cutter", "circular stapler", "intraluminal stapler", "endo gia", "signia", "tri-staple", "eea ", "dst series", "ta ", "gia ", "powered stapler", "surgical stapler", "stapling", "reload", "staple cartridge", "sureform"]):
-            if any(k in t for k in ["echelon", "proximate", "contour", "cdh", "ils ", "ntlc", "tlc", "pph", "ethicon"]):
-                return "STAPLER_ETHICON"
-            if any(k in t for k in ["endo gia", "signia", "tri-staple", "eea", "dst", "covidien", "medtronic", "ta ", "gia "]):
-                return "STAPLER_MEDTRONIC"
-            if "sureform" in t or "intuitive" in t:
-                return "STAPLER_INTUITIVE"
-            return "STAPLER_OTHER"
-        if any(k in t for k in ["harmonic", "ethicon ultrasonic"]):
-            return "ULTRASONIC_HARMONIC"
-        if any(k in t for k in ["sonicision"]):
-            return "ULTRASONIC_SONICISION"
-        if any(k in t for k in ["thunderbeat", "sono surg", "sonosurg"]):
-            return "ULTRASONIC_OLYMPUS"
-        if any(k in t for k in ["ligasure"]):
-            return "ENERGY_LIGASURE"
-        if any(k in t for k in ["enseal"]):
-            return "ENERGY_ENSEAL"
-        if any(k in t for k in ["hem-o-lok", "hemolok", "weck"]):
-            return "CLIP_HEMOLOK"
-        if any(k in t for k in ["ligaclip", "endopath", "ethicon clip"]):
-            return "CLIP_LIGACLIP"
-        if any(k in t for k in ["endo clip", "endoclip", "autosuture clip"]):
-            return "CLIP_MEDTRONIC"
-        if any(k in t for k in ["clip applier", "ligation clip", "vascular clip"]):
-            return "CLIP_OTHER"
-        if any(k in t for k in ["ultrasonic"]):
-            return "ULTRASONIC_OTHER"
-        if any(k in t for k in ["electrosurg", "vessel seal", "bipolar", "monopolar", "valleylab"]):
-            return "ENERGY_OTHER"
+    def norm_mfr_tri(name: str) -> str:
+        s = (name or "").upper()
+        for alias, canon in [
+            ("STRYKER SUSTAINABILITY", "REPROC_STRYKER_SUST"),
+            ("ASCENT HEALTHCARE", "REPROC_STRYKER_SUST"),
+            ("STERILMED", "REPROC_STERILMED"),
+            ("MEDLINE RENEWAL", "REPROC_MEDLINE"),
+            ("RENEWAL", "REPROC_MEDLINE"),
+            ("INNOVATIVE HEALTH", "REPROC_INNOVATIVE"),
+            ("VANGUARD", "REPROC_VANGUARD"),
+            ("INTUITIVE", "INTUITIVE_SURGICAL"),
+            ("DA VINCI", "INTUITIVE_SURGICAL"),
+            ("ENDOWRIST", "INTUITIVE_SURGICAL"),
+            ("ETHICON", "ETHICON_JJ"),
+            ("JOHNSON", "ETHICON_JJ"),
+            ("MEGADYNE", "ETHICON_JJ"),
+            ("ENDOPATH", "ETHICON_JJ"),
+            ("HARMONIC", "ETHICON_JJ"),
+            ("ENSEAL", "ETHICON_JJ"),
+            ("PROXIMATE", "ETHICON_JJ"),
+            ("LIGAMAX", "ETHICON_JJ"),
+            ("LIGACLIP", "ETHICON_JJ"),
+            ("COVIDIEN", "MEDTRONIC_COVIDIEN"),
+            ("MEDTRONIC", "MEDTRONIC_COVIDIEN"),
+            ("TYCO", "MEDTRONIC_COVIDIEN"),
+            ("AUTOSUTURE", "MEDTRONIC_COVIDIEN"),
+            ("AUTO SUTURE", "MEDTRONIC_COVIDIEN"),
+            ("ENDO GIA", "MEDTRONIC_COVIDIEN"),
+            ("EGIA", "MEDTRONIC_COVIDIEN"),
+            ("SIGNIA", "MEDTRONIC_COVIDIEN"),
+            ("TRI-STAPLE", "MEDTRONIC_COVIDIEN"),
+            ("VALLEYLAB", "MEDTRONIC_COVIDIEN"),
+            ("LIGASURE", "MEDTRONIC_COVIDIEN"),
+            ("SONICISION", "MEDTRONIC_COVIDIEN"),
+            ("DST SERIES", "MEDTRONIC_COVIDIEN"),
+            ("EEA ", "MEDTRONIC_COVIDIEN"),
+            ("ENDO STITCH", "MEDTRONIC_COVIDIEN"),
+            ("ENDOSTITCH", "MEDTRONIC_COVIDIEN"),
+            ("OLYMPUS", "OLYMPUS"),
+            ("THUNDERBEAT", "OLYMPUS"),
+            ("GYRUS", "OLYMPUS"),
+            ("TELEFLEX", "TELEFLEX_WECK"),
+            ("WECK", "TELEFLEX_WECK"),
+            ("HEM-O-LOK", "TELEFLEX_WECK"),
+            ("HORIZON", "TELEFLEX_WECK"),
+            ("APPLIED MEDICAL", "APPLIED_MEDICAL"),
+            ("AESCULAP", "B_BRAUN"),
+            ("CHALLENGER", "B_BRAUN"),
+        ]:
+            if alias in s:
+                if canon == "ETHICON_JJ" and ("STRYKER" in s or "REPROCESSED" in s):
+                    continue
+                return canon
+        return norm_mfr(name)
+
+    def extract_model_line(primary_txt: str, extra_txt: str = "") -> str:
+        # Model/catalog-line concordance prevents cross-product mismatches (e.g., Signia Curved Tip vs Tri-Staple Reinforced)
+        for txt in (primary_txt, primary_txt + " " + extra_txt):
+            t = (txt or "").lower()
+            if "signia" in t:
+                if "curved tip" in t or "small diameter" in t or "sigsdl" in t or "sigsds" in t:
+                    return "MEDTRONIC_SIGNIA_CURVED_TIP"
+                if "power handle" in t or "sigphandle" in t:
+                    return "MEDTRONIC_SIGNIA_HANDLE"
+                if "reinforced" in t or "tri-staple 2.0" in t:
+                    return "MEDTRONIC_TRISTAPLE_REINFORCED"
+                return "MEDTRONIC_SIGNIA_OTHER"
+            if "tri-staple 2.0" in t and "reinforced" in t:
+                return "MEDTRONIC_TRISTAPLE_REINFORCED"
+            if "endowrist" in t and "stapler" in t:
+                return "INTUITIVE_ENDOWRIST_STAPLER"
+            if "echelon" in t:
+                if "gst" in t or "gripping surface" in t:
+                    return "ETHICON_ECHELON_GST"
+                if "vascular" in t or "vasecr" in t:
+                    return "ETHICON_ECHELON_VASCULAR"
+                return "ETHICON_ECHELON_OTHER"
+            if any(k in t for k in ("proximate", "endopath ils", "cdh21", "cdh25", "cdh29", "pph01", "pph03", "intraluminal stapler")):
+                if "pph" in t or "hcs" in t or "hemorrhoid" in t:
+                    return "ETHICON_PROXIMATE_PPH_HCS"
+                return "ETHICON_PROXIMATE_ILS"
+            if "eea" in t or ("circular stapler" in t and ("covidien" in t or "medtronic" in t or "dst" in t)):
+                if "hemorrhoid" in t or "hem33" in t:
+                    return "MEDTRONIC_EEA_HEMORRHOID"
+                return "MEDTRONIC_EEA_CIRCULAR"
+            if re.search(r"\bta\b|ta™|ta\s+auto\s*suture|ta\s+autosuture|ta30v", t):
+                return "MEDTRONIC_TA_VASCULAR"
+            if "endo gia" in t or "egia" in t:
+                if "tri-staple" in t or "egia45" in t or "egia30" in t or "egia60" in t:
+                    return "MEDTRONIC_ENDOGIA_TRISTAPLE"
+                return "MEDTRONIC_ENDOGIA_UNIVERSAL"
+            if "endo stitch" in t or "endostitch" in t or "polysorb" in t:
+                return "MEDTRONIC_ENDO_STITCH"
+            if "harmonic" in t:
+                if "focus" in t or "har9f" in t:
+                    return "ULTRASONIC_HARMONIC_FOCUS"
+                if "hd 1000" in t or "hd1000" in t:
+                    return "ULTRASONIC_HARMONIC_HD1000"
+                if "ace+7" in t or "ace+ 7" in t:
+                    return "ULTRASONIC_HARMONIC_ACE7"
+                if "ace" in t:
+                    return "ULTRASONIC_HARMONIC_ACE"
+                return "ULTRASONIC_HARMONIC_OTHER"
+            if "thunderbeat" in t:
+                return "ULTRASONIC_THUNDERBEAT"
+            if "ligasure" in t or "ft10" in t or "valleylab" in t:
+                return "ENERGY_MEDTRONIC_LIGASURE"
+            if "enseal" in t:
+                return "ENERGY_ETHICON_ENSEAL"
+            if "hem-o-lok" in t or "hemolok" in t or "autoendo5" in t or "auto endo5" in t:
+                return "CLIP_TELEFLEX_HEMOLOK"
+            if "horizon" in t:
+                return "CLIP_TELEFLEX_HORIZON"
+            if "ligamax" in t or "ligaclip" in t:
+                return "CLIP_ETHICON_LIGACLIP"
+            if "challenger" in t or "ds clip" in t or "ds titanium ligation" in t:
+                return "CLIP_AESCULAP_DS"
+            if "ca090" in t or "direct drive" in t:
+                return "CLIP_APPLIED_CA090"
+            if "ca500" in t or "epix" in t:
+                return "CLIP_APPLIED_CA500"
         return "UNKNOWN"
 
-    # Build deduplicated US FDA unique recall events with clean OEM + sub-product + initiation & posting dates
+    # Build deduplicated US FDA unique recall events with clean entity + model-line + direct-vs-proxy flag
     fda_events = {}
     for r in rec_list:
         ev = str(r.get("res_event_number") or "").strip()
@@ -1234,32 +1364,41 @@ def main():
             continue
         einfo = enf_by_ev.get(ev, {})
         d_init = parse_ymd(r.get("event_date_initiated")) or parse_ymd(einfo.get("recall_initiation_date"))
-        d_post = parse_ymd(r.get("event_date_posted")) or parse_ymd(einfo.get("report_date"))
+        d_post_direct = parse_ymd(r.get("event_date_posted"))
+        d_post = d_post_direct or parse_ymd(einfo.get("report_date"))
         if not d_init or not d_post:
             continue
         firm = r.get("recalling_firm") or einfo.get("recalling_firm") or ""
-        desc = (r.get("product_description") or "") + " " + (einfo.get("product_description") or "") + " " + (r.get("reason_for_recall") or "")
-        oem = norm_mfr(firm + " " + desc[:120])
-        is_reproc_fda = oem.startswith("REPROC_") or pc in ("NLQ", "NUJ") or ("reprocessed" in desc.lower())
-        subp = extract_subproduct(desc)
+        pdesc = (r.get("product_description") or "") + " " + (einfo.get("product_description") or "")
+        rsn = r.get("reason_for_recall") or ""
+        oem = norm_mfr_tri(firm + " " + pdesc[:180])
+        is_reproc_fda = oem.startswith("REPROC_") or pc in ("NLQ", "NUJ") or ("reprocessed" in pdesc.lower())
+        subp = extract_model_line(pdesc[:220], rsn)
         if ev not in fda_events:
             fda_events[ev] = {
                 "event_id": ev, "product_code": pc, "oem": oem, "is_reproc": is_reproc_fda,
                 "subproduct": subp, "firm": firm, "d_init": d_init, "d_post": d_post,
+                "is_proxy": d_post_direct is None,
                 "fda_class": einfo.get("classification") or "",
-                "desc": re.sub(r"\s+", " ", desc).strip()[:220],
+                "desc": re.sub(r"\s+", " ", pdesc + " " + rsn).strip()[:220],
             }
+        else:
+            if d_post_direct is not None and fda_events[ev]["is_proxy"]:
+                fda_events[ev]["d_post"] = d_post_direct
+                fda_events[ev]["is_proxy"] = False
+            if fda_events[ev]["subproduct"] == "UNKNOWN" and subp != "UNKNOWN":
+                fda_events[ev]["subproduct"] = subp
 
-    # Prepare international records (UK MHRA + Health Canada)
+    # Prepare international records (UK MHRA + Health Canada verified medical-device surgical recalls)
     intl_recs = []
     for x in mhra_data.get("fsn_entries", []):
         dt = parse_ymd(x.get("pub_date"))
         if not dt:
             continue
         blob = (x.get("doc_title") or "") + " " + (x.get("excerpt") or "")
-        oem = norm_mfr(blob)
+        oem = norm_mfr_tri(blob)
         is_rep = oem.startswith("REPROC_") or ("reprocessed" in blob.lower())
-        subp = extract_subproduct(blob)
+        subp = extract_model_line(x.get("excerpt") or "", x.get("doc_title") or "")
         intl_recs.append({
             "agency": "UK_MHRA", "intl_id": str(x.get("mhra_ref") or ""),
             "pub_date": dt, "oem": oem, "is_reproc": is_rep, "subproduct": subp,
@@ -1269,10 +1408,10 @@ def main():
         dt = parse_ymd(x.get("date"))
         if not dt:
             continue
-        blob = (x.get("title") or "") + " " + (x.get("text_excerpt") or "")
-        oem = norm_mfr(blob)
-        is_rep = oem.startswith("REPROC_") or ("reprocessed" in blob.lower())
-        subp = extract_subproduct(blob)
+        blob = (x.get("company") or "") + " " + (x.get("title") or "") + " " + (x.get("affected_and_reason") or x.get("text_excerpt") or "")[:250]
+        oem = norm_mfr_tri(blob)
+        is_rep = oem.startswith("REPROC_") or ("reprocessed" in ((x.get("title") or "") + " " + (x.get("company") or "")).lower())
+        subp = extract_model_line(x.get("title") or "", (x.get("affected_and_reason") or x.get("text_excerpt") or "")[:250])
         intl_recs.append({
             "agency": "Health_Canada", "intl_id": str(x.get("identification_number") or ""),
             "pub_date": dt, "oem": oem, "is_reproc": is_rep, "subproduct": subp,
@@ -1280,7 +1419,7 @@ def main():
         })
 
     # Greedy optimal 1:1 matching per agency within SYMMETRIC [-120, +120] days of FDA initiation date!
-    # Strict OEM equality, reprocessor purity (OEM-to-OEM only, 0 refurbisher leaks), and exact sub-product concordance!
+    # Strict same-manufacturer/entity equality, reprocessor purity (0 cross-entity leaks), and exact model-line concordance!
     matched_pairs = []
     for ag in ("Health_Canada", "UK_MHRA"):
         cands = []
@@ -1318,6 +1457,7 @@ def main():
                 "fda_class": fe["fda_class"],
                 "fda_init_date": fe["d_init"].isoformat(),
                 "fda_post_date": fe["d_post"].isoformat(),
+                "is_enforcement_proxy": bool(fe["is_proxy"]),
                 "oem": fe["oem"],
                 "is_reproc": fe["is_reproc"],
                 "subproduct": fe["subproduct"],
@@ -1329,7 +1469,7 @@ def main():
             })
 
     matched_pairs.sort(key=lambda z: (z["agency"], z["fda_init_date"]))
-    pd.DataFrame(matched_pairs).to_csv(RES_DIR / "p12_trinational_pairs.csv", index=False)
+    pd.DataFrame(matched_pairs).to_csv(RES_DIR / "surgical_trinational_pairs.csv", index=False)
 
     def summarize_lags(vals):
         arr = np.array(vals, dtype=float)
@@ -1377,14 +1517,14 @@ def main():
     # ------------------------------------------------------------------
     print("[7/8] Executing independent R 4.5.3 dual-engine cross-verification...", flush=True)
     env = dict(os.environ)
-    env["R_LIBS_USER"] = os.environ.get("R_LIBS_USER", "")
-    r_cmd = ["/opt/homebrew/bin/Rscript", str(CODE_DIR / "02b_r_p12_crossverify.R"), str(RES_DIR), str(VER_DIR)]
+    env["R_LIBS_USER"] = ""
+    r_cmd = ["/opt/homebrew/bin/Rscript", str(CODE_DIR / "02b_r_crossverify.R"), str(RES_DIR), str(VER_DIR)]
     proc = subprocess.run(r_cmd, env=env, capture_output=True, text=True, check=True)
     print("  " + proc.stdout.strip(), flush=True)
     if proc.stderr.strip():
         print("  [R stderr]: " + proc.stderr.strip()[:300], flush=True)
 
-    with open(RES_DIR / "r_crossverify_p12.json") as f:
+    with open(RES_DIR / "r_crossverify.json") as f:
         r_res = json.load(f)
 
     # Write locked Python environment manifest
@@ -1412,6 +1552,10 @@ def main():
     cmp_metric("DiD_PostASR_2021Q4_HAC_est", did_results_py["post_asr_clean_2021Q4"]["ols_hac_post"]["est"], r_res["did"]["post_asr_clean_2021Q4"]["ols_hac_post"]["est"])
     cmp_metric("DiD_PostASR_180d_2022Q3_LogHarm", did_results_py["post_asr_clean_180d_2022Q3"]["log_harm_post"]["est"], r_res["did"]["post_asr_clean_180d_2022Q3"]["log_harm_post"]["est"])
     cmp_metric("DiD_PostASR_2023Q1_HAC_est", did_results_py["post_asr_clean_2023Q1_impl"]["ols_hac_post"]["est"], r_res["did"]["post_asr_clean_2023Q1_impl"]["ols_hac_post"]["est"])
+    cmp_metric("DiD_PostASR_2023Q1_QuasiBinom_SE", did_results_py["post_asr_clean_2023Q1_impl"]["binom_post"]["qb_se"], r_res["did"]["post_asr_clean_2023Q1_impl"]["binom_post"]["qb_se"])
+    cmp_metric("DiD_Audit_REC_QuasiBinom_SE", did_results_py["audit_rec_stap_vs_lflfzp"]["binom_post"]["qb_se"], r_res["did"]["audit_rec_stap_vs_lflfzp"]["binom_post"]["qb_se"])
+    cmp_metric("DiD_PostASR_2021Q4_PairedPreTrend_P", did_results_py["post_asr_clean_2021Q4"]["pretrend_paired_hac"]["p"], r_res["did"]["post_asr_clean_2021Q4"]["pretrend_paired_hac"]["p"])
+    cmp_metric("DiD_PostASR_2023Q1_PairedPreTrend_P", did_results_py["post_asr_clean_2023Q1_impl"]["pretrend_paired_hac"]["p"], r_res["did"]["post_asr_clean_2023Q1_impl"]["pretrend_paired_hac"]["p"])
 
     # OEM vs Reprocessed & Oncology 2x2 parity checks (6)
     for cname in ["nlq_vs_lfl_pure_harm", "nlq_vs_lfl_thermal_share", "nlq_vs_lfl_tipfrac_harm", "nuj_vs_kns_pure_harm", "kns_vs_lfl_thermal_harm", "stap_onco_vs_benign_harm"]:
@@ -1485,12 +1629,12 @@ def main():
         # Pillar A: Stapler Reclassification DiD Natural Experiment (10 specs)
         {"id": "M01", "domain": "Stapler Reclassification DiD", "spec": "Full-Series DOE Newey-West HAC OLS DiD (2012Q1-2026Q3, Post-Class II)", "metric": "DiD Δpp", "est": d_prim["ols_hac_post"]["est"], "ci_low": d_prim["ols_hac_post"]["ci_low"], "ci_high": d_prim["ols_hac_post"]["ci_high"], "p": d_prim["ols_hac_post"]["p"], "alignment": align_tag_diff(d_prim["ols_hac_post"]["est"], d_prim["ols_hac_post"]["p"], "lt0")},
         {"id": "M02", "domain": "Stapler Reclassification DiD", "spec": "Full-Series DOE Binom-Logit DiD (2012Q1-2026Q3, Post-Class II)", "metric": "DiD OR", "est": d_prim["binom_post"]["or"], "ci_low": d_prim["binom_post"]["ci_low"], "ci_high": d_prim["binom_post"]["ci_high"], "p": d_prim["binom_post"]["p"], "alignment": align_tag_or(d_prim["binom_post"]["or"], d_prim["binom_post"]["p"], "lt1")},
-        {"id": "M03", "domain": "Stapler Reclassification DiD", "spec": "Reporting-Clock Audit: Date-Received Binom-Logit DiD (2012Q1-2026Q3)", "metric": "DiD OR", "est": d_rec["binom_post"]["or"], "ci_low": d_rec["binom_post"]["ci_low"], "ci_high": d_rec["binom_post"]["ci_high"], "p": d_rec["binom_post"]["p"], "alignment": "Clock Audit (Signal)"},
-        {"id": "M04", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Clean-Baseline Pre-Trend Check (2019Q3-2022Q2, DOE)", "metric": "Slope Δpp/qtr", "est": d_pa22["pretrend_interaction"]["est"], "ci_low": d_pa22["pretrend_interaction"]["ci_low"], "ci_high": d_pa22["pretrend_interaction"]["ci_high"], "p": d_pa22["pretrend_interaction"]["p"], "alignment": "Parallel-Trends Held (Null)" if d_pa22["pretrend_interaction"]["p"] >= 0.05 else "Pre-Trend Divergence"},
+        {"id": "M03", "domain": "Stapler Reclassification DiD", "spec": "Reporting-Clock Audit: Date-Received Quasi-Binom DiD (2012Q1-2026Q3)", "metric": "DiD OR", "est": d_rec["binom_post"]["or"], "ci_low": d_rec["binom_post"]["qb_ci_low"], "ci_high": d_rec["binom_post"]["qb_ci_high"], "p": d_rec["binom_post"]["qb_p"], "alignment": "Clock Audit (Overdispersed NS)"},
+        {"id": "M04", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Clean Pre-Rule Paired Pre-Trend Check (2019Q3-2021Q3, DOE)", "metric": "Slope Δpp/qtr", "est": d_pa21["pretrend_paired_hac"]["est"], "ci_low": d_pa21["pretrend_paired_hac"]["ci_low"], "ci_high": d_pa21["pretrend_paired_hac"]["ci_high"], "p": d_pa21["pretrend_paired_hac"]["p"], "alignment": "No Diff. Pre-Trend Detected (Null)" if d_pa21["pretrend_paired_hac"]["p"] >= 0.05 else "Pre-Trend Divergence"},
         {"id": "M05", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Immediate Oct 2021 Rule)", "metric": "DiD Δpp", "est": d_pa21["ols_hac_post"]["est"], "ci_low": d_pa21["ols_hac_post"]["ci_low"], "ci_high": d_pa21["ols_hac_post"]["ci_high"], "p": d_pa21["ols_hac_post"]["p"], "alignment": align_tag_diff(d_pa21["ols_hac_post"]["est"], d_pa21["ols_hac_post"]["p"], "lt0")},
         {"id": "M06", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Clean-Baseline HAC OLS DiD (Post-180d Special Controls, 2022Q3+)", "metric": "DiD Δpp", "est": d_pa22["ols_hac_post"]["est"], "ci_low": d_pa22["ols_hac_post"]["ci_low"], "ci_high": d_pa22["ols_hac_post"]["ci_high"], "p": d_pa22["ols_hac_post"]["p"], "alignment": align_tag_diff(d_pa22["ols_hac_post"]["est"], d_pa22["ols_hac_post"]["p"], "lt0")},
-        {"id": "M07", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Full Implementation HAC OLS DiD (2023Q1-2026Q3, DOE)", "metric": "DiD Δpp", "est": d_pa23["ols_hac_post"]["est"], "ci_low": d_pa23["ols_hac_post"]["ci_low"], "ci_high": d_pa23["ols_hac_post"]["ci_high"], "p": d_pa23["ols_hac_post"]["p"], "alignment": align_tag_diff(d_pa23["ols_hac_post"]["est"], d_pa23["ols_hac_post"]["p"], "lt0")},
-        {"id": "M08", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Full Implementation Binom-Logit DiD (2023Q1-2026Q3, DOE)", "metric": "DiD OR", "est": d_pa23["binom_post"]["or"], "ci_low": d_pa23["binom_post"]["ci_low"], "ci_high": d_pa23["binom_post"]["ci_high"], "p": d_pa23["binom_post"]["p"], "alignment": align_tag_or(d_pa23["binom_post"]["or"], d_pa23["binom_post"]["p"], "lt1")},
+        {"id": "M07", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Post-Inventory HAC OLS DiD (2023Q1-2026Q3, DOE)", "metric": "DiD Δpp", "est": d_pa23["ols_hac_post"]["est"], "ci_low": d_pa23["ols_hac_post"]["ci_low"], "ci_high": d_pa23["ols_hac_post"]["ci_high"], "p": d_pa23["ols_hac_post"]["p"], "alignment": align_tag_diff(d_pa23["ols_hac_post"]["est"], d_pa23["ols_hac_post"]["p"], "lt0")},
+        {"id": "M08", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Post-Inventory Quasi-Binom DiD (2023Q1-2026Q3, DOE)", "metric": "DiD OR", "est": d_pa23["binom_post"]["or"], "ci_low": d_pa23["binom_post"]["qb_ci_low"], "ci_high": d_pa23["binom_post"]["qb_ci_high"], "p": d_pa23["binom_post"]["qb_p"], "alignment": align_tag_or(d_pa23["binom_post"]["or"], d_pa23["binom_post"]["qb_p"], "lt1")},
         {"id": "M09", "domain": "Stapler Reclassification DiD", "spec": "Post-ASR Absolute Harm-Count Ratio DiD (2023Q1-2026Q3, exp[β])", "metric": "Count Ratio", "est": math.exp(d_pa23["log_harm_post"]["est"]), "ci_low": math.exp(d_pa23["log_harm_post"]["ci_low"]), "ci_high": math.exp(d_pa23["log_harm_post"]["ci_high"]), "p": d_pa23["log_harm_post"]["p"], "alignment": align_tag_or(math.exp(d_pa23["log_harm_post"]["est"]), d_pa23["log_harm_post"]["p"], "lt1")},
         {"id": "M10", "domain": "Stapler Reclassification DiD", "spec": "Oncology-Explicit Subgroup DiD (2012-19Q2 vs 2021Q4-26Q3, DOE)", "metric": "DiD OR", "est": onco_did_or["did_or"], "ci_low": onco_did_or["ci_low"], "ci_high": onco_did_or["ci_high"], "p": onco_did_or["p"], "alignment": align_tag_or(onco_did_or["did_or"], onco_did_or["p"], "lt1")},
         # Pillar B: OEM vs Reprocessed Energy & Oncology-Explicit Contrasts (6 specs)
@@ -1512,10 +1656,10 @@ def main():
     ]
 
     master = {
-        "article": "Article 58 (P12)",
+        "article": "Surgical Device Vigilance Audit (SURG)",
         "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "disjointness_proof": {
-            "codes_8": CODES_8, "overlap_GEI_NAY_OLO": 0, "overlap_A56": 0, "overlap_A57": 0,
+            "codes_8": CODES_8, "overlap_GEI_NAY_OLO": 0, "overlap_excluded": 0, "overlap_excluded": 0,
         },
         "ecosystem_totals": {
             "openfda_maude_universe": maude_data.get("openfda_maude_total_all_devices", 0),

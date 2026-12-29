@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Independent R 4.5.3 Dual-Engine Cross-Verification — Article 58 (P12)
+# Independent R 4.5.3 Dual-Engine Cross-Verification — Surgical Device Vigilance Audit (SURG)
 # Cross-verifies:
 #   1. Quarterly Dual-Clock DiD (OLS + Newey-West HAC lag-4 & Binomial Logit GLM + Pre-Trend Wald)
 #   2. OEM vs Reprocessed Energy & Oncology-Explicit Stapler Exact Fisher/Logit ORs
@@ -29,7 +29,7 @@ out <- list()
 # ------------------------------------------------------------------
 # 1. Quarterly Dual-Clock DiD (Newey-West HAC lag-4 + Binomial GLM)
 # ------------------------------------------------------------------
-did_path <- file.path(res_dir, "p12_did_quarterly_panel.csv")
+did_path <- file.path(res_dir, "surgical_did_quarterly_panel.csv")
 did_df <- read.csv(did_path, stringsAsFactors = FALSE)
 
 run_did_suite <- function(df_sub) {
@@ -39,15 +39,25 @@ run_did_suite <- function(df_sub) {
   vc_hac <- NeweyWest(m_ols, lag = 4, prewhite = FALSE, adjust = TRUE)
   ct_hac <- coeftest(m_ols, vcov. = vc_hac)
 
-  # Binomial Logit GLM (exact event-weighted)
+  # Binomial Logit GLM (exact event-weighted) + Quasibinomial overdispersion correction
   m_bin <- glm(cbind(harm, total - harm) ~ treat * period, family = binomial(link = "logit"), data = df_sub)
   sm_bin <- summary(m_bin)$coefficients
+  m_qb <- glm(cbind(harm, total - harm) ~ treat * period, family = quasibinomial(link = "logit"), data = df_sub)
+  sm_qb_obj <- summary(m_qb)
+  sm_qb <- sm_qb_obj$coefficients
 
-  # Pre-trend parallel trends test (pre_asr only: 2012Q1..2019Q2)
+  # Pre-trend parallel trends test (stacked + paired-difference lag-4 HAC)
   pre_df <- df_sub[df_sub$period == "pre_asr", ]
   m_pre <- lm(harm_pct ~ treat * q_idx, data = pre_df)
   vc_pre <- NeweyWest(m_pre, lag = 4, prewhite = FALSE, adjust = TRUE)
   ct_pre <- coeftest(m_pre, vcov. = vc_pre)
+  pre_t <- pre_df[pre_df$treat == 1, c("quarter", "q_idx", "harm_pct")]
+  pre_c <- pre_df[pre_df$treat == 0, c("quarter", "harm_pct")]
+  pre_mg <- merge(pre_t, pre_c, by = "quarter", suffixes = c("_t", "_c"))
+  pre_mg <- pre_mg[order(pre_mg$q_idx), ]
+  pre_mg$diff_pct <- pre_mg$harm_pct_t - pre_mg$harm_pct_c
+  m_pre_pair <- lm(diff_pct ~ q_idx, data = pre_mg)
+  ct_pre_pair <- coeftest(m_pre_pair, vcov. = NeweyWest(m_pre_pair, lag = 4, prewhite = FALSE, adjust = TRUE))
 
   # Log Malfunction volume DiD (quantifies ASR unmasking cliff)
   df_sub$log_malf <- log(pmax(df_sub$Malfunction, 1))
@@ -65,10 +75,12 @@ run_did_suite <- function(df_sub) {
     if (!(nm %in% rownames(ct))) return(list(est = NA_real_, se = NA_real_, p = NA_real_))
     list(est = unname(ct[nm, 1]), se = unname(ct[nm, 2]), p = unname(ct[nm, 4]))
   }
-  get_bin <- function(sm, nm) {
+  get_bin <- function(sm, sm_q, disp, df_r, nm) {
     if (!(nm %in% rownames(sm))) return(list(log_or = NA_real_, or = NA_real_, se = NA_real_, p = NA_real_))
     est <- unname(sm[nm, 1]); se <- unname(sm[nm, 2])
-    list(log_or = est, or = exp(est), ci_low = exp(est - 1.96 * se), ci_high = exp(est + 1.96 * se), se = se, p = unname(sm[nm, 4]))
+    se_q <- unname(sm_q[nm, 2]); p_q <- unname(sm_q[nm, 4]); tc <- qt(0.975, df = df_r)
+    list(log_or = est, or = exp(est), ci_low = exp(est - 1.96 * se), ci_high = exp(est + 1.96 * se), se = se, p = unname(sm[nm, 4]),
+         qb_dispersion = disp, qb_se = se_q, qb_ci_low = exp(est - tc * se_q), qb_ci_high = exp(est + tc * se_q), qb_p = p_q)
   }
 
   list(
@@ -76,9 +88,10 @@ run_did_suite <- function(df_sub) {
     ols_hac_trans = get_row(ct_hac, "treat:periodtransition"),
     ols_hac_post = get_row(ct_hac, "treat:periodpost_c2"),
     ols_hac_treat_base = get_row(ct_hac, "treat"),
-    binom_trans = get_bin(sm_bin, "treat:periodtransition"),
-    binom_post = get_bin(sm_bin, "treat:periodpost_c2"),
+    binom_trans = get_bin(sm_bin, sm_qb, sm_qb_obj$dispersion, m_qb$df.residual, "treat:periodtransition"),
+    binom_post = get_bin(sm_bin, sm_qb, sm_qb_obj$dispersion, m_qb$df.residual, "treat:periodpost_c2"),
     pretrend_interaction = get_row(ct_pre, "treat:q_idx"),
+    pretrend_paired_hac = get_row(ct_pre_pair, "q_idx"),
     log_malf_trans = get_row(ct_vol, "treat:periodtransition"),
     log_malf_post = get_row(ct_vol, "treat:periodpost_c2"),
     log_harm_trans = get_row(ct_hc, "treat:periodtransition"),
@@ -96,18 +109,32 @@ for (spec_name in unique(did_df$spec)) {
     ct_hac <- coeftest(m_ols, vcov. = NeweyWest(m_ols, lag = 4, prewhite = FALSE, adjust = TRUE))
     m_bin <- glm(cbind(harm, total - harm) ~ treat * period, family = binomial(), data = sub)
     sm_bin <- summary(m_bin)$coefficients
+    m_qb <- glm(cbind(harm, total - harm) ~ treat * period, family = quasibinomial(), data = sub)
+    sm_qb_obj <- summary(m_qb)
+    sm_qb <- sm_qb_obj$coefficients
     pre_s <- sub[sub$period == "pre_policy", ]
     m_pre <- lm(harm_pct ~ treat * q_idx, data = pre_s)
     ct_pre <- coeftest(m_pre, vcov. = NeweyWest(m_pre, lag = 4, prewhite = FALSE, adjust = TRUE))
+    pre_t <- pre_s[pre_s$treat == 1, c("quarter", "q_idx", "harm_pct")]
+    pre_c <- pre_s[pre_s$treat == 0, c("quarter", "harm_pct")]
+    pre_mg <- merge(pre_t, pre_c, by = "quarter", suffixes = c("_t", "_c"))
+    pre_mg <- pre_mg[order(pre_mg$q_idx), ]
+    pre_mg$diff_pct <- pre_mg$harm_pct_t - pre_mg$harm_pct_c
+    m_pre_pair <- lm(diff_pct ~ q_idx, data = pre_mg)
+    ct_pre_pair <- coeftest(m_pre_pair, vcov. = NeweyWest(m_pre_pair, lag = 4, prewhite = FALSE, adjust = TRUE))
     sub$log_harm <- log(pmax(sub$harm, 1))
     m_hc <- lm(log_harm ~ treat * period, data = sub)
     ct_hc <- coeftest(m_hc, vcov. = NeweyWest(m_hc, lag = 4, prewhite = FALSE, adjust = TRUE))
     est_b <- unname(sm_bin["treat:periodpost_policy", 1]); se_b <- unname(sm_bin["treat:periodpost_policy", 2])
+    se_q <- unname(sm_qb["treat:periodpost_policy", 2]); p_q <- unname(sm_qb["treat:periodpost_policy", 4])
+    tc <- qt(0.975, df = m_qb$df.residual)
     out$did[[spec_name]] <- list(
       n_obs = nrow(sub),
       ols_hac_post = list(est = unname(ct_hac["treat:periodpost_policy", 1]), se = unname(ct_hac["treat:periodpost_policy", 2]), p = unname(ct_hac["treat:periodpost_policy", 4])),
-      binom_post = list(log_or = est_b, or = exp(est_b), ci_low = exp(est_b - 1.96 * se_b), ci_high = exp(est_b + 1.96 * se_b), se = se_b, p = unname(sm_bin["treat:periodpost_policy", 4])),
+      binom_post = list(log_or = est_b, or = exp(est_b), ci_low = exp(est_b - 1.96 * se_b), ci_high = exp(est_b + 1.96 * se_b), se = se_b, p = unname(sm_bin["treat:periodpost_policy", 4]),
+                        qb_dispersion = sm_qb_obj$dispersion, qb_se = se_q, qb_ci_low = exp(est_b - tc * se_q), qb_ci_high = exp(est_b + tc * se_q), qb_p = p_q),
       pretrend_interaction = list(est = unname(ct_pre["treat:q_idx", 1]), se = unname(ct_pre["treat:q_idx", 2]), p = unname(ct_pre["treat:q_idx", 4])),
+      pretrend_paired_hac = list(est = unname(ct_pre_pair["q_idx", 1]), se = unname(ct_pre_pair["q_idx", 2]), p = unname(ct_pre_pair["q_idx", 4])),
       log_harm_post = list(est = unname(ct_hc["treat:periodpost_policy", 1]), se = unname(ct_hc["treat:periodpost_policy", 2]), p = unname(ct_hc["treat:periodpost_policy", 4]))
     )
   } else {
@@ -118,7 +145,7 @@ for (spec_name in unique(did_df$spec)) {
 # ------------------------------------------------------------------
 # 2. 2x2 Contingency Exact Fisher & Logit ORs (OEM vs Reprocessed, etc.)
 # ------------------------------------------------------------------
-c2_path <- file.path(res_dir, "p12_2x2_contrasts.csv")
+c2_path <- file.path(res_dir, "surgical_2x2_contrasts.csv")
 c2_df <- read.csv(c2_path, stringsAsFactors = FALSE)
 out$contrasts_2x2 <- list()
 for (i in seq_len(nrow(c2_df))) {
@@ -143,7 +170,7 @@ for (i in seq_len(nrow(c2_df))) {
 # ------------------------------------------------------------------
 # 3. Time-Anchored 510(k) Predicate Survival (Cox, Fine-Gray, AG, TV)
 # ------------------------------------------------------------------
-surv_path <- file.path(res_dir, "p12_510k_survival.csv")
+surv_path <- file.path(res_dir, "surgical_510k_survival.csv")
 sdf <- read.csv(surv_path, stringsAsFactors = FALSE)
 sdf$code_grp <- factor(ifelse(sdf$product_code %in% c("GDW", "GAG"), "GDW_GAG", sdf$product_code))
 sdf$product_code <- factor(sdf$product_code)
@@ -230,14 +257,14 @@ fg_dir_hr <- tryCatch(run_fg(sdf, "direct_recalled_prior", 1), error = function(
 fg_dir_admin <- tryCatch(run_fg(sdf, "direct_recalled_prior", 2), error = function(e) list(error = conditionMessage(e)))
 
 # Andersen-Gill Recurrent Events
-ag_df <- read.csv(file.path(res_dir, "p12_510k_ag_recurrent.csv"), stringsAsFactors = FALSE)
+ag_df <- read.csv(file.path(res_dir, "surgical_510k_ag_recurrent.csv"), stringsAsFactors = FALSE)
 ag_df$code_grp <- factor(ifelse(ag_df$product_code %in% c("GDW", "GAG"), "GDW_GAG", ag_df$product_code))
 ag_df$mfr_norm <- factor(ag_df$mfr_norm)
 ag_dir <- coxph(Surv(tstart, tstop, status) ~ direct_recalled_prior + code_grp + dec_year_c, data = ag_df, cluster = mfr_norm, ties = "efron")
 ag_anc <- coxph(Surv(tstart, tstop, status) ~ anc_recalled_prior + code_grp + dec_year_c, data = ag_df, cluster = mfr_norm, ties = "efron")
 
 # Time-Varying Direct-Predicate Recall (High-Risk vs Admin)
-tv_df <- read.csv(file.path(res_dir, "p12_510k_tv_direct.csv"), stringsAsFactors = FALSE)
+tv_df <- read.csv(file.path(res_dir, "surgical_510k_tv_direct.csv"), stringsAsFactors = FALSE)
 tv_df$code_grp <- factor(ifelse(tv_df$product_code %in% c("GDW", "GAG"), "GDW_GAG", tv_df$product_code))
 tv_df$mfr_norm <- factor(tv_df$mfr_norm)
 tv_hr <- coxph(Surv(tstart, tstop, status_hr) ~ tv_pred_recalled + code_grp + dec_year_c, data = tv_df, cluster = mfr_norm, ties = "efron")
@@ -270,7 +297,7 @@ out$survival <- list(
 # ------------------------------------------------------------------
 # 4. 300-Case Decoupled Programmatic Audit: Cohen's kappa & Gwet's AC1
 # ------------------------------------------------------------------
-aud_df <- read.csv(file.path(res_dir, "p12_300case_adjudication.csv"), stringsAsFactors = FALSE)
+aud_df <- read.csv(file.path(res_dir, "surgical_300case_adjudication.csv"), stringsAsFactors = FALSE)
 calc_kappa_ac1 <- function(a, b) {
   lvls <- sort(unique(c(as.character(a), as.character(b))))
   tab <- table(factor(as.character(a), levels = lvls), factor(as.character(b), levels = lvls))
@@ -292,7 +319,7 @@ out$audit_300 <- list(
 # ------------------------------------------------------------------
 # 5. Tri-National Recall Lag Wilcoxon Signed-Rank Cross-Verification
 # ------------------------------------------------------------------
-lag_path <- file.path(res_dir, "p12_trinational_pairs.csv")
+lag_path <- file.path(res_dir, "surgical_trinational_pairs.csv")
 out$trinational <- list()
 if (file.exists(lag_path)) {
   ldf <- read.csv(lag_path, stringsAsFactors = FALSE)
@@ -311,6 +338,6 @@ if (file.exists(lag_path)) {
   }
 }
 
-out_path <- file.path(res_dir, "r_crossverify_p12.json")
+out_path <- file.path(res_dir, "r_crossverify.json")
 write_json(out, out_path, auto_unbox = TRUE, digits = 10, pretty = TRUE)
 cat(sprintf("[R 4.5.3 DONE] Wrote %s & %s\n", out_path, si_path))

@@ -1,70 +1,102 @@
 {
+  ".gitignore": {
+    "bytes": 59,
+    "sha256": "4553b7c45a8645d33667d9db5d4c980c208dce51e370f862e9a3b2bea9fb714c"
+  },
+  "LICENSE": {
+    "bytes": 1074,
+    "sha256": "17aaa8cdbacd6fa824b47eaec5bf10b305eee48d8e9b158444809891d0075e02"
+  },
+  "README.md": {
+    "bytes": 3447,
+    "sha256": "21cc67ba605ee0aeb76c890ee2df34b4df8bae4cd500e728c85edb1417e134ca"
+  },
   "code/01a_download_openfda_and_lineage.py": {
-    "bytes": 28274,
-    "sha256": "196fbaf693ea7e61b7d7597469b86069b6d38f02d993e33b7338e857eb48927b"
+    "bytes": 28317,
+    "sha256": "3edc4efbd5c8bea2bc522aec879e07d98b7928c25acc1d1c23dc1fdca36630f9"
   },
   "code/01b_download_narratives_and_intl.py": {
-    "bytes": 15868,
-    "sha256": "44a90bccfc5fa6f18388dec77b0cb063b09d65d0caa7a183d201ae21222ee265"
+    "bytes": 18114,
+    "sha256": "7d3471906f9262e7d432c487b1cbceceec2d96324b1a0dd35b2c02ded6f71616"
   },
-  "code/02_analyze_p12.py": {
-    "bytes": 97513,
-    "sha256": "f866aafdacaf6759f1b6489360c1ebd68eb1e1dcce4f5b7cce9f8cceec5f5874"
+  "code/02_analyze_surgical_devices.py": {
+    "bytes": 106062,
+    "sha256": "88c5662b9453e30081bd83fd787f45a1e9fa67296eefa7f21819ee147ac0c714"
   },
-  "code/02b_r_p12_crossverify.R": {
-    "bytes": 16569,
-    "sha256": "7bf3d7489924b8e72f371f814e6aeb0348e63e6f7e43bbae0fe43099aba6e508"
+  "code/02b_r_crossverify.R": {
+    "bytes": 18813,
+    "sha256": "bb6bdce8646477e66e2a76ab4beb6c5b12aa53a2d9091a776203dc5bb0f1f210"
   },
   "code/02c_matched_window_and_perm_audit.py": {
-    "bytes": 14690,
-    "sha256": "db35d3e81ca575d00069a86f57b35e3107dd5b5fcf491b4b7a0c4953e28d7df0"
+    "bytes": 14744,
+    "sha256": "32b7a44a66120acb5c0c74465e359370aaadcc428683ef8283acc82b5951cd6c"
   },
-  "code/04_make_figures.py": {
-    "bytes": 39919,
-    "sha256": "2ae39e45f7179dea1df49b0ac1d83cbacd329adcd13de2eba820ceb387d60918"
+  "code/02d_event_date_and_truncation_audit.py": {
+    "bytes": 11473,
+    "sha256": "9be6614078d0893975abaeac98c2ddaeeb0495bab0068a0a375476c00a8112a2"
   },
-  "code/04b_make_fig1_reporting_discontinuity.py": {
-    "bytes": 6389,
-    "sha256": "6f84880aad3fc5bed2dcb4bb8a3c16c0a30376e16c9315d8b9521dd08288c15c"
+  "code/02e_kitagawa_imdrf_and_audit_sensitivities.py": {
+    "bytes": 26959,
+    "sha256": "d741d85007fece9d927ba6a1533399f493d0cfda5621b5992d6303dd72d3c565"
+  },
+  "code/04_make_publication_figures.py": {
+    "bytes": 44413,
+    "sha256": "be93b5fe8fd8c7ec0a7e88a7ca9c67f019bf0dea806675503c82b7442f1148b5"
+  },
+  "environment/python_environment.txt": {
+    "bytes": 7990,
+    "sha256": "44e5337fe362f677be68cb16889ae53f0c7208df88f4a04e1e125317a034e065"
+  },
+  "environment/r_session_info.txt": {
+    "bytes": 734,
+    "sha256": "2ec94e7100ed0d3615f32e0dddec6ff843d5e90e8c06f01f9deaae9ea9c8f8af"
+  },
+  "results/event_date_and_truncation_audit.json": {
+    "bytes": 17780,
+    "sha256": "dba52e3e906ce221dd9bc8981766e332835ef4d7505f9aec4cffc1336be03cd2"
+  },
+  "results/kitagawa_imdrf_and_audit_sensitivities.json": {
+    "bytes": 18965,
+    "sha256": "172ea64f81a1358730b73495a53d6c1cd9319163d2cd1046d9ad0617d817bd70"
   },
   "results/master_results.json": {
-    "bytes": 174309,
-    "sha256": "dcefd6328cfc2ba5f536d28071efe69935072ec75afe198920cd2715c35364e4"
+    "bytes": 199608,
+    "sha256": "b8e7a221c6972bc6fc067f5cd0e22d2ed8e1ca8fb5636c0c987418b5f86eb8e0"
   },
   "results/matched_window_and_perm.json": {
-    "bytes": 17750,
-    "sha256": "d749c9e9e3b331cacefe138f1b3e998f46cd566966a3bf5acb0282e050022bec"
+    "bytes": 17775,
+    "sha256": "9f49d379f48d3dbbebe39bf9dabaed3874a5e16574a2289b5bd42e37d1f9b81f"
   },
-  "results/p12_2x2_contrasts.csv": {
+  "results/r_crossverify.json": {
+    "bytes": 28283,
+    "sha256": "8f2dd948d4030d88c349bb4f5a0e329e0d51e54497ff689af419b6f647d7ba97"
+  },
+  "results/surgical_2x2_contrasts.csv": {
     "bytes": 706,
     "sha256": "010669fecbb5cf9342da82ea0a1c86439b72d8e643a777a075ab18ec79944bc2"
   },
-  "results/p12_300case_adjudication.csv": {
-    "bytes": 35718,
-    "sha256": "0202ba00775b2998a7df911cc2901a743522b10e8112ef5758bb2051a59ddc5e"
+  "results/surgical_300case_adjudication.csv": {
+    "bytes": 36564,
+    "sha256": "0b429c661ec6a682e3d4508889846a24b0d137c61c1b50703c6a8a42a3eef3cd"
   },
-  "results/p12_510k_ag_recurrent.csv": {
+  "results/surgical_510k_ag_recurrent.csv": {
     "bytes": 56297,
     "sha256": "175732cab4e7fe39d6c842654d8a49a204a421131ec7db048ba32a03c71f6ec6"
   },
-  "results/p12_510k_survival.csv": {
+  "results/surgical_510k_survival.csv": {
     "bytes": 79821,
     "sha256": "a50044ea945515eb4d9ce07a20fde68ba1e3ac21ebb1ebd203ee49e2c0a7382d"
   },
-  "results/p12_510k_tv_direct.csv": {
+  "results/surgical_510k_tv_direct.csv": {
     "bytes": 48811,
     "sha256": "1bb451b35b5879509b1e2ff48790224192f53e1970d06617c549c608636105a4"
   },
-  "results/p12_did_quarterly_panel.csv": {
+  "results/surgical_did_quarterly_panel.csv": {
     "bytes": 102632,
     "sha256": "c39a8a742f96a9cc20683f8ffc9ac3d109033332dbbbcb18bb09a2685fe1fac7"
   },
-  "results/p12_trinational_pairs.csv": {
-    "bytes": 7644,
-    "sha256": "f1547d47216600e4d6b7cb0ea0b77df2cb67f24ea584d45972946d61edee1f75"
-  },
-  "results/r_crossverify_p12.json": {
-    "bytes": 23551,
-    "sha256": "2a3b0b1028287b0757ddd9e3e6efbf19c950131cb505fd746f208819154515c6"
+  "results/surgical_trinational_pairs.csv": {
+    "bytes": 14635,
+    "sha256": "9e554d7bceff7bc2bbdcd3c992a158452dff28b23af9e7cdbd53cf1e3c3987cc"
   }
 }

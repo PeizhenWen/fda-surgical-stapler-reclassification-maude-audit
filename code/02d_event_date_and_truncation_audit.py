@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lightweight v3.4 sensitivity & verification audit for Article 58 (Drug Safety).
+"""Lightweight sensitivity sensitivity & verification audit for Surgical Device Vigilance Audit (Drug Safety).
 Computes:
   1. Event-date (DOE) eligibility per code & matched-window arm/period DOE-to-REC ratios + extraction cutoff.
   2. Late-quarter reporting-delay truncation sensitivity (excluding 2026Q3 and 2026Q2-2026Q3) on paired-quarter HAC DiD & IRR.
@@ -32,7 +32,7 @@ def cp_ci(k: int, n: int) -> dict:
 def main():
     mr = json.loads((RES_DIR / "master_results.json").read_text())
     mc = json.loads((RAW_DIR / "primary/fda_maude_census_and_did_8codes.json").read_text())
-    panel = pd.read_csv(RES_DIR / "p12_did_quarterly_panel.csv")
+    panel = pd.read_csv(RES_DIR / "surgical_did_quarterly_panel.csv")
 
     # 1. DOE eligibility & extraction cutoff
     per_code_elig = []
@@ -94,7 +94,7 @@ def main():
         annual_staplers[yr] = {"harm": h, "death": d, "injury": i_, "malfunction": m, "other": t - h - m, "total": t, "harm_pct": round(100.0 * h / t, 2)}
 
     # 4. 510(k) clearance recall proportions by energy code
-    sdf = pd.read_csv(RES_DIR / "p12_510k_survival.csv")
+    sdf = pd.read_csv(RES_DIR / "surgical_510k_survival.csv")
     energy_510k = {}
     for c in ["LFL", "NLQ", "KNS", "NUJ"]:
         sub = sdf[sdf["product_code"] == c]
@@ -105,7 +105,7 @@ def main():
     with gzip.open(RAW_DIR / "primary/fda_maude_narratives_8codes.json.gz", "rt") as f:
         nar_raw = json.load(f)
     nar_by_id = {str(r["mdr_report_key"]): r for r in nar_raw["results"]}
-    adf = pd.read_csv(RES_DIR / "p12_300case_adjudication.csv")
+    adf = pd.read_csv(RES_DIR / "surgical_300case_adjudication.csv")
     fb_all = sum(1 for k in adf["mdr_report_key"] if not [p for p in (nar_by_id[str(k)].get("patient_problems") or []) if str(p).strip()])
     fb_malf = sum(1 for _, r in adf[adf["event_type"] == "Malfunction"].iterrows() if not [p for p in (nar_by_id[str(r["mdr_report_key"])].get("patient_problems") or []) if str(p).strip()])
     audit_300_ext = {
@@ -132,7 +132,7 @@ def main():
             for v in obj.values(): collect_rec(v)
     collect_rec(rec_raw)
 
-    tdf_tri = pd.read_csv(RES_DIR / "p12_trinational_pairs.csv")
+    tdf_tri = pd.read_csv(RES_DIR / "surgical_trinational_pairs.csv")
     pair_flags = []
     direct_lags, proxy_lags = [], []
     by_ev = defaultdict(list)
@@ -187,7 +187,7 @@ def main():
         "audit_300_extended": audit_300_ext,
         "trinational_sensitivity": tri_sens,
     }
-    out_path = RES_DIR / "v34_astra_sensitivity_audit.json"
+    out_path = RES_DIR / "event_date_and_truncation_audit.json"
     out_path.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print(f"Wrote {out_path} ({out_path.stat().st_size} bytes)")
     print("  Direct-posting n=12:", tri_sens["direct_posting_only_n12"])
